@@ -5,7 +5,7 @@ This module calculates weekly player ratings, Batter of the Week and Bowler of t
 ## Data and completeness rule
 
 - Match data: the Cricsheet County Championship JSON archive: https://cricsheet.org/downloads/cch_json.zip
-- Display names: the Cricsheet People Register (`people.csv` and `names.csv`): https://cricsheet.org/register/ . Reports use a player's first name and surname where the register provides an unambiguous full-name variant; the Cricsheet name is retained if the register cannot resolve one.
+- Display names: the Cricsheet People Register (`people.csv` and `names.csv`): https://cricsheet.org/register/ . Reports use a player's first name and surname where available in the register. A small, manually verified override list covers prominent 2026 County Championship players whose Cricsheet register entry only provides initials.
 - The fixture list is read from the existing `ROUNDS` schedule in `.github/workflows/gameweek-threads.yml`, so ratings use the same gameweeks as the subreddit fixture threads.
 - Both divisions are included.
 - **Available-data rankings:** each scheduled fixture is checked independently. Matches with one unambiguous archive record, a final outcome, and delivery data for both teams are included. Missing, duplicate or incomplete fixtures are excluded; complete matches in the same gameweek are still ranked.
