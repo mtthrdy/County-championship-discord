@@ -138,6 +138,10 @@ MANUAL_PLAYER_NAMES = {
     "07c8a2f4": "Luke Procter",
     "19708692": "Matt Parkinson",
     "3dcd1e8d": "Matt Milnes",
+    "e9987a94": "Craig Overton",
+    "8f2dfebf": "Matthew Fisher",
+    "15b39832": "Ryan Hadley",
+    "6e6fb538": "Leus du Plooy",
 }
 
 
