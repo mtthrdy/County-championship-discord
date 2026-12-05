@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Build cumulative 2026 County Championship season statistics.
-
-This produces separate batting and bowling leaderboards. A combined Player of
-the Season table is deliberately not emitted until the all-rounder definition
-has been agreed.
-"""
+"""Build cumulative 2026 County Championship season statistics."""
 import argparse
 import csv
 import json
@@ -25,6 +20,73 @@ def appearance_threshold(completed_matches):
 
 def is_eligible(appearances, completed_matches):
     return appearances >= appearance_threshold(completed_matches)
+
+
+
+def build_overall_leaderboard(batters, bowlers):
+    """Combine eligible specialists and qualifying all-rounders."""
+    records = {}
+    for discipline, rows in (("batting", batters), ("bowling", bowlers)):
+        for row in rows:
+            key = (row["player_id"], row["team"])
+            record = records.setdefault(key, {
+                "player_id": row["player_id"], "player": row["player"], "team": row["team"]
+            })
+            record[discipline] = row
+
+    leaderboard = []
+    for record in records.values():
+        batting = record.get("batting")
+        bowling = record.get("bowling")
+        bat_eligible = bool(batting and batting["eligible"])
+        bowl_eligible = bool(bowling and bowling["eligible"])
+        is_all_rounder = bool(
+            bat_eligible and bowl_eligible
+            and (batting.get("runs") or 0) >= 300
+            and (bowling.get("wickets") or 0) >= 15
+        )
+        if is_all_rounder:
+            player_type = "all-rounder"
+            score = (batting["rating"] + bowling["rating"]) / 2
+        else:
+            candidates = []
+            if bat_eligible:
+                candidates.append(("batter", batting["rating"]))
+            if bowl_eligible:
+                candidates.append(("bowler", bowling["rating"]))
+            if not candidates:
+                continue
+            player_type, score = max(candidates, key=lambda item: item[1])
+
+        entry = {
+            "player_id": record["player_id"], "player": record["player"],
+            "team": record["team"], "player_type": player_type,
+            "rating": round(score, 2),
+        }
+        if batting:
+            entry["batting"] = {
+                "eligible": bat_eligible, "rating": batting["rating"],
+                "runs": batting.get("runs"), "average": batting.get("average"),
+                "strike_rate": batting.get("strike_rate"),
+                "team_run_share": batting.get("team_run_share"),
+                "appearances": batting["appearances"],
+                "appearance_threshold": batting["appearance_threshold"],
+            }
+        if bowling:
+            entry["bowling"] = {
+                "eligible": bowl_eligible, "rating": bowling["rating"],
+                "wickets": bowling.get("wickets"), "average": bowling.get("average"),
+                "economy": bowling.get("economy"),
+                "team_wicket_share": bowling.get("team_wicket_share"),
+                "appearances": bowling["appearances"],
+                "appearance_threshold": bowling["appearance_threshold"],
+            }
+        leaderboard.append(entry)
+
+    leaderboard.sort(key=lambda row: (-row["rating"], norm(row["player"]), norm(row["team"])))
+    for position, row in enumerate(leaderboard, start=1):
+        row["rank"] = position
+    return leaderboard
 
 
 def build_season(root, data_dir, register_dir=None):
@@ -85,8 +147,9 @@ def build_season(root, data_dir, register_dir=None):
             else:
                 row["rank"] = None
 
-    # Search records are keyed by player identity and county. They combine
-    # the player's batting and bowling entries without inventing a combined score.
+    overall = build_overall_leaderboard(batters, bowlers)
+
+    # Search records are keyed by player identity and county.
     search_records = {}
     for discipline, rows in (("batting", batters), ("bowling", bowlers)):
         for row in rows:
@@ -137,10 +200,8 @@ def build_season(root, data_dir, register_dir=None):
         "batters": batters,
         "bowlers": bowlers,
         "player_search": search_index,
-        "combined_player_of_the_season": {
-            "status": "Not calculated",
-            "reason": "The agreed all-rounder contribution threshold has not yet been specified.",
-        },
+        "all_rounder_threshold": {"runs": 300, "wickets": 15},
+        "overall": overall,
     }
 
 
