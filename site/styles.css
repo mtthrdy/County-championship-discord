@@ -3,3 +3,4 @@
 .methodology{max-width:900px}.methodology h2{font-size:24px;letter-spacing:-.03em;margin:38px 0 12px}.methodology h2:first-child{margin-top:0}.methodology h3{font-size:16px;margin:26px 0 12px;color:var(--green2)}.methodology p,.methodology li{color:#c4cecc;font-size:14px;line-height:1.8}.methodology ul{padding-left:22px}.methodology li{margin:7px 0}.methodology strong{color:var(--ink)}.methodology .table-wrap{max-width:650px;margin:12px 0 18px}.methodology table{min-width:0}.methodology td,.methodology th{padding:10px 14px}
 
 .role-icon{width:19px;height:19px;display:inline-block;vertical-align:-4px;margin-right:8px;flex:none}.player-name{white-space:nowrap}.search-player-heading{display:flex;align-items:center;gap:2px;font-size:17px;margin:0}.methodology{padding-bottom:65px}
+.figures{color:var(--muted);font-size:11px;white-space:nowrap}.role-icon{width:19px;height:19px}
