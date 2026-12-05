@@ -4,3 +4,5 @@
 
 .role-icon{width:19px;height:19px;display:inline-block;vertical-align:-4px;margin-right:8px;flex:none}.player-name{white-space:nowrap}.search-player-heading{display:flex;align-items:center;gap:2px;font-size:17px;margin:0}.methodology{padding-bottom:65px}
 .figures{color:var(--muted);font-size:11px;white-space:nowrap}.role-icon{width:19px;height:19px}
+
+.movement{width:72px;text-align:center;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}.movement-up{color:var(--green)}.movement-down{color:var(--amber)}.movement-same{color:var(--muted)}.movement-new{color:var(--muted);font-size:9px;letter-spacing:.08em}
