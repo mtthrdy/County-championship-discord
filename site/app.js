@@ -66,13 +66,56 @@ function renderAwards(rows) {
     document.querySelector("#gameweek-label").textContent = "No awards published yet";
     showAward("batter-award", null, "batter");
     showAward("bowler-award", null, "bowler");
+  } else {
+    const latestWeek = Math.max(...completed.map(row => Number(row.gameweek)));
+    const weekRows = seasonRows.filter(row => Number(row.gameweek) === latestWeek);
+    document.querySelector("#gameweek-label").textContent = `Gameweek ${latestWeek}`;
+    showAward("batter-award", weekRows.find(row => row.award === "Batter of the Week"), "batter");
+    showAward("bowler-award", weekRows.find(row => row.award === "Bowler of the Week"), "bowler");
+  }
+  renderAwardHistory(seasonRows);
+}
+function renderAwardHistory(rows) {
+  const body = document.querySelector("#award-history-body");
+  const note = document.querySelector("#award-history-note");
+  if (!body) return;
+  body.replaceChildren();
+  const weeks = [...new Set(rows.map(row => Number(row.gameweek)))].sort((a, b) => b - a);
+  if (!weeks.length) {
+    const tr = el("tr");
+    const td = el("td", "empty-cell", "No historic awards are available for this season yet.");
+    td.colSpan = 4;
+    tr.append(td);
+    body.append(tr);
+    note.textContent = "Award history will appear here once gameweeks have been processed.";
     return;
   }
-  const latestWeek = Math.max(...completed.map(row => Number(row.gameweek)));
-  const weekRows = seasonRows.filter(row => Number(row.gameweek) === latestWeek);
-  document.querySelector("#gameweek-label").textContent = `Gameweek ${latestWeek}`;
-  showAward("batter-award", weekRows.find(row => row.award === "Batter of the Week"), "batter");
-  showAward("bowler-award", weekRows.find(row => row.award === "Bowler of the Week"), "bowler");
+  note.textContent = `${weeks.length} gameweeks in the archive. Provisional weeks are clearly marked.`;
+  for (const week of weeks) {
+    const weekRows = rows.filter(row => Number(row.gameweek) === week);
+    const batter = weekRows.find(row => row.award === "Batter of the Week");
+    const bowler = weekRows.find(row => row.award === "Bowler of the Week");
+    const status = weekRows.some(row => row.data_status === "Provisional") ? "Provisional" : "Complete";
+    const tr = document.createElement("tr");
+    tr.append(el("td", "position", String(week)));
+    tr.append(awardHistoryCell(batter, "batter"));
+    tr.append(awardHistoryCell(bowler, "bowler"));
+    tr.append(el("td", status === "Provisional" ? "history-status provisional" : "history-status", status));
+    body.append(tr);
+  }
+}
+function awardHistoryCell(award, role) {
+  const cell = el("td", "history-award");
+  if (!award || award.status !== "Awarded" || !award.player) {
+    cell.append(el("span", "history-player", "No qualifying performance"));
+    return cell;
+  }
+  const title = el("strong", "history-player", award.player);
+  const detail = role === "batter"
+    ? `${award.team} · ${award.runs} runs · Avg ${format(award.average)} · SR ${format(award.strike_rate)} · ${format(award.rating)} rating`
+    : `${award.team} · ${award.wickets} wickets · Avg ${format(award.average)} · Econ ${format(award.economy)} · ${format(award.rating)} rating`;
+  cell.append(title, el("span", "history-detail", detail));
+  return cell;
 }
 function playerTypeIcon(type) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -128,10 +171,17 @@ function renderLeaderboard(data) {
   const body = document.querySelector("#leaderboard-body");
   body.replaceChildren();
   const sourceRows = showIneligible ? (data?.overall_all || data?.overall || []) : (data?.overall || []);
-  const rows = sourceRows.slice(0, 10);
+  const rows = sourceRows;
   if (!rows.length) {
     const tr = el("tr"), td = el("td", "empty-cell", "No eligible season rankings are available yet.");
     td.colSpan = 7; tr.append(td); body.append(tr); return;
+  }
+  const count = document.querySelector("#leaderboard-count");
+  if (count) {
+    const eligibleCount = (data?.overall || []).length;
+    count.textContent = showIneligible
+      ? `Showing ${rows.length} players, including ${Math.max(0, rows.length - eligibleCount)} below the 75% threshold.`
+      : `Showing all ${rows.length} qualifying players.`;
   }
   for (const row of rows) {
     const tr = document.createElement("tr");
