@@ -81,7 +81,7 @@ class RatingEngineTests(unittest.TestCase):
         batter = batting[("a-id", "Somerset")]
         bowler = bowling[("x-id", "Surrey")]
         self.assertEqual(batter["runs"], 5)
-        self.assertEqual(batter["balls_faced"], 4)  # wide excluded; no-ball, bye and leg-bye included
+        self.assertEqual(batter["balls_faced"], 5)  # wide excluded; no-ball, bye, leg-bye and run-out delivery included
         self.assertEqual(batter["outs"], 1)  # run-out is a batter dismissal
         self.assertEqual(bowler["runs_conceded"], 8)  # byes and leg-byes are not charged
         self.assertEqual(bowler["legal_balls"], 5)  # wide and no-ball are not legal
