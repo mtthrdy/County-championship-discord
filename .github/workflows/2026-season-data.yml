@@ -65,6 +65,7 @@ jobs:
         if: github.event_name != 'pull_request'
         run: |
           mkdir -p site/data/2026
+          cp data/player-of-the-week/awards.csv site/data/awards.csv
           cp /tmp/2026-county-championship-season/season.json site/data/2026/season.json
           cp /tmp/2026-county-championship-season/players.json site/data/2026/players.json
           git config user.name "github-actions[bot]"
