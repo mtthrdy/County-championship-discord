@@ -7,7 +7,8 @@ This module calculates weekly player ratings, Batter of the Week and Bowler of t
 - Source: the Cricsheet County Championship JSON archive: https://cricsheet.org/downloads/cch_json.zip
 - The fixture list is read from the existing `ROUNDS` schedule in `.github/workflows/gameweek-threads.yml`, so ratings use the same gameweeks as the subreddit fixture threads.
 - Both divisions are included.
-- **Fail closed:** a gameweek is not rated and no award is recorded unless every scheduled fixture matches exactly one archive match by teams and scheduled date window, has a final outcome, and contains delivery data for innings involving both teams. A missing, duplicate or incomplete match blocks the entire gameweek. The daily workflow retries later when Cricsheet updates its archive.
+- **Available-data rankings:** each scheduled fixture is checked independently. Matches with one unambiguous archive record, a final outcome, and delivery data for both teams are included. Missing, duplicate or incomplete fixtures are excluded; complete matches in the same gameweek are still ranked.
+- If every fixture is available, the gameweek is marked **Complete**. If any fixture is missing or incomplete, the report and award records are marked **Provisional**, list the affected fixture(s), and explain that rankings compare only the available matches. The daily workflow retries and recalculates; if Cricsheet later supplies the missing data, the provisional rankings and awards are replaced by a complete-gameweek calculation.
 - Cricsheet data is released under ODC-BY 1.0. Reports include attribution.
 
 ## Ratings
@@ -46,12 +47,12 @@ Bowler-credit dismissals are bowled, caught, caught and bowled, lbw, stumped and
 
 ## Records
 
-- `data/player-of-the-week/ratings.csv`: every calculated player rating, by gameweek and role.
-- `data/player-of-the-week/awards.csv`: one row for each award each completed gameweek, including weeks where nobody qualified.
+- `data/player-of-the-week/ratings.csv`: every calculated player rating, by gameweek and role, with a `data_status` field (`Complete` or `Provisional`).
+- `data/player-of-the-week/awards.csv`: one row for each award each processed gameweek, including weeks where nobody qualified; `data_status` identifies provisional awards.
 - `data/player-of-the-week/reports/`: readable Markdown report for each gameweek, including the top ten batters and bowlers.
 
 The workflow runs daily after scheduled rounds have ended. It updates existing records rather than duplicating them. It does not post to Reddit or Discord; the Markdown report can be reviewed and posted separately.
 
 ## Limitations
 
-Players who only field and neither bat nor bowl do not receive a rating because the award criteria are batting and bowling based. Cricsheet's archive is not a complete historical record of every County Championship match; the fixture-by-fixture completeness gate is intended to prevent partial gameweeks from producing misleading awards. If a fixture is delayed outside its scheduled date window, the round will remain ungraded until the fixture schedule is corrected.
+Players who only field and neither bat nor bowl do not receive a rating because the award criteria are batting and bowling based. Cricsheet's archive is not a complete historical record of every County Championship match. Provisional rankings can omit standout performances from missing fixtures, so they must always be presented with the missing-fixture caveat. If a fixture is delayed outside its scheduled date window, it is excluded until the fixture schedule or archive data is corrected.
