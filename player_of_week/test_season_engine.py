@@ -67,6 +67,25 @@ class SeasonEligibilityTests(unittest.TestCase):
         self.assertEqual(result[0]["player_type"], "batter")
         self.assertEqual(result[0]["rating"], 88.0)
 
+
+    def test_ineligible_players_are_hidden_by_default_but_can_be_included(self):
+        batter = {
+            "player_id": "p4", "player": "Player Four", "team": "Kent",
+            "eligible": False, "rating": 82.0, "runs": 250, "appearances": 8,
+            "appearance_threshold": 9,
+        }
+        bowler = {
+            "player_id": "p4", "player": "Player Four", "team": "Kent",
+            "eligible": False, "rating": 79.0, "wickets": 10, "appearances": 8,
+            "appearance_threshold": 9,
+        }
+        self.assertEqual(build_overall_leaderboard([batter], [bowler]), [])
+        included = build_overall_leaderboard([batter], [bowler], include_ineligible=True)
+        self.assertEqual(len(included), 1)
+        self.assertFalse(included[0]["eligible"])
+        self.assertEqual(included[0]["player_type"], "batter")
+        self.assertEqual(included[0]["rank"], 1)
+
     def test_movement_compares_with_immediately_previous_gameweek(self):
         current = [
             {"player_id": "a", "team": "Somerset", "rank": 1},
