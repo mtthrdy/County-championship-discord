@@ -106,11 +106,11 @@ class RatingEngineTests(unittest.TestCase):
             people = Path(folder) / "people.csv"
             names = Path(folder) / "names.csv"
             people.write_text(
-                "identifier,name,unique_name\\na-id,TGR Clark,TGR Clark\\n",
+                "identifier,name,unique_name\na-id,TGR Clark,TGR Clark\n",
                 encoding="utf-8",
             )
             names.write_text(
-                "identifier,name\\na-id,Thomas Clark\\na-id,Tom Clark\\n",
+                "identifier,name\na-id,Thomas Clark\na-id,Tom Clark\n",
                 encoding="utf-8",
             )
             self.assertEqual(load_player_names(people, names), {"a-id": "Tom Clark"})
