@@ -98,13 +98,25 @@ function playerNameCell(row) {
   cell.append(playerTypeIcon(row.player_type), document.createTextNode(row.player));
   return cell;
 }
+function seasonFigures(row) {
+  const bat = row.batting;
+  const bowl = row.bowling;
+  const parts = [];
+  if (row.player_type === "batter" && bat) parts.push(`${bat.runs ?? "—"} runs · Avg ${format(bat.average)} · SR ${format(bat.strike_rate)}`);
+  else if (row.player_type === "bowler" && bowl) parts.push(`${bowl.wickets ?? "—"} wkts · Avg ${format(bowl.average)} · Econ ${format(bowl.economy)}`);
+  else if (row.player_type === "all-rounder") {
+    if (bat) parts.push(`${bat.runs ?? "—"} runs`);
+    if (bowl) parts.push(`${bowl.wickets ?? "—"} wkts`);
+  }
+  return parts.join(" · ") || "—";
+}
 function renderLeaderboard(data) {
   const body = document.querySelector("#leaderboard-body");
   body.replaceChildren();
-  const rows = (data?.overall || []).slice(0, 5);
+  const rows = (data?.overall || []).slice(0, 10);
   if (!rows.length) {
     const tr = el("tr"), td = el("td", "empty-cell", "No eligible season rankings are available yet.");
-    td.colSpan = 5; tr.append(td); body.append(tr); return;
+    td.colSpan = 6; tr.append(td); body.append(tr); return;
   }
   for (const row of rows) {
     const tr = document.createElement("tr");
@@ -113,6 +125,7 @@ function renderLeaderboard(data) {
       playerNameCell(row),
       el("td", "county", row.team),
       el("td", "type", row.player_type),
+      el("td", "figures", seasonFigures(row)),
       el("td", "rating numeric", format(row.rating))
     ];
     cells.forEach(tr.appendChild.bind(tr));
