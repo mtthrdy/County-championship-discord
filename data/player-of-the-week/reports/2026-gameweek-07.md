@@ -15,7 +15,7 @@ Matches included: 9
 | 1 | Wayne Madsen | Derbyshire | 150 | 150.00 | 75.38 | 97.17 |
 | 2 | SA Northeast | Kent | 141 | 141.00 | 68.78 | 95.23 |
 | 3 | BW Aitchison | Derbyshire | 112 | 112.00 | 71.34 | 94.51 |
-| 4 | C Overton | Somerset | 111 | 111.00 | 81.02 | 93.15 |
+| 4 | Craig Overton | Somerset | 111 | 111.00 | 81.02 | 93.15 |
 | 5 | BJ Dawkins | Kent | 180 | 90.00 | 58.25 | 92.85 |
 | 6 | Ben Raine | Durham | 106 | 106.00 | 79.10 | 92.57 |
 | 7 | CWJ Allison | Essex | 106 | 106.00 | 70.20 | 92.47 |
@@ -32,7 +32,7 @@ Matches included: 9
 | 3 | Ben Sanderson | Northamptonshire | 8 | 12.12 | 2.55 | 92.24 |
 | 4 | MD Taylor | Gloucestershire | 7 | 11.71 | 2.44 | 91.33 |
 | 5 | S Snater | Essex | 7 | 10.14 | 2.60 | 90.88 |
-| 6 | C Overton | Somerset | 5 | 7.40 | 1.48 | 90.59 |
+| 6 | Craig Overton | Somerset | 5 | 7.40 | 1.48 | 90.59 |
 | 7 | ER Bamber | Warwickshire | 8 | 15.00 | 2.79 | 89.67 |
 | 8 | Kyle Abbott | Hampshire | 4 | 10.00 | 1.90 | 88.63 |
 | 9 | Sonny Baker | Hampshire | 5 | 9.00 | 2.97 | 87.79 |

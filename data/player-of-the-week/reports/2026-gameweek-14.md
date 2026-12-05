@@ -33,7 +33,7 @@ Matches included: 9
 | 4 | BW Aitchison | Derbyshire | 9 | 11.33 | 2.49 | 91.64 |
 | 5 | Olly Stone | Nottinghamshire | 9 | 10.56 | 2.66 | 91.43 |
 | 6 | WSA Williams | Gloucestershire | 7 | 7.43 | 2.09 | 91.26 |
-| 7 | C Overton | Somerset | 7 | 8.00 | 2.33 | 89.92 |
+| 7 | Craig Overton | Somerset | 7 | 8.00 | 2.33 | 89.92 |
 | 8 | Kuldeep Yadav | Yorkshire | 10 | 12.00 | 3.08 | 89.65 |
 | 9 | GCH Hill | Yorkshire | 5 | 2.80 | 0.89 | 85.09 |
 | 10 | BG Randell | Derbyshire | 6 | 12.50 | 2.38 | 83.11 |

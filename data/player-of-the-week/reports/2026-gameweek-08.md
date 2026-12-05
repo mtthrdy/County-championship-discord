@@ -13,7 +13,7 @@ Matches included: 1
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
 | 1 | Dan Lawrence | Surrey | 319 | 159.50 | 125.59 | 98.57 |
-| 2 | Dom Sibley | Surrey | 144 | 144.00 | 59.02 | 88.92 |
+| 2 | DP Sibley | Surrey | 144 | 144.00 | 59.02 | 88.92 |
 | 3 | Jake Lehmann | Hampshire | 95 | 95.00 | 39.26 | 80.23 |
 | 4 | Delano Potgieter | Hampshire | 84 | — | 49.12 | 79.68 |
 | 5 | Ollie Pope | Surrey | 77 | 38.50 | 71.30 | 77.83 |
@@ -31,7 +31,7 @@ Matches included: 1
 | 2 | RJW Topley | Surrey | 3 | 22.33 | 2.39 | 78.41 |
 | 3 | Kyle Abbott | Hampshire | 4 | 26.75 | 3.71 | 76.36 |
 | 4 | Delano Potgieter | Hampshire | 4 | 30.00 | 6.32 | 68.41 |
-| 5 | MD Fisher | Surrey | 3 | 30.33 | 3.03 | 66.82 |
+| 5 | Matthew Fisher | Surrey | 3 | 30.33 | 3.03 | 66.82 |
 | 6 | Sonny Baker | Hampshire | 3 | 45.00 | 3.97 | 52.50 |
 | 7 | JK Fuller | Hampshire | 2 | 67.00 | 5.58 | 35.68 |
 | 8 | FS Organ | Hampshire | 2 | 68.50 | 5.96 | 31.82 |

@@ -6,7 +6,7 @@ Matches included: 9
 
 ## Awards
 - **Batter of the Week:** Jack Haynes (Nottinghamshire) — 98.51/100; 159 runs, average 159.00, strike rate 86.89.
-- **Bowler of the Week:** MD Fisher (Surrey) — 92.53/100; 8 wickets, average 9.50, economy 2.71.
+- **Bowler of the Week:** Matthew Fisher (Surrey) — 92.53/100; 8 wickets, average 9.50, economy 2.71.
 
 ## Top batters
 
@@ -27,7 +27,7 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | MD Fisher | Surrey | 8 | 9.50 | 2.71 | 92.53 |
+| 1 | Matthew Fisher | Surrey | 8 | 9.50 | 2.71 | 92.53 |
 | 2 | TG Helm | Middlesex | 8 | 9.50 | 2.71 | 92.53 |
 | 3 | CF Parkinson | Durham | 8 | 11.50 | 2.63 | 91.76 |
 | 4 | R Sai Kishore | Gloucestershire | 7 | 11.29 | 1.93 | 90.86 |

@@ -16,7 +16,7 @@ Matches included: 9
 | 2 | Ollie Pope | Surrey | 186 | 186.00 | 78.15 | 96.02 |
 | 3 | Luke Procter | Northamptonshire | 261 | — | 73.11 | 95.85 |
 | 4 | JL Smith | Surrey | 255 | 127.50 | 73.07 | 95.21 |
-| 5 | C Overton | Somerset | 141 | 141.00 | 78.33 | 95.20 |
+| 5 | Craig Overton | Somerset | 141 | 141.00 | 78.33 | 95.20 |
 | 6 | CG Harrison | Northamptonshire | 153 | 153.00 | 79.27 | 94.31 |
 | 7 | OB Cox | Leicestershire | 162 | 162.00 | 69.83 | 92.97 |
 | 8 | Jake Lehmann | Hampshire | 168 | 84.00 | 75.34 | 92.66 |

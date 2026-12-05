@@ -13,7 +13,7 @@ Matches included: 9
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
 | 1 | Martin Andersson | Derbyshire | 228 | 228.00 | 84.13 | 98.94 |
-| 2 | JL du Plooy | Middlesex | 182 | 182.00 | 66.42 | 96.20 |
+| 2 | Leus du Plooy | Middlesex | 182 | 182.00 | 66.42 | 96.20 |
 | 3 | Dan Mousley | Warwickshire | 144 | 144.00 | 80.90 | 95.70 |
 | 4 | Matt Critchley | Essex | 173 | 173.00 | 65.04 | 95.39 |
 | 5 | Tawanda Muyeye | Kent | 119 | 119.00 | 73.46 | 93.56 |
@@ -36,7 +36,7 @@ Matches included: 9
 | 7 | Dillon Pennington | Nottinghamshire | 6 | 18.67 | 2.68 | 87.19 |
 | 8 | Matthew Potts | Durham | 5 | 17.40 | 2.49 | 86.37 |
 | 9 | Mason Crane | Glamorgan | 8 | 19.25 | 3.82 | 84.81 |
-| 10 | R Hadley | Glamorgan | 6 | 16.17 | 3.27 | 84.54 |
+| 10 | Ryan Hadley | Glamorgan | 6 | 16.17 | 3.27 | 84.54 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

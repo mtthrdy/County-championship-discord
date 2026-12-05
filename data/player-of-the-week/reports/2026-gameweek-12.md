@@ -18,7 +18,7 @@ Matches included: 8
 |---:|---|---|---:|---:|---:|---:|
 | 1 | David Bedingham | Durham | 122 | 122.00 | 96.83 | 97.40 |
 | 2 | Joe Clarke | Nottinghamshire | 150 | 150.00 | 67.87 | 95.79 |
-| 3 | TGR Clark | Sussex | 100 | 100.00 | 95.24 | 95.04 |
+| 3 | Tom Clark | Sussex | 100 | 100.00 | 95.24 | 95.04 |
 | 4 | Ricardo Vasconcelos | Northamptonshire | 119 | 119.00 | 72.56 | 94.09 |
 | 5 | Nathan McSweeney | Northamptonshire | 109 | 109.00 | 72.67 | 92.58 |
 | 6 | Dean Elgar | Essex | 113 | 113.00 | 59.16 | 91.87 |
@@ -35,7 +35,7 @@ Matches included: 8
 | 2 | Kasey Aldridge | Durham | 9 | 7.00 | 3.15 | 93.32 |
 | 3 | Rahul Chahar | Surrey | 6 | 13.33 | 3.64 | 87.87 |
 | 4 | Sean Hunt | Sussex | 5 | 15.80 | 2.55 | 86.85 |
-| 5 | Jimmy Cook | Essex | 5 | 18.80 | 2.24 | 86.82 |
+| 5 | Sam Cook | Essex | 5 | 18.80 | 2.24 | 86.82 |
 | 6 | Sonny Baker | Hampshire | 4 | 9.25 | 2.67 | 86.47 |
 | 7 | Olly Stone | Nottinghamshire | 5 | 9.80 | 3.77 | 86.14 |
 | 8 | Eddie Jack | Hampshire | 4 | 10.25 | 2.56 | 86.11 |

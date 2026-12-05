@@ -18,7 +18,7 @@ Matches included: 4
 | 4 | Sam Robson | Middlesex | 175 | 87.50 | 52.24 | 91.20 |
 | 5 | Beau Webster | Warwickshire | 105 | 52.50 | 75.00 | 90.00 |
 | 6 | Tom Abell | Somerset | 150 | 150.00 | 44.78 | 89.53 |
-| 7 | JL du Plooy | Middlesex | 117 | 117.00 | 63.59 | 89.49 |
+| 7 | Leus du Plooy | Middlesex | 117 | 117.00 | 63.59 | 89.49 |
 | 8 | Nathan McSweeney | Northamptonshire | 107 | 107.00 | 56.02 | 89.36 |
 | 9 | Jake Lehmann | Hampshire | 126 | 63.00 | 61.46 | 88.01 |
 | 10 | James Bracey | Gloucestershire | 126 | 63.00 | 50.00 | 87.45 |
@@ -31,7 +31,7 @@ Matches included: 4
 | 2 | James Anderson | Lancashire | 7 | 9.00 | 1.91 | 93.29 |
 | 3 | Lewis Gregory | Somerset | 8 | 10.88 | 3.11 | 89.81 |
 | 4 | KHD Barker | Warwickshire | 6 | 11.00 | 1.94 | 87.68 |
-| 5 | Jimmy Cook | Essex | 7 | 13.71 | 2.84 | 86.41 |
+| 5 | Sam Cook | Essex | 7 | 13.71 | 2.84 | 86.41 |
 | 6 | MD Taylor | Gloucestershire | 7 | 15.00 | 3.15 | 85.80 |
 | 7 | S Snater | Essex | 5 | 9.80 | 2.28 | 84.29 |
 | 8 | Sonny Baker | Hampshire | 6 | 19.00 | 3.26 | 79.09 |
