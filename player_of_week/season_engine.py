@@ -18,6 +18,15 @@ from rating_engine import (
 )
 
 
+def appearance_threshold(completed_matches):
+    """Minimum county appearances required: 75%, rounded up."""
+    return math.ceil(0.75 * completed_matches)
+
+
+def is_eligible(appearances, completed_matches):
+    return appearances >= appearance_threshold(completed_matches)
+
+
 def build_season(root, data_dir, register_dir=None):
     rounds = load_rounds(root / ".github/workflows/gameweek-threads.yml")
     archive = load_matches(data_dir)
@@ -54,8 +63,8 @@ def build_season(root, data_dir, register_dir=None):
         for row in rows.values():
             row["appearances"] = appearances[(row["player_id"], row["team"])]
             row["county_completed_matches"] = county_matches[row["team"]]
-            row["appearance_threshold"] = math.ceil(0.75 * row["county_completed_matches"])
-            row["eligible"] = row["appearances"] >= row["appearance_threshold"]
+            row["appearance_threshold"] = appearance_threshold(row["county_completed_matches"])
+            row["eligible"] = is_eligible(row["appearances"], row["county_completed_matches"])
 
     enrich(batting)
     enrich(bowling)
