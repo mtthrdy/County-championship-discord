@@ -116,7 +116,10 @@ def main():
 
     result = build_season(args.root, args.data_dir, args.register_dir)
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    (args.output_dir / "season.json").write_text(json.dumps(result, indent=2) + "\\n", encoding="utf-8")
+    serialisable = dict(result)
+    serialisable["batters"] = [{k: v for k, v in row.items() if k != "matches"} for row in result["batters"]]
+    serialisable["bowlers"] = [{k: v for k, v in row.items() if k != "matches"} for row in result["bowlers"]]
+    (args.output_dir / "season.json").write_text(json.dumps(serialisable, indent=2) + "\\n", encoding="utf-8")
     write_csv(args.output_dir / "batting.csv", result["batters"])
     write_csv(args.output_dir / "bowling.csv", result["bowlers"])
     print(json.dumps({
