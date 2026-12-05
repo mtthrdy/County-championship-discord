@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build cumulative 2026 County Championship season statistics."""
+"""Build cumulative 2026 County Championship season statistics and gameweek movement history."""
 import argparse
 import csv
 import json
