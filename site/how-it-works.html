@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works | County Championship Player Ratings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="County Championship home"><span class="brand-mark">CC</span><span>COUNTY <strong>CHAMPIONSHIP</strong><small>PLAYER RATINGS</small></span></a>
+    <nav aria-label="Main navigation"><a href="./#overview">Overview</a><a href="./#season">Player of the Season</a><a href="./#search">Player search</a><a class="active" href="how-it-works.html">How it works</a></nav>
+    <label class="season-picker">SEASON <a href="./" class="text-link">Back to app</a></label>
+  </header>
+  <main>
+    <section class="intro"><div><p class="eyebrow">TRANSPARENT BY DESIGN</p><h1>How it <span>works.</span></h1><p class="intro-copy">The scoring, eligibility rules and data behind the rankings.</p></div></section>
+    <section class="section methodology">
+      <h2>Weekly awards</h2>
+      <p>Each gameweek, players are rated against the other players who took part in that gameweek's complete matches. The rating is a weighted score out of 100, built from percentile scores for each measure.</p>
+      <p>A percentile score shows how a player's performance compares with the other players in that gameweek. Higher is better for runs, batting average, strike rate, wickets and team contribution. Lower is better for bowling average and economy.</p>
+      <h3>Batter of the Week</h3>
+      <div class="table-wrap"><table><thead><tr><th>Measure</th><th class="numeric">Weight</th></tr></thead><tbody><tr><td>Runs</td><td class="numeric">40%</td></tr><tr><td>Batting average</td><td class="numeric">25%</td></tr><tr><td>Strike rate</td><td class="numeric">15%</td></tr><tr><td>Share of team's runs</td><td class="numeric">20%</td></tr></tbody></table></div>
+      <h3>Bowler of the Week</h3>
+      <div class="table-wrap"><table><thead><tr><th>Measure</th><th class="numeric">Weight</th></tr></thead><tbody><tr><td>Wickets</td><td class="numeric">40%</td></tr><tr><td>Bowling average</td><td class="numeric">30%</td></tr><tr><td>Share of team's wickets</td><td class="numeric">20%</td></tr><tr><td>Economy rate</td><td class="numeric">10%</td></tr></tbody></table></div>
+      <p>To qualify for a weekly award, a batter must score at least <strong>50 runs</strong> in the gameweek. A bowler must take at least <strong>3 wickets</strong>. The highest-rated eligible player wins the relevant award.</p>
+      <h2>Player of the Season</h2>
+      <p>The season leaderboard uses the same measures and weights as the weekly ratings, but applies them to each player's cumulative season-to-date figures. Players are compared across the season, not only with players from one gameweek.</p>
+      <h3>The 75% appearance rule</h3>
+      <p>To qualify for a discipline's season ranking, a player must have appeared in at least <strong>75% of their county's completed matches, rounded up</strong> to the next whole match.</p>
+      <p>An appearance means being named in the playing XI. The player does not need to bat or bowl in that match; a fielding-only appearance counts. Eligibility is checked separately for batting and bowling.</p>
+      <div class="table-wrap"><table><thead><tr><th>County matches completed</th><th class="numeric">Appearances needed</th></tr></thead><tbody><tr><td>4</td><td class="numeric">3</td></tr><tr><td>8</td><td class="numeric">6</td></tr><tr><td>12</td><td class="numeric">9</td></tr><tr><td>16</td><td class="numeric">12</td></tr><tr><td>20</td><td class="numeric">15</td></tr></tbody></table></div>
+      <h3>Player types and the combined leaderboard</h3>
+      <ul><li><strong>Batter:</strong> qualifies for the batting ranking and is not classified as an all-rounder.</li><li><strong>Bowler:</strong> qualifies for the bowling ranking and is not classified as an all-rounder.</li><li><strong>All-rounder:</strong> qualifies for both discipline rankings and has scored at least <strong>300 runs</strong> and taken at least <strong>15 wickets</strong> during the season.</li></ul>
+      <p>An eligible all-rounder's overall rating is the average of their batting and bowling season ratings.</p>
+      <p>A player who qualifies in both disciplines but does not reach both all-rounder contribution thresholds is ranked as a specialist, using whichever of their two discipline ratings is higher. A player who qualifies in only one discipline is ranked using that discipline's rating.</p>
+      <h2>Missing data and provisional rankings</h2>
+      <p>A match is included only when its archive data passes the completeness checks. If a scheduled match is missing or incomplete, it is excluded from the calculation and the affected gameweek or season is marked <strong>Provisional</strong>.</p>
+      <p>Provisional ratings are based on the complete matches available at the time. They may change if missing match data becomes available. The 75% appearance threshold is calculated using each county's completed matches included in the season data.</p>
+      <h2>Missing statistical measures</h2>
+      <p>If a player has no value for one of the measures used in a rating, that measure is left out and the remaining weights are scaled proportionally. This avoids treating a missing statistic as zero. Percentile ties receive the same score. If only one player has a valid value for a measure, they receive a neutral percentile score of 50 for that measure.</p>
+      <h2>Data source</h2>
+      <p>Match data is sourced from the Cricsheet County Championship archive. Player identity and display names are matched using the Cricsheet People Register, with verified manual name corrections where needed.</p>
+      <p class="table-footnote">Weekly ratings compare players within a gameweek. Season ratings compare cumulative performances across the season.</p>
+    </section>
+  </main>
+  <footer><span>COUNTY CHAMPIONSHIP · PLAYER RATINGS</span><a href="./">Back to the app</a><span>Data: Cricsheet</span></footer>
+</body>
+</html>

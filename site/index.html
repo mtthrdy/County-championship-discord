@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="County Championship player ratings, weekly awards and season rankings.">
+  <title>County Championship | Player Ratings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="County Championship home">
+      <span class="brand-mark">CC</span>
+      <span>COUNTY <strong>CHAMPIONSHIP</strong><small>PLAYER RATINGS</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#overview">Overview</a>
+      <a href="#season">Player of the Season</a>
+      <a href="#search">Player search</a>
+      <a href="how-it-works.html">How it works</a>
+    </nav>
+    <label class="season-picker">SEASON
+      <select id="season-select" aria-label="Select season">
+        <option value="2026" selected>2026</option>
+        <option value="2027">2027</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <section class="intro" id="overview">
+      <div>
+        <p class="eyebrow">THE COUNTY CHAMPIONSHIP · PLAYER PERFORMANCE</p>
+        <h1>The numbers behind<br><span>the season.</span></h1>
+        <p class="intro-copy">Weekly standouts. Season-long consistency. Individual player records.</p>
+      </div>
+      <div class="season-status" id="data-status" aria-live="polite">
+        <span class="status-dot"></span><span>Loading season data</span>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="weekly-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE WEEKLY STANDOUTS</p><h2 id="weekly-heading">Players of the week</h2></div>
+        <span class="section-note" id="gameweek-label">Latest completed gameweek</span>
+      </div>
+      <div class="award-grid">
+        <article class="award-card" id="batter-award">
+          <div class="award-top"><span class="award-label">BATTER OF THE WEEK</span><span class="award-symbol bat-icon" aria-hidden="true"></span></div>
+          <div class="award-player"><h3>—</h3><p>—</p></div>
+          <div class="award-score"><strong>—</strong><span>/ 100</span></div>
+          <p class="award-stats">Waiting for award data</p>
+        </article>
+        <article class="award-card" id="bowler-award">
+          <div class="award-top"><span class="award-label">BOWLER OF THE WEEK</span><span class="award-symbol ball-icon" aria-hidden="true"></span></div>
+          <div class="award-player"><h3>—</h3><p>—</p></div>
+          <div class="award-score"><strong>—</strong><span>/ 100</span></div>
+          <p class="award-stats">Waiting for award data</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="season" aria-labelledby="season-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE SEASON-LONG PICTURE</p><h2 id="season-heading">Player of the Season</h2></div>
+        <div class="leaderboard-actions"><button id="toggle-ineligible" class="toggle-button" type="button" aria-pressed="false">Show players below 75%</button><a class="text-link" href="#search">Find a player <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">POS.</th><th scope="col">MOVE</th><th scope="col">PLAYER</th><th scope="col">COUNTY</th><th scope="col">TYPE</th><th scope="col">SEASON FIGURES</th><th scope="col" class="numeric">RATING</th></tr></thead>
+          <tbody id="leaderboard-body"><tr><td colspan="7" class="empty-cell">Season rankings will appear here when data is available.</td></tr></tbody>
+        </table>
+      </div>
+      <p class="table-footnote" id="leaderboard-note">Rankings use the published eligibility and scoring rules.</p>
+    </section>
+
+    <section class="section search-section" id="search" aria-labelledby="search-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">LOOK UP AN INDIVIDUAL</p><h2 id="search-heading">Player search</h2></div>
+      </div>
+      <label class="search-label" for="player-query">Search by player name or county</label>
+      <div class="search-control"><span aria-hidden="true">⌕</span><input id="player-query" type="search" placeholder="e.g. Tom Abell or Somerset" autocomplete="off"><button id="clear-search" type="button">Clear</button></div>
+      <div id="search-results" class="search-results" aria-live="polite"><p class="muted">Search the season's player records.</p></div>
+    </section>
+  </main>
+  <p id="season-disclaimer" class="season-disclaimer" hidden>2026 season data notice: Derbyshire v Middlesex (Gameweek 12) is missing complete innings delivery data and is excluded from the calculations. The 2026 rankings are provisional and may change if the missing data becomes available.</p>
+  <footer><span>COUNTY CHAMPIONSHIP · PLAYER RATINGS</span><a href="how-it-works.html">Scoring methodology</a><span>Data: Cricsheet</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

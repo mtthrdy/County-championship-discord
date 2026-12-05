@@ -1,0 +1,48 @@
+name: Audit 2026 County Championship Data
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - 2026-county-championship-season
+    paths:
+      - 'player_of_week/season_audit.py'
+      - 'player_of_week/rating_engine.py'
+      - '.github/workflows/2026-season-audit.yml'
+      - '.github/workflows/gameweek-threads.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Download Cricsheet County Championship archive
+        run: |
+          curl --fail --location --retry 3 --retry-delay 5 \
+            https://cricsheet.org/downloads/cch_json.zip \
+            --output /tmp/cch_json.zip
+          mkdir -p /tmp/cch_json
+          unzip -q /tmp/cch_json.zip -d /tmp/cch_json
+
+      - name: Audit scheduled 2026 fixtures
+        run: |
+          python3 player_of_week/season_audit.py \
+            --root "$GITHUB_WORKSPACE" \
+            --data-dir /tmp/cch_json \
+            --output /tmp/2026-county-championship-audit.json
+
+      - name: Save audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2026-county-championship-data-audit
+          path: /tmp/2026-county-championship-audit.json
+          if-no-files-found: error

@@ -1,0 +1,281 @@
+const DATA_ROOT = "data";
+let seasonData = null;
+let playerIndex = [];
+let awards = [];
+let showIneligible = false;
+
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined && text !== null) node.textContent = text;
+  return node;
+}
+function format(value, digits = 2) {
+  if (value === null || value === undefined || value === "") return "—";
+  const number = Number(value);
+  return Number.isFinite(number) ? number.toFixed(digits) : "—";
+}
+function parseCsv(source) {
+  const lines = source.trim().split(/\r?\n/);
+  if (lines.length < 2) return [];
+  const headers = lines.shift().split(",");
+  return lines.map(line => {
+    const cells = line.match(/("(?:[^"]|"")*"|[^,]*)(,|$)/g) || [];
+    const values = cells.map(cell => cell.replace(/,$/, "").replace(/^"|"$/g, "").replace(/""/g, '"'));
+    return Object.fromEntries(headers.map((header, i) => [header, values[i] ?? ""]));
+  });
+}
+async function getJson(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`Could not load ${path} (${response.status})`);
+  return response.json();
+}
+async function getText(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`Could not load ${path} (${response.status})`);
+  return response.text();
+}
+function setStatus(message, warning = false) {
+  const status = document.querySelector("#data-status");
+  status.replaceChildren(el("span", warning ? "status-dot warning" : "status-dot"), el("span", "", message));
+}
+function showAward(targetId, award, role) {
+  const card = document.getElementById(targetId);
+  const name = card.querySelector(".award-player h3");
+  const county = card.querySelector(".award-player p");
+  const score = card.querySelector(".award-score strong");
+  const stats = card.querySelector(".award-stats");
+  if (!award || !award.player) {
+    name.textContent = "No qualifying performance";
+    county.textContent = "—";
+    score.textContent = "—";
+    stats.textContent = "No award recorded for this gameweek.";
+    return;
+  }
+  name.textContent = award.player;
+  county.textContent = award.team || "County not recorded";
+  score.textContent = format(award.rating);
+  stats.textContent = role === "batter"
+    ? `${award.runs || 0} runs · Average ${format(award.average)} · SR ${format(award.strike_rate)}`
+    : `${award.wickets || 0} wickets · Average ${format(award.average)} · Economy ${format(award.economy)}`;
+}
+function renderAwards(rows) {
+  const seasonRows = rows.filter(row => Number(row.season) === Number(document.querySelector("#season-select").value));
+  const completed = seasonRows.filter(row => row.status === "Awarded");
+  if (!completed.length) {
+    document.querySelector("#gameweek-label").textContent = "No awards published yet";
+    showAward("batter-award", null, "batter");
+    showAward("bowler-award", null, "bowler");
+    return;
+  }
+  const latestWeek = Math.max(...completed.map(row => Number(row.gameweek)));
+  const weekRows = seasonRows.filter(row => Number(row.gameweek) === latestWeek);
+  document.querySelector("#gameweek-label").textContent = `Gameweek ${latestWeek}`;
+  showAward("batter-award", weekRows.find(row => row.award === "Batter of the Week"), "batter");
+  showAward("bowler-award", weekRows.find(row => row.award === "Bowler of the Week"), "bowler");
+}
+function playerTypeIcon(type) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 28 28");
+  svg.setAttribute("class", "role-icon");
+  svg.setAttribute("aria-hidden", "true");
+  const add = (tag, attrs) => {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    Object.entries(attrs).forEach(([key, value]) => node.setAttribute(key, value));
+    svg.append(node);
+  };
+  if (type === "batter" || type === "all-rounder") {
+    add("path", {d:"M7 21.8 5.9 20.7 17.1 5.3 19.7 3.8 22.1 6.2 20.6 8.8 5.2 20Z",fill:"#dcebd5",stroke:"#b7d7a5","stroke-width":".8"});
+    add("path", {d:"m18.2 4.2 2.5 2.5",stroke:"#78966f","stroke-width":"2.1","stroke-linecap":"round"});
+  }
+  if (type === "bowler" || type === "all-rounder") {
+    add("circle", {cx:"17.8",cy:"18.1",r:"6.1",fill:"#b7d7a5",stroke:"#e4eee1","stroke-width":".7"});
+    add("path", {d:"M14.1 13.4c2.8 2.2 4.7 4.2 7.3 9",fill:"none",stroke:"#6c8b66","stroke-width":"1.1"});
+  }
+  return svg;
+}
+function movementCell(row) {
+  const movement = row.movement || "new";
+  if (movement === "up") {
+    const amount = row.previous_rank ? row.previous_rank - row.rank : "";
+    return el("td", "movement movement-up", amount ? `↑ ${amount}` : "↑");
+  }
+  if (movement === "down") {
+    const amount = row.previous_rank ? row.rank - row.previous_rank : "";
+    return el("td", "movement movement-down", amount ? `↓ ${amount}` : "↓");
+  }
+  if (movement === "unchanged") return el("td", "movement movement-same", "—");
+  return el("td", "movement movement-new", "NEW");
+}
+function playerNameCell(row) {
+  const cell = el("td", "player-name");
+  cell.append(playerTypeIcon(row.player_type), document.createTextNode(row.player));
+  return cell;
+}
+function seasonFigures(row) {
+  const bat = row.batting;
+  const bowl = row.bowling;
+  const parts = [];
+  if (row.player_type === "batter" && bat) parts.push(`${bat.runs ?? "—"} runs · Avg ${format(bat.average)} · SR ${format(bat.strike_rate)}`);
+  else if (row.player_type === "bowler" && bowl) parts.push(`${bowl.wickets ?? "—"} wkts · Avg ${format(bowl.average)} · Econ ${format(bowl.economy)}`);
+  else if (row.player_type === "all-rounder") {
+    if (bat) parts.push(`${bat.runs ?? "—"} runs`);
+    if (bowl) parts.push(`${bowl.wickets ?? "—"} wkts`);
+  }
+  return parts.join(" · ") || "—";
+}
+function renderLeaderboard(data) {
+  const body = document.querySelector("#leaderboard-body");
+  body.replaceChildren();
+  const sourceRows = showIneligible ? (data?.overall_all || data?.overall || []) : (data?.overall || []);
+  const rows = sourceRows.slice(0, 10);
+  if (!rows.length) {
+    const tr = el("tr"), td = el("td", "empty-cell", "No eligible season rankings are available yet.");
+    td.colSpan = 7; tr.append(td); body.append(tr); return;
+  }
+  for (const row of rows) {
+    const tr = document.createElement("tr");
+    if (row.eligible === false) tr.classList.add("ineligible-row");
+    const cells = [
+      el("td", "position", String(row.rank ?? "—")),
+      movementCell(row),
+      playerNameCell(row),
+      el("td", "county", row.team),
+      el("td", "type", row.eligible === false ? `${row.player_type} · Below 75%` : row.player_type),
+      el("td", "figures", seasonFigures(row)),
+      el("td", "rating numeric", format(row.rating))
+    ];
+    cells.forEach(tr.appendChild.bind(tr));
+    body.append(tr);
+  }
+}
+function metricLine(label, value) {
+  return el("p", "", `${label}: ${value}`);
+}
+function disciplinePanel(label, data, type) {
+  const panel = el("div", "discipline");
+  panel.append(el("strong", "", label));
+  if (!data) {
+    panel.append(metricLine("Ranking", "No recorded figures"));
+    return panel;
+  }
+  const rank = data.rank ? `#${data.rank}` : (data.eligible ? "Eligible" : "Not eligible");
+  panel.append(metricLine("Ranking", rank));
+  panel.append(metricLine("Rating", `${format(data.rating)} / 100`));
+  if (type === "batting") {
+    panel.append(metricLine("Runs", data.runs ?? "—"));
+    panel.append(metricLine("Average", format(data.average)));
+    panel.append(metricLine("Strike rate", format(data.strike_rate)));
+    panel.append(metricLine("Team runs share", data.team_run_share == null ? "—" : `${format(data.team_run_share * 100, 1)}%`));
+  } else {
+    panel.append(metricLine("Wickets", data.wickets ?? "—"));
+    panel.append(metricLine("Average", format(data.average)));
+    panel.append(metricLine("Economy", format(data.economy)));
+    panel.append(metricLine("Team wickets share", data.team_wicket_share == null ? "—" : `${format(data.team_wicket_share * 100, 1)}%`));
+  }
+  panel.append(metricLine("Appearances", `${data.appearances ?? 0} / ${data.county_completed_matches ?? "—"} (need ${data.appearance_threshold ?? "—"})`));
+  return panel;
+}
+function renderSearch(query) {
+  const container = document.querySelector("#search-results");
+  container.replaceChildren();
+  const term = query.trim().toLocaleLowerCase();
+  if (!term) {
+    container.append(el("p", "muted", "Search the season's player records."));
+    return;
+  }
+  const matches = playerIndex.filter(row =>
+    (row.player || "").toLocaleLowerCase().includes(term) ||
+    (row.team || "").toLocaleLowerCase().includes(term)
+  ).slice(0, 20);
+  if (!matches.length) {
+    container.append(el("p", "muted", "No players found. Check the spelling or try a county name."));
+    return;
+  }
+  for (const row of matches) {
+    const card = el("article", "player-result");
+    const heading = el("h3", "search-player-heading");
+    heading.append(playerTypeIcon(row.player_type || (row.batting && row.bowling ? "all-rounder" : row.batting ? "batter" : "bowler")), document.createTextNode(row.player));
+    card.append(heading);
+    card.append(el("p", "subline", `${row.team}`));
+    const grid = el("div", "result-disciplines");
+    grid.append(disciplinePanel("BATTING", row.batting, "batting"));
+    grid.append(disciplinePanel("BOWLING", row.bowling, "bowling"));
+    card.append(grid);
+    container.append(card);
+  }
+  if (matches.length === 20) container.append(el("p", "muted", "Showing the first 20 matches. Refine your search to narrow the results."));
+}
+async function loadSeason() {
+  const season = document.querySelector("#season-select").value;
+  const root = `${DATA_ROOT}/${season}`;
+  setStatus(`Loading ${season} data`);
+  try {
+    const [seasonJson, playersJson] = await Promise.all([
+      getJson(`${root}/season.json`), getJson(`${root}/players.json`)
+    ]);
+    seasonData = seasonJson;
+    playerIndex = playersJson;
+    const disclaimer = document.querySelector("#season-disclaimer");
+    if (disclaimer) disclaimer.hidden = season !== "2026";
+    const types = new Map((seasonData.overall || []).map(row => [`${row.player_id}|${row.team}`, row.player_type]));
+    playerIndex.forEach(row => { row.player_type = types.get(`${row.player_id}|${row.team}`) || "player"; });
+    renderLeaderboard(seasonData);
+    renderAwards(awards);
+    if (seasonData.status === "Provisional") {
+      setStatus(`${season} season data is provisional · ${seasonData.matches.complete}/${seasonData.matches.scheduled} fixtures complete`, true);
+      document.querySelector("#leaderboard-note").textContent = showIneligible
+        ? "Provisional rankings. Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list."
+        : "Provisional rankings: incomplete fixtures are excluded and scores may change when data is updated.";
+    } else {
+      setStatus(`${season} season data complete`);
+      document.querySelector("#leaderboard-note").textContent = showIneligible
+        ? "Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list."
+        : "Rankings use the published scoring and eligibility rules.";
+    }
+    renderSearch(document.querySelector("#player-query").value);
+  } catch (error) {
+    seasonData = null;
+    playerIndex = [];
+    const disclaimer = document.querySelector("#season-disclaimer");
+    if (disclaimer) disclaimer.hidden = season !== "2026";
+    renderLeaderboard(null);
+    renderAwards(awards);
+    setStatus(`${season} data is not published yet`, true);
+    document.querySelector("#leaderboard-note").textContent = "The selected season's data has not been published yet.";
+    renderSearch(document.querySelector("#player-query").value);
+    console.error(error);
+  }
+}
+async function init() {
+  try {
+    awards = parseCsv(await getText("data/awards.csv"));
+  } catch (error) {
+    console.error(error);
+  }
+  await loadSeason();
+  document.querySelector("#season-select").addEventListener("change", () => {
+    showIneligible = false;
+    const toggle = document.querySelector("#toggle-ineligible");
+    if (toggle) { toggle.textContent = "Show players below 75%"; toggle.setAttribute("aria-pressed", "false"); }
+    loadSeason();
+  });
+  const toggle = document.querySelector("#toggle-ineligible");
+  if (toggle) toggle.addEventListener("click", () => {
+    showIneligible = !showIneligible;
+    toggle.textContent = showIneligible ? "Hide players below 75%" : "Show players below 75%";
+    toggle.setAttribute("aria-pressed", String(showIneligible));
+    renderLeaderboard(seasonData);
+    document.querySelector("#leaderboard-note").textContent = showIneligible
+      ? "Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list."
+      : "Rankings use the published scoring and eligibility rules.";
+  });
+  document.querySelector("#player-query").addEventListener("input", event => renderSearch(event.target.value));
+  document.querySelector("#clear-search").addEventListener("click", () => {
+    const input = document.querySelector("#player-query");
+    input.value = "";
+    renderSearch("");
+    input.focus();
+  });
+}
+init();
