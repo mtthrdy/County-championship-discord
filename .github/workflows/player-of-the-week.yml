@@ -54,18 +54,20 @@ jobs:
             https://cricsheet.org/register/names.csv \
             --output /tmp/cricsheet-register/names.csv
 
-      - name: Inspect player register and alternate ESPN endpoints
+      - name: Test ESPN full-name sources
         continue-on-error: true
         run: |
-          echo "Cricsheet register rows for TGR Clark:"
-          grep -i "ed8faea2" /tmp/cricsheet-register/people.csv /tmp/cricsheet-register/names.csv || true
           for url in \
-            "https://site.api.espn.com/apis/site/v2/sports/cricket/8048/athletes/303669" \
-            "https://sports.core.api.espn.com/v2/sports/cricket/leagues/eng.1/athletes/303669"; do
+            "https://hs-consumer-api.espncricinfo.com/v1/pages/player/home?playerId=1107572" \
+            "https://site.web.api.espn.com/apis/common/v3/sports/cricket/eng.1/athletes/1107572/overview" \
+            "https://www.espncricinfo.com/cricketers/player-name-1107572" \
+            "https://core.espnuk.org/v2/sports/cricket/athletes/1107572"; do
             echo "Testing $url"
-            curl --silent --show-error --location --max-time 20 -A "Mozilla/5.0" "$url" | head -c 1200 || true
+            curl --silent --show-error --location --max-time 20 -A "Mozilla/5.0" "$url" -o /tmp/espn-response || true
+            head -c 900 /tmp/espn-response 2>/dev/null || true
             echo
           done
+
       - name: Calculate player ratings and awards
         env:
           GAMEWEEK: ${{ inputs.gameweek }}
