@@ -8,3 +8,5 @@
 .movement{width:72px;text-align:center;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}.movement-up{color:var(--green)}.movement-down{color:var(--amber)}.movement-same{color:var(--muted)}.movement-new{color:var(--muted);font-size:9px;letter-spacing:.08em}
 
 .season-disclaimer{max-width:1280px;margin:0 auto;padding:16px clamp(20px,5vw,76px);border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.6}.season-disclaimer[hidden]{display:none}
+
+.leaderboard-actions{display:flex;align-items:center;gap:20px}.toggle-button{background:transparent;border:1px solid var(--line);color:var(--muted);padding:9px 12px;font:inherit;font-size:11px;cursor:pointer}.toggle-button:hover,.toggle-button[aria-pressed="true"]{border-color:var(--green);color:var(--green)}.ineligible-row{background:rgba(228,189,121,.09)}.ineligible-row td:first-child{color:var(--amber)}.ineligible-row .player-name{color:#e4bd79}@media(max-width:520px){.leaderboard-actions{flex-wrap:wrap;gap:12px}}
