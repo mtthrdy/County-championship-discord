@@ -194,7 +194,7 @@ def collect_stats(matches):
 
 
 def percentiles(rows, field, higher_is_better=True):
-    values = sorted((key, row[field]) for key, row in rows.items() if row.get(field) is not None)
+    values = sorted(((key, row[field]) for key, row in rows.items() if row.get(field) is not None), key=lambda item: item[1])
     n, result, i = len(values), {}, 0
     while i < n:
         j = i
