@@ -1,6 +1,11 @@
 name: County Championship Player Ratings
 
 on:
+  push:
+    paths:
+      - 'player_of_week/**'
+      - '.github/workflows/player-of-the-week.yml'
+      - '.github/workflows/gameweek-threads.yml'
   workflow_dispatch:
     inputs:
       gameweek:
