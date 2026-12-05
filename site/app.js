@@ -141,7 +141,7 @@ function renderLeaderboard(data) {
       movementCell(row),
       playerNameCell(row),
       el("td", "county", row.team),
-      el("td", "type", row.player_type),
+      el("td", "type", row.eligible === false ? `${row.player_type} · Below 75%` : row.player_type),
       el("td", "figures", seasonFigures(row)),
       el("td", "rating numeric", format(row.rating))
     ];
@@ -224,10 +224,14 @@ async function loadSeason() {
     renderAwards(awards);
     if (seasonData.status === "Provisional") {
       setStatus(`${season} season data is provisional · ${seasonData.matches.complete}/${seasonData.matches.scheduled} fixtures complete`, true);
-      document.querySelector("#leaderboard-note").textContent = "Provisional rankings: incomplete fixtures are excluded and scores may change when data is updated.";
+      document.querySelector("#leaderboard-note").textContent = showIneligible
+        ? "Provisional rankings. Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list."
+        : "Provisional rankings: incomplete fixtures are excluded and scores may change when data is updated.";
     } else {
       setStatus(`${season} season data complete`);
-      document.querySelector("#leaderboard-note").textContent = "Rankings use the published scoring and eligibility rules.";
+      document.querySelector("#leaderboard-note").textContent = showIneligible
+        ? "Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list."
+        : "Rankings use the published scoring and eligibility rules.";
     }
     renderSearch(document.querySelector("#player-query").value);
   } catch (error) {
@@ -262,6 +266,9 @@ async function init() {
     toggle.textContent = showIneligible ? "Hide players below 75%" : "Show players below 75%";
     toggle.setAttribute("aria-pressed", String(showIneligible));
     renderLeaderboard(seasonData);
+    document.querySelector("#leaderboard-note").textContent = showIneligible
+      ? "Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list."
+      : "Rankings use the published scoring and eligibility rules.";
   });
   document.querySelector("#player-query").addEventListener("input", event => renderSearch(event.target.value));
   document.querySelector("#clear-search").addEventListener("click", () => {
