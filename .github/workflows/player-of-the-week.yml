@@ -54,6 +54,16 @@ jobs:
             https://cricsheet.org/register/names.csv \
             --output /tmp/cricsheet-register/names.csv
 
+      - name: Check ESPN player-name endpoint
+        continue-on-error: true
+        run: |
+          curl --silent --show-error --location --max-time 20 \
+            -A "Mozilla/5.0" \
+            "https://site.web.api.espn.com/apis/common/v3/sports/cricket/eng.1/athletes/303669/overview" \
+            --output /tmp/espn-player.json || true
+          echo "ESPN player API response:"
+          head -c 1200 /tmp/espn-player.json 2>/dev/null || true
+          echo
       - name: Calculate player ratings and awards
         env:
           GAMEWEEK: ${{ inputs.gameweek }}
