@@ -101,25 +101,33 @@ class RatingEngineTests(unittest.TestCase):
             )
             self.assertEqual(load_player_names(people, names)["a-id"], "David Bedingham")
 
-    def test_shortest_registered_first_name_wins_when_variants_exist(self):
+    def test_ambiguous_registered_first_names_are_not_guessed(self):
         with tempfile.TemporaryDirectory() as folder:
             people = Path(folder) / "people.csv"
             names = Path(folder) / "names.csv"
             people.write_text(
-                "identifier,name,unique_name\na-id,TGR Clark,TGR Clark\n",
+                "identifier,name,unique_name\\na-id,TGR Clark,TGR Clark\\n",
                 encoding="utf-8",
             )
             names.write_text(
-                "identifier,name\na-id,Thomas Clark\na-id,Tom Clark\n",
+                "identifier,name\\na-id,Thomas Clark\\na-id,Tom Clark\\n",
                 encoding="utf-8",
             )
-            self.assertEqual(load_player_names(people, names)["a-id"], "Tom Clark")
+            self.assertNotIn("a-id", load_player_names(people, names))
 
-    def test_manual_player_name_overrides_are_used(self):
-        batting, _ = collect_stats([{
-            "obj": self.match, "match_id": "test-match", "division": "Division One"
-        }], {"a-id": "Martin Andersson"})
-        self.assertEqual(batting[("a-id", "Somerset")]["player"], "Martin Andersson")
+    def test_sam_cook_override_corrects_ambiguous_cricsheet_alias(self):
+        with tempfile.TemporaryDirectory() as folder:
+            people = Path(folder) / "people.csv"
+            names = Path(folder) / "names.csv"
+            people.write_text(
+                "identifier,name,unique_name\\n679cd31e,S Cook,S Cook\\n",
+                encoding="utf-8",
+            )
+            names.write_text(
+                "identifier,name\\n679cd31e,Jimmy Cook\\n679cd31e,S Cook\\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(load_player_names(people, names)["679cd31e"], "Sam Cook")
 
     def test_full_names_are_used_in_rating_rows(self):
         batting, _ = collect_stats([{
