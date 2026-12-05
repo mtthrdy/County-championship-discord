@@ -31,9 +31,9 @@ Each component is converted to a percentile within the relevant gameweek. The we
 
 | Component | Weight | Calculation |
 |---|---:|---|
-| Wickets | 45% | Wickets credited to the bowler |
-| Bowling average | 20% | Bowler's runs conceded divided by credited wickets; lower is better |
-| Economy | 15% | Runs conceded per six legal balls; lower is better |
+| Wickets | 40% | Wickets credited to the bowler |
+| Bowling average | 30% | Bowler's runs conceded divided by credited wickets; lower is better |
+| Economy | 10% | Runs conceded per six legal balls; lower is better |
 | Team-wicket share | 20% | Bowler's credited wickets divided by all bowler-credited wickets in the opposition innings in which they bowled |
 
 Bowler-credit dismissals are bowled, caught, caught and bowled, lbw, stumped and hit wicket. Run outs and other non-bowler-credit dismissals are excluded from the bowling wicket total and team-wicket-share denominator.
