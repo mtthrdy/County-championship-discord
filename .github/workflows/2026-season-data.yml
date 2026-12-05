@@ -12,6 +12,9 @@ on:
       - 'player_of_week/rating_engine.py'
       - '.github/workflows/2026-season-data.yml'
       - '.github/workflows/gameweek-threads.yml'
+      - 'site/**'
+      - 'docs/**'
+      - 'data/player-of-the-week/awards.csv'
   workflow_dispatch:
 
 permissions:
