@@ -89,6 +89,18 @@ def build_overall_leaderboard(batters, bowlers):
     return leaderboard
 
 
+def add_leaderboard_movement(rows, previous_ranks):
+    """Attach movement against the immediately preceding gameweek."""
+    current_ranks = {}
+    for row in rows:
+        key = (row["player_id"], row["team"])
+        previous = previous_ranks.get(key)
+        row["previous_rank"] = previous
+        row["movement"] = ("new" if previous is None else "up" if row["rank"] < previous else "down" if row["rank"] > previous else "unchanged")
+        current_ranks[key] = row["rank"]
+    return current_ranks
+
+
 def build_season(root, data_dir, register_dir=None):
     rounds = load_rounds(root / ".github/workflows/gameweek-threads.yml")
     archive = load_matches(data_dir)
@@ -190,17 +202,9 @@ def build_season(root, data_dir, register_dir=None):
             "wickets": True, "average": False, "economy": False, "team_wicket_share": True,
         })
         snapshot_overall = build_overall_leaderboard(snapshot_batters, snapshot_bowlers)
-        current_ranks = {}
+        current_ranks = add_leaderboard_movement(snapshot_overall, previous_ranks)
         snapshot_rows = []
         for row in snapshot_overall:
-            key = (row["player_id"], row["team"])
-            prior = previous_ranks.get(key)
-            movement = ("new" if prior is None else
-                        "up" if row["rank"] < prior else
-                        "down" if row["rank"] > prior else "unchanged")
-            row["previous_rank"] = prior
-            row["movement"] = movement
-            current_ranks[key] = row["rank"]
             snapshot_rows.append({
                 "player_id": row["player_id"], "player": row["player"],
                 "team": row["team"], "rank": row["rank"],
