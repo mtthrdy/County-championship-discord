@@ -93,6 +93,19 @@ function playerTypeIcon(type) {
   }
   return svg;
 }
+function movementCell(row) {
+  const movement = row.movement || "new";
+  if (movement === "up") {
+    const amount = row.previous_rank ? row.previous_rank - row.rank : "";
+    return el("td", "movement movement-up", amount ? `↑ ${amount}` : "↑");
+  }
+  if (movement === "down") {
+    const amount = row.previous_rank ? row.rank - row.previous_rank : "";
+    return el("td", "movement movement-down", amount ? `↓ ${amount}` : "↓");
+  }
+  if (movement === "unchanged") return el("td", "movement movement-same", "—");
+  return el("td", "movement movement-new", "NEW");
+}
 function playerNameCell(row) {
   const cell = el("td", "player-name");
   cell.append(playerTypeIcon(row.player_type), document.createTextNode(row.player));
@@ -116,12 +129,13 @@ function renderLeaderboard(data) {
   const rows = (data?.overall || []).slice(0, 10);
   if (!rows.length) {
     const tr = el("tr"), td = el("td", "empty-cell", "No eligible season rankings are available yet.");
-    td.colSpan = 6; tr.append(td); body.append(tr); return;
+    td.colSpan = 7; tr.append(td); body.append(tr); return;
   }
   for (const row of rows) {
     const tr = document.createElement("tr");
     const cells = [
       el("td", "position", String(row.rank ?? "—")),
+      movementCell(row),
       playerNameCell(row),
       el("td", "county", row.team),
       el("td", "type", row.player_type),
