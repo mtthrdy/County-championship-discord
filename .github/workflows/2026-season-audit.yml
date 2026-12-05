@@ -1,6 +1,14 @@
 name: Audit 2026 County Championship Data
 
 on:
+  push:
+    branches:
+      - 2026-county-championship-season
+    paths:
+      - 'player_of_week/season_audit.py'
+      - 'player_of_week/rating_engine.py'
+      - '.github/workflows/2026-season-audit.yml'
+      - '.github/workflows/gameweek-threads.yml'
   workflow_dispatch:
 
 permissions:
