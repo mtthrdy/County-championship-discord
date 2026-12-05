@@ -96,8 +96,48 @@ def match_round(number, round_data, archive):
 def player_id(info, name):
     return info.get("registry", {}).get("people", {}).get(name) or norm(name)
 
+def load_player_names(people_path, names_path):
+    """Map Cricsheet person IDs to readable first-name/surname display names."""
+    with people_path.open(newline="", encoding="utf-8") as f:
+        people = list(csv.DictReader(f))
+    variants = {}
+    with names_path.open(newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            variants.setdefault(row["identifier"], set()).add(row["name"].strip())
 
-def collect_stats(matches):
+    result = {}
+    for person in people:
+        identifier = person.get("identifier", "").strip()
+        primary = person.get("name", "").strip()
+        if not identifier or not primary:
+            continue
+        surname = primary.split()[-1]
+        candidates = set(variants.get(identifier, set()))
+        candidates.update(filter(None, (primary, person.get("unique_name", "").strip())))
+        full_names = set()
+        for candidate in candidates:
+            parts = candidate.split()
+            if len(parts) < 2 or norm(parts[-1]) != norm(surname):
+                continue
+            first = parts[0].strip(".")
+            # Exclude initials such as "D", "DG" and "D.G."; accept real first names.
+            if len(first) < 2 or not first[0].isalpha() or not first[1:].islower():
+                continue
+            full_names.add((first, parts[-1]))
+        first_names = {first.casefold() for first, _ in full_names}
+        if len(first_names) == 1 and full_names:
+            first, last = sorted(full_names, key=lambda pair: (len(pair[0]), pair[0]))[0]
+            result[identifier] = f"{first} {last}"
+    return result
+
+
+def display_player_name(info, name, player_names):
+    identifier = player_id(info, name)
+    return player_names.get(identifier, name)
+
+
+def collect_stats(matches, player_names=None):
+    player_names = player_names or {}
     batting, bowling = {}, {}
 
     def row_for(store, key, name, team):
@@ -127,11 +167,11 @@ def collect_stats(matches):
                     total_runs += total
 
                     bid, wid = player_id(info, batter), player_id(info, bowler)
-                    batters.add((bid, batter))
+                    batters.add((bid, display_player_name(info, batter, player_names)))
                     non_striker = ball.get("non_striker")
                     if non_striker:
-                        batters.add((player_id(info, non_striker), non_striker))
-                    bowlers.add((wid, bowler))
+                        batters.add((player_id(info, non_striker), display_player_name(info, non_striker, player_names)))
+                    bowlers.add((wid, display_player_name(info, bowler, player_names)))
 
                     wides = int(extras.get("wides", 0))
                     no_balls = int(extras.get("noballs", extras.get("no_balls", 0)))
@@ -233,13 +273,13 @@ def rate_players(rows, weights, directions):
     return result
 
 
-def build_week(number, round_data, archive, season):
+def build_week(number, round_data, archive, season, player_names=None):
     fixtures, errors = match_round(number, round_data, archive)
     if not fixtures:
         return None, errors or [f"Gameweek {number}: no complete matches available."]
 
     data_status = "Provisional" if errors else "Complete"
-    batting, bowling = collect_stats(fixtures)
+    batting, bowling = collect_stats(fixtures, player_names)
     batters = rate_players(batting, BAT_WEIGHTS, {
         "runs": True, "average": True, "strike_rate": True, "team_run_share": True
     })
@@ -352,6 +392,7 @@ def write_report(path, result, season, number):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--data-dir", required=True, type=Path)
+    parser.add_argument("--register-dir", type=Path, help="Directory containing Cricsheet people.csv and names.csv")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--gameweek", type=int)
     parser.add_argument("--today", default=date.today().isoformat())
@@ -359,6 +400,9 @@ def main():
 
     rounds = load_rounds(args.root / ".github/workflows/gameweek-threads.yml")
     archive = load_matches(args.data_dir)
+    player_names = (load_player_names(args.register_dir / "people.csv", args.register_dir / "names.csv")
+                    if args.register_dir else {})
+    print(f"Loaded {len(player_names)} full player names from the Cricsheet People Register.")
     today = date.fromisoformat(args.today)
     base = args.root / "data/player-of-the-week"
     ratings, awards = [], []
@@ -371,7 +415,7 @@ def main():
             continue
 
         season = int(start_s[:4])
-        result, errors = build_week(number, round_data, archive, season)
+        result, errors = build_week(number, round_data, archive, season, player_names)
         if errors:
             print(f"INCOMPLETE — Gameweek {number}: " + "; ".join(errors))
             continue
