@@ -101,6 +101,20 @@ class RatingEngineTests(unittest.TestCase):
             )
             self.assertEqual(load_player_names(people, names), {"a-id": "David Bedingham"})
 
+    def test_shortest_registered_first_name_wins_when_variants_exist(self):
+        with tempfile.TemporaryDirectory() as folder:
+            people = Path(folder) / "people.csv"
+            names = Path(folder) / "names.csv"
+            people.write_text(
+                "identifier,name,unique_name\\na-id,TGR Clark,TGR Clark\\n",
+                encoding="utf-8",
+            )
+            names.write_text(
+                "identifier,name\\na-id,Thomas Clark\\na-id,Tom Clark\\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(load_player_names(people, names), {"a-id": "Tom Clark"})
+
     def test_full_names_are_used_in_rating_rows(self):
         batting, _ = collect_stats([{
             "obj": self.match, "match_id": "test-match", "division": "Division One"
