@@ -182,7 +182,7 @@ async function loadSeason() {
 }
 async function init() {
   try {
-    awards = parseCsv(await getText("../data/player-of-the-week/awards.csv"));
+    awards = parseCsv(await getText("data/awards.csv"));
   } catch (error) {
     console.error(error);
   }
