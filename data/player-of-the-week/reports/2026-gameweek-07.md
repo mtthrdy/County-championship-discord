@@ -19,7 +19,7 @@ Matches included: 9
 | 5 | BJ Dawkins | Kent | 180 | 90.00 | 58.25 | 92.85 |
 | 6 | BA Raine | Durham | 106 | 106.00 | 79.10 | 92.57 |
 | 7 | CWJ Allison | Essex | 106 | 106.00 | 70.20 | 92.47 |
-| 8 | DP Hughes | Sussex | 128 | 64.00 | 64.00 | 92.42 |
+| 8 | Daniel Hughes | Sussex | 128 | 64.00 | 64.00 | 92.42 |
 | 9 | MJ Waite | Worcestershire | 124 | 124.00 | 58.77 | 92.37 |
 | 10 | BI Kellaway | Glamorgan | 181 | 90.50 | 54.19 | 92.12 |
 
@@ -34,7 +34,7 @@ Matches included: 9
 | 5 | S Snater | Essex | 7 | 10.14 | 2.60 | 90.88 |
 | 6 | C Overton | Somerset | 5 | 7.40 | 1.48 | 90.59 |
 | 7 | ER Bamber | Warwickshire | 8 | 15.00 | 2.79 | 89.67 |
-| 8 | KJ Abbott | Hampshire | 4 | 10.00 | 1.90 | 88.63 |
+| 8 | Kyle Abbott | Hampshire | 4 | 10.00 | 1.90 | 88.63 |
 | 9 | S Baker | Hampshire | 5 | 9.00 | 2.97 | 87.79 |
 | 10 | MJ Potts | Durham | 6 | 15.33 | 3.19 | 85.71 |
 

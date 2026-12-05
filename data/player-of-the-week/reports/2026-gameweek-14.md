@@ -16,10 +16,10 @@ Matches included: 9
 | 2 | MK Andersson | Derbyshire | 179 | 179.00 | 70.75 | 97.46 |
 | 3 | HG Duke | Middlesex | 138 | — | 85.71 | 96.45 |
 | 4 | SA Zaib | Northamptonshire | 134 | 67.00 | 75.28 | 95.53 |
-| 5 | HM Nicholls | Somerset | 126 | 126.00 | 85.71 | 95.14 |
+| 5 | Henry Nicholls | Somerset | 126 | 126.00 | 85.71 | 95.14 |
 | 6 | JF Thomas | Somerset | 155 | 77.50 | 65.40 | 94.59 |
 | 7 | TA Lammonby | Somerset | 143 | 71.50 | 66.20 | 93.97 |
-| 8 | JM Clarke | Nottinghamshire | 142 | 71.00 | 61.47 | 93.66 |
+| 8 | Joe Clarke | Nottinghamshire | 142 | 71.00 | 61.47 | 93.66 |
 | 9 | GJ Bell | Essex | 92 | 92.00 | 58.23 | 92.22 |
 | 10 | JS Lehmann | Hampshire | 135 | 135.00 | 51.14 | 92.10 |
 
@@ -31,7 +31,7 @@ Matches included: 9
 | 2 | GP Balderson | Lancashire | 8 | 9.38 | 1.97 | 93.92 |
 | 3 | Hasan Mahmud | Kent | 7 | 8.86 | 1.95 | 92.34 |
 | 4 | BW Aitchison | Derbyshire | 9 | 11.33 | 2.49 | 91.64 |
-| 5 | OP Stone | Nottinghamshire | 9 | 10.56 | 2.66 | 91.43 |
+| 5 | Olly Stone | Nottinghamshire | 9 | 10.56 | 2.66 | 91.43 |
 | 6 | WSA Williams | Gloucestershire | 7 | 7.43 | 2.09 | 91.26 |
 | 7 | C Overton | Somerset | 7 | 8.00 | 2.33 | 89.92 |
 | 8 | Kuldeep Yadav | Yorkshire | 10 | 12.00 | 3.08 | 89.65 |

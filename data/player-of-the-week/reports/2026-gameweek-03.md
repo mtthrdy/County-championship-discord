@@ -14,12 +14,12 @@ Matches included: 4
 |---:|---|---|---:|---:|---:|---:|
 | 1 | JJG Sales | Northamptonshire | 164 | 164.00 | 61.89 | 95.97 |
 | 2 | JEK Rew | Somerset | 145 | 72.50 | 69.05 | 92.01 |
-| 3 | KK Jennings | Lancashire | 148 | 148.00 | 51.93 | 92.01 |
-| 4 | SD Robson | Middlesex | 175 | 87.50 | 52.24 | 91.20 |
-| 5 | BJ Webster | Warwickshire | 105 | 52.50 | 75.00 | 90.00 |
+| 3 | Keaton Jennings | Lancashire | 148 | 148.00 | 51.93 | 92.01 |
+| 4 | Sam Robson | Middlesex | 175 | 87.50 | 52.24 | 91.20 |
+| 5 | Beau Webster | Warwickshire | 105 | 52.50 | 75.00 | 90.00 |
 | 6 | TB Abell | Somerset | 150 | 150.00 | 44.78 | 89.53 |
 | 7 | JL du Plooy | Middlesex | 117 | 117.00 | 63.59 | 89.49 |
-| 8 | NA McSweeney | Northamptonshire | 107 | 107.00 | 56.02 | 89.36 |
+| 8 | Nathan McSweeney | Northamptonshire | 107 | 107.00 | 56.02 | 89.36 |
 | 9 | JS Lehmann | Hampshire | 126 | 63.00 | 61.46 | 88.01 |
 | 10 | James Bracey | Gloucestershire | 126 | 63.00 | 50.00 | 87.45 |
 
@@ -28,10 +28,10 @@ Matches included: 4
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
 | 1 | GP Balderson | Lancashire | 9 | 12.11 | 2.44 | 93.98 |
-| 2 | JM Anderson | Lancashire | 7 | 9.00 | 1.91 | 93.29 |
-| 3 | L Gregory | Somerset | 8 | 10.88 | 3.11 | 89.81 |
+| 2 | James Anderson | Lancashire | 7 | 9.00 | 1.91 | 93.29 |
+| 3 | Lewis Gregory | Somerset | 8 | 10.88 | 3.11 | 89.81 |
 | 4 | KHD Barker | Warwickshire | 6 | 11.00 | 1.94 | 87.68 |
-| 5 | SJ Cook | Essex | 7 | 13.71 | 2.84 | 86.41 |
+| 5 | Jimmy Cook | Essex | 7 | 13.71 | 2.84 | 86.41 |
 | 6 | MD Taylor | Gloucestershire | 7 | 15.00 | 3.15 | 85.80 |
 | 7 | S Snater | Essex | 5 | 9.80 | 2.28 | 84.29 |
 | 8 | S Baker | Hampshire | 6 | 19.00 | 3.26 | 79.09 |

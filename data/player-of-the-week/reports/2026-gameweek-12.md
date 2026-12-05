@@ -9,38 +9,38 @@
 Matches included: 8
 
 ## Awards
-- **Batter of the Week:** DG Bedingham (Durham) — 97.40/100; 122 runs, average 122.00, strike rate 96.83.
-- **Bowler of the Week:** KJ Abbott (Hampshire) — 94.81/100; 5 wickets, average 8.00, economy 1.67.
+- **Batter of the Week:** David Bedingham (Durham) — 97.40/100; 122 runs, average 122.00, strike rate 96.83.
+- **Bowler of the Week:** Kyle Abbott (Hampshire) — 94.81/100; 5 wickets, average 8.00, economy 1.67.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | DG Bedingham | Durham | 122 | 122.00 | 96.83 | 97.40 |
-| 2 | JM Clarke | Nottinghamshire | 150 | 150.00 | 67.87 | 95.79 |
+| 1 | David Bedingham | Durham | 122 | 122.00 | 96.83 | 97.40 |
+| 2 | Joe Clarke | Nottinghamshire | 150 | 150.00 | 67.87 | 95.79 |
 | 3 | TGR Clark | Sussex | 100 | 100.00 | 95.24 | 95.04 |
 | 4 | R Vasconcelos | Northamptonshire | 119 | 119.00 | 72.56 | 94.09 |
-| 5 | NA McSweeney | Northamptonshire | 109 | 109.00 | 72.67 | 92.58 |
-| 6 | D Elgar | Essex | 113 | 113.00 | 59.16 | 91.87 |
-| 7 | Z Crawley | Kent | 89 | 89.00 | 74.17 | 91.79 |
-| 8 | BT Foakes | Surrey | 120 | 120.00 | 52.40 | 90.75 |
-| 9 | B Swanepoel | Worcestershire | 63 | — | 114.55 | 89.60 |
+| 5 | Nathan McSweeney | Northamptonshire | 109 | 109.00 | 72.67 | 92.58 |
+| 6 | Dean Elgar | Essex | 113 | 113.00 | 59.16 | 91.87 |
+| 7 | Zak Crawley | Kent | 89 | 89.00 | 74.17 | 91.79 |
+| 8 | Ben Foakes | Surrey | 120 | 120.00 | 52.40 | 90.75 |
+| 9 | Beyers Swanepoel | Worcestershire | 63 | — | 114.55 | 89.60 |
 | 10 | JS Lehmann | Hampshire | 87 | 87.00 | 72.50 | 89.35 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | KJ Abbott | Hampshire | 5 | 8.00 | 1.67 | 94.81 |
+| 1 | Kyle Abbott | Hampshire | 5 | 8.00 | 1.67 | 94.81 |
 | 2 | Kasey Aldridge | Durham | 9 | 7.00 | 3.15 | 93.32 |
 | 3 | RD Chahar | Surrey | 6 | 13.33 | 3.64 | 87.87 |
 | 4 | SF Hunt | Sussex | 5 | 15.80 | 2.55 | 86.85 |
-| 5 | SJ Cook | Essex | 5 | 18.80 | 2.24 | 86.82 |
+| 5 | Jimmy Cook | Essex | 5 | 18.80 | 2.24 | 86.82 |
 | 6 | S Baker | Hampshire | 4 | 9.25 | 2.67 | 86.47 |
-| 7 | OP Stone | Nottinghamshire | 5 | 9.80 | 3.77 | 86.14 |
+| 7 | Olly Stone | Nottinghamshire | 5 | 9.80 | 3.77 | 86.14 |
 | 8 | EV Jack | Hampshire | 4 | 10.25 | 2.56 | 86.11 |
 | 9 | HT Crocombe | Sussex | 6 | 18.17 | 3.52 | 83.91 |
-| 10 | B Swanepoel | Worcestershire | 4 | 9.25 | 3.58 | 83.04 |
+| 10 | Beyers Swanepoel | Worcestershire | 4 | 9.25 | 3.58 | 83.04 |
 
 ---
 PROVISIONAL: Ratings are relative only to players in the complete matches available; missing or incomplete fixtures are excluded. Awards may change if the missing data becomes available.

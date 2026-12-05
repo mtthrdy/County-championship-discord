@@ -5,20 +5,20 @@ Data status: Complete
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** BM Duckett (Nottinghamshire) — 96.37/100; 245 runs, average 245.00, strike rate 66.22.
+- **Batter of the Week:** Ben Duckett (Nottinghamshire) — 96.37/100; 245 runs, average 245.00, strike rate 66.22.
 - **Bowler of the Week:** JPA Taylor (Kent) — 95.98/100; 10 wickets, average 10.60, economy 2.45.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | BM Duckett | Nottinghamshire | 245 | 245.00 | 66.22 | 96.37 |
+| 1 | Ben Duckett | Nottinghamshire | 245 | 245.00 | 66.22 | 96.37 |
 | 2 | TS Muyeye | Kent | 198 | 99.00 | 73.33 | 96.32 |
 | 3 | MJJ Critchley | Essex | 117 | 117.00 | 95.90 | 95.62 |
 | 4 | BD Guest | Derbyshire | 141 | 141.00 | 81.03 | 95.36 |
 | 5 | BS McKinney | Durham | 101 | 101.00 | 107.45 | 93.83 |
 | 6 | SR Hain | Warwickshire | 221 | 221.00 | 53.12 | 93.76 |
-| 7 | DP Hughes | Sussex | 136 | 68.00 | 83.44 | 93.18 |
+| 7 | Daniel Hughes | Sussex | 136 | 68.00 | 83.44 | 93.18 |
 | 8 | BC Brown | Hampshire | 130 | 130.00 | 63.41 | 93.08 |
 | 9 | JA Simpson | Sussex | 114 | — | 80.85 | 92.98 |
 | 10 | BBA Geddes | Middlesex | 85 | 85.00 | 88.54 | 92.37 |
@@ -30,12 +30,12 @@ Matches included: 9
 | 1 | JPA Taylor | Kent | 10 | 10.60 | 2.45 | 95.98 |
 | 2 | OJ Hannon-Dalby | Warwickshire | 7 | 10.14 | 2.22 | 93.63 |
 | 3 | RF Higgins | Middlesex | 7 | 10.71 | 2.08 | 93.55 |
-| 4 | KJ Abbott | Hampshire | 6 | 13.33 | 2.11 | 91.94 |
-| 5 | DJ Worrall | Surrey | 7 | 16.14 | 2.51 | 91.32 |
+| 4 | Kyle Abbott | Hampshire | 6 | 13.33 | 2.11 | 91.94 |
+| 5 | Daniel Worrall | Surrey | 7 | 16.14 | 2.51 | 91.32 |
 | 6 | CF Parkinson | Durham | 6 | 8.50 | 1.82 | 90.78 |
 | 7 | WSA Williams | Gloucestershire | 7 | 16.43 | 2.52 | 90.13 |
 | 8 | BA Raine | Durham | 6 | 13.50 | 1.98 | 88.42 |
-| 9 | M Pretorius | Somerset | 7 | 17.71 | 2.70 | 88.18 |
+| 9 | Migael Pretorius | Somerset | 7 | 17.71 | 2.70 | 88.18 |
 | 10 | ER Bamber | Warwickshire | 6 | 16.00 | 3.00 | 82.59 |
 
 ---

@@ -14,7 +14,7 @@ Matches included: 9
 |---:|---|---|---:|---:|---:|---:|
 | 1 | JA Haynes | Nottinghamshire | 159 | 159.00 | 86.89 | 98.51 |
 | 2 | James Bracey | Gloucestershire | 217 | 217.00 | 69.33 | 97.55 |
-| 3 | H Hameed | Nottinghamshire | 148 | 148.00 | 79.14 | 96.93 |
+| 3 | Haseeb Hameed | Nottinghamshire | 148 | 148.00 | 79.14 | 96.93 |
 | 4 | MJJ Critchley | Essex | 115 | 115.00 | 67.25 | 95.29 |
 | 5 | LA Patterson-White | Nottinghamshire | 111 | — | 64.16 | 93.13 |
 | 6 | SA Northeast | Kent | 175 | 87.50 | 53.52 | 92.66 |
@@ -31,7 +31,7 @@ Matches included: 9
 | 2 | TG Helm | Middlesex | 8 | 9.50 | 2.71 | 92.53 |
 | 3 | CF Parkinson | Durham | 8 | 11.50 | 2.63 | 91.76 |
 | 4 | R Sai Kishore | Gloucestershire | 7 | 11.29 | 1.93 | 90.86 |
-| 5 | YS Chahal | Northamptonshire | 9 | 13.33 | 2.85 | 90.01 |
+| 5 | Yuzvendra Chahal | Northamptonshire | 9 | 13.33 | 2.85 | 90.01 |
 | 6 | OJ Price | Gloucestershire | 9 | 11.56 | 3.01 | 89.55 |
 | 7 | TE Lawes | Surrey | 6 | 8.17 | 2.16 | 87.02 |
 | 8 | DY Pennington | Nottinghamshire | 5 | 9.80 | 2.13 | 86.73 |

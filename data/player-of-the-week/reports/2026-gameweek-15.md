@@ -13,10 +13,10 @@ Matches included: 9
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
 | 1 | DJ Ahmed | Gloucestershire | 132 | 132.00 | 81.48 | 97.22 |
-| 2 | MA Agarwal | Durham | 186 | 93.00 | 78.81 | 96.53 |
+| 2 | Mayank Agarwal | Durham | 186 | 93.00 | 78.81 | 96.53 |
 | 3 | BW Aitchison | Derbyshire | 106 | 106.00 | 80.30 | 95.44 |
 | 4 | WL Madsen | Derbyshire | 167 | 83.50 | 69.01 | 94.05 |
-| 5 | MS Crane | Glamorgan | 115 | 115.00 | 82.73 | 93.54 |
+| 5 | Mason Crane | Glamorgan | 115 | 115.00 | 82.73 | 93.54 |
 | 6 | RS Patel | Surrey | 158 | 79.00 | 63.20 | 93.03 |
 | 7 | R Vasconcelos | Northamptonshire | 190 | 95.00 | 51.91 | 92.15 |
 | 8 | HG Duke | Middlesex | 124 | 62.00 | 69.27 | 90.77 |
@@ -33,7 +33,7 @@ Matches included: 9
 | 4 | ME Milnes | Kent | 7 | 12.86 | 2.61 | 90.13 |
 | 5 | Khaled Ahmed | Kent | 8 | 11.75 | 3.05 | 90.10 |
 | 6 | A Karvelas | Sussex | 6 | 11.83 | 1.87 | 89.77 |
-| 7 | BA Stokes | Durham | 6 | 15.83 | 2.97 | 86.22 |
+| 7 | Ben Stokes | Durham | 6 | 15.83 | 2.97 | 86.22 |
 | 8 | RF Higgins | Middlesex | 6 | 12.50 | 2.88 | 86.02 |
 | 9 | BO Coad | Yorkshire | 5 | 11.40 | 1.68 | 85.31 |
 | 10 | BG Randell | Derbyshire | 6 | 17.00 | 2.91 | 84.88 |

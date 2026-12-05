@@ -32,10 +32,10 @@ Matches included: 8
 | 3 | MJ Potts | Durham | 10 | 9.30 | 2.78 | 93.98 |
 | 4 | TJ Haines | Sussex | 5 | 3.40 | 1.13 | 89.63 |
 | 5 | Kasey Aldridge | Durham | 6 | 8.83 | 2.69 | 88.93 |
-| 6 | KJ Dudgeon | Kent | 6 | 8.83 | 2.79 | 88.61 |
-| 7 | JM Anderson | Lancashire | 5 | 11.60 | 1.87 | 86.80 |
+| 6 | Keith Dudgeon | Kent | 6 | 8.83 | 2.79 | 88.61 |
+| 7 | James Anderson | Lancashire | 5 | 11.60 | 1.87 | 86.80 |
 | 8 | F O'Neill | Nottinghamshire | 7 | 18.71 | 3.20 | 85.56 |
-| 9 | TS Roland-Jones | Middlesex | 5 | 12.40 | 2.21 | 85.36 |
+| 9 | Toby Roland-Jones | Middlesex | 5 | 12.40 | 2.21 | 85.36 |
 | 10 | BW Aitchison | Derbyshire | 5 | 14.80 | 2.85 | 84.85 |
 
 ---

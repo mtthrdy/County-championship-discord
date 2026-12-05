@@ -14,12 +14,12 @@ Matches included: 9
 |---:|---|---|---:|---:|---:|---:|
 | 1 | DH Lategan | Worcestershire | 159 | 79.50 | 81.54 | 97.79 |
 | 2 | BS McKinney | Durham | 148 | 74.00 | 80.87 | 97.08 |
-| 3 | BA Stokes | Durham | 119 | 119.00 | 102.59 | 96.52 |
+| 3 | Ben Stokes | Durham | 119 | 119.00 | 102.59 | 96.52 |
 | 4 | James Bracey | Gloucestershire | 127 | 63.50 | 83.01 | 95.72 |
 | 5 | JF Thomas | Somerset | 141 | 70.50 | 73.82 | 95.54 |
 | 6 | GA Bartlett | Northamptonshire | 124 | 124.00 | 71.68 | 95.17 |
 | 7 | JD Libby | Worcestershire | 127 | 127.00 | 57.47 | 93.74 |
-| 8 | OJ Pope | Surrey | 111 | 55.50 | 79.86 | 93.33 |
+| 8 | Ollie Pope | Surrey | 111 | 55.50 | 79.86 | 93.33 |
 | 9 | TJ Haines | Sussex | 116 | 58.00 | 58.29 | 92.19 |
 | 10 | JB Cracknell | Middlesex | 103 | 103.00 | 70.55 | 91.71 |
 
@@ -28,14 +28,14 @@ Matches included: 9
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
 | 1 | IG Holland | Leicestershire | 9 | 5.44 | 1.32 | 98.14 |
-| 2 | MJ Leach | Somerset | 9 | 13.11 | 1.73 | 94.10 |
-| 3 | OP Stone | Nottinghamshire | 10 | 9.40 | 2.65 | 93.74 |
+| 2 | Jack Leach | Somerset | 9 | 13.11 | 1.73 | 94.10 |
+| 3 | Olly Stone | Nottinghamshire | 10 | 9.40 | 2.65 | 93.74 |
 | 4 | MJ Potts | Durham | 8 | 8.50 | 2.46 | 93.73 |
-| 5 | BA Stokes | Durham | 7 | 4.43 | 2.70 | 91.38 |
+| 5 | Ben Stokes | Durham | 7 | 4.43 | 2.70 | 91.38 |
 | 6 | GCH Hill | Yorkshire | 6 | 9.67 | 1.57 | 89.12 |
 | 7 | SF Hunt | Sussex | 9 | 10.56 | 3.39 | 88.13 |
 | 8 | BW Sanderson | Northamptonshire | 6 | 11.83 | 2.37 | 87.08 |
-| 9 | DJ Worrall | Surrey | 6 | 13.33 | 2.00 | 86.03 |
+| 9 | Daniel Worrall | Surrey | 6 | 13.33 | 2.00 | 86.03 |
 | 10 | BMJ Allison | Worcestershire | 6 | 14.83 | 2.42 | 85.77 |
 
 ---
