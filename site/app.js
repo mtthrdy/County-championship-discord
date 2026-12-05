@@ -73,6 +73,31 @@ function renderAwards(rows) {
   showAward("batter-award", weekRows.find(row => row.award === "Batter of the Week"), "batter");
   showAward("bowler-award", weekRows.find(row => row.award === "Bowler of the Week"), "bowler");
 }
+function playerTypeIcon(type) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 28 28");
+  svg.setAttribute("class", "role-icon");
+  svg.setAttribute("aria-hidden", "true");
+  const add = (tag, attrs) => {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    Object.entries(attrs).forEach(([key, value]) => node.setAttribute(key, value));
+    svg.append(node);
+  };
+  if (type === "batter" || type === "all-rounder") {
+    add("path", {d:"M7 21.8 5.9 20.7 17.1 5.3 19.7 3.8 22.1 6.2 20.6 8.8 5.2 20Z",fill:"#dcebd5",stroke:"#b7d7a5","stroke-width":".8"});
+    add("path", {d:"m18.2 4.2 2.5 2.5",stroke:"#78966f","stroke-width":"2.1","stroke-linecap":"round"});
+  }
+  if (type === "bowler" || type === "all-rounder") {
+    add("circle", {cx:"17.8",cy:"18.1",r:"6.1",fill:"#b7d7a5",stroke:"#e4eee1","stroke-width":".7"});
+    add("path", {d:"M14.1 13.4c2.8 2.2 4.7 4.2 7.3 9",fill:"none",stroke:"#6c8b66","stroke-width":"1.1"});
+  }
+  return svg;
+}
+function playerNameCell(row) {
+  const cell = el("td", "player-name");
+  cell.append(playerTypeIcon(row.player_type), document.createTextNode(row.player));
+  return cell;
+}
 function renderLeaderboard(data) {
   const body = document.querySelector("#leaderboard-body");
   body.replaceChildren();
@@ -85,7 +110,7 @@ function renderLeaderboard(data) {
     const tr = document.createElement("tr");
     const cells = [
       el("td", "position", String(row.rank ?? "—")),
-      el("td", "player-name", row.player),
+      playerNameCell(row),
       el("td", "county", row.team),
       el("td", "type", row.player_type),
       el("td", "rating numeric", format(row.rating))
@@ -139,7 +164,9 @@ function renderSearch(query) {
   }
   for (const row of matches) {
     const card = el("article", "player-result");
-    card.append(el("h3", "", row.player));
+    const heading = el("h3", "search-player-heading");
+    heading.append(playerTypeIcon(row.player_type || (row.batting && row.bowling ? "all-rounder" : row.batting ? "batter" : "bowler")), document.createTextNode(row.player));
+    card.append(heading);
     card.append(el("p", "subline", `${row.team}`));
     const grid = el("div", "result-disciplines");
     grid.append(disciplinePanel("BATTING", row.batting, "batting"));
