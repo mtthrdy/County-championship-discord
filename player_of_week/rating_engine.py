@@ -124,9 +124,9 @@ def load_player_names(people_path, names_path):
             if len(first) < 2 or not first[0].isalpha() or not first[1:].islower():
                 continue
             full_names.add((first, parts[-1]))
-        first_names = {first.casefold() for first, _ in full_names}
-        if len(first_names) == 1 and full_names:
-            first, last = sorted(full_names, key=lambda pair: (len(pair[0]), pair[0]))[0]
+        if full_names:
+            # Prefer the shortest registered first-name form (e.g. "Tom" over "Thomas").
+            first, last = sorted(full_names, key=lambda pair: (len(pair[0]), pair[0].casefold()))[0]
             result[identifier] = f"{first} {last}"
     return result
 
