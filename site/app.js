@@ -140,7 +140,7 @@ function renderSearch(query) {
   for (const row of matches) {
     const card = el("article", "player-result");
     card.append(el("h3", "", row.player));
-    card.append(el("p", "subline", `${row.team} · ${row.player_id}`));
+    card.append(el("p", "subline", `${row.team}`));
     const grid = el("div", "result-disciplines");
     grid.append(disciplinePanel("BATTING", row.batting, "batting"));
     grid.append(disciplinePanel("BOWLING", row.bowling, "bowling"));
