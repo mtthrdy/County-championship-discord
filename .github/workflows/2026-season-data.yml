@@ -6,6 +6,7 @@ on:
       - main
   push:
     branches:
+      - main
       - 2026-county-championship-season
     paths:
       - 'player_of_week/season_engine.py'
@@ -20,6 +21,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   build-season:
@@ -66,7 +69,7 @@ jobs:
           if-no-files-found: error
 
       - name: Publish season data to the app branch
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
           mkdir -p site/data/2026
           cp data/player-of-the-week/awards.csv site/data/awards.csv
@@ -81,4 +84,19 @@ jobs:
             git commit -m "Publish refreshed 2026 season data"
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push
+
+      - name: Configure GitHub Pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Upload app for deployment
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+      - name: Deploy app to GitHub Pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        id: deployment
+        uses: actions/deploy-pages@v4
           fi
