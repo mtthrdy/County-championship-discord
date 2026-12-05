@@ -1,6 +1,6 @@
 import unittest
 
-from season_engine import appearance_threshold, is_eligible, build_overall_leaderboard
+from season_engine import appearance_threshold, is_eligible, build_overall_leaderboard, add_leaderboard_movement
 
 
 class SeasonEligibilityTests(unittest.TestCase):
@@ -66,6 +66,23 @@ class SeasonEligibilityTests(unittest.TestCase):
         result = build_overall_leaderboard([batter], [bowler])
         self.assertEqual(result[0]["player_type"], "batter")
         self.assertEqual(result[0]["rating"], 88.0)
+
+    def test_movement_compares_with_immediately_previous_gameweek(self):
+        current = [
+            {"player_id": "a", "team": "Somerset", "rank": 1},
+            {"player_id": "b", "team": "Durham", "rank": 3},
+            {"player_id": "c", "team": "Essex", "rank": 4},
+            {"player_id": "d", "team": "Kent", "rank": 2},
+        ]
+        previous = {
+            ("a", "Somerset"): 2,
+            ("b", "Durham"): 3,
+            ("c", "Essex"): 1,
+        }
+        next_previous = add_leaderboard_movement(current, previous)
+        self.assertEqual([row["movement"] for row in current], ["up", "unchanged", "down", "new"])
+        self.assertEqual([row["previous_rank"] for row in current], [2, 3, 1, None])
+        self.assertEqual(next_previous[("a", "Somerset")], 1)
 
 
 if __name__ == "__main__":
