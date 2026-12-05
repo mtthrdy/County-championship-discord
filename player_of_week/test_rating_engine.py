@@ -115,6 +115,12 @@ class RatingEngineTests(unittest.TestCase):
             )
             self.assertEqual(load_player_names(people, names), {"a-id": "Tom Clark"})
 
+    def test_manual_player_name_overrides_are_used(self):
+        batting, _ = collect_stats([{
+            "obj": self.match, "match_id": "test-match", "division": "Division One"
+        }], {"a-id": "Martin Andersson"})
+        self.assertEqual(batting[("a-id", "Somerset")]["player"], "Martin Andersson")
+
     def test_full_names_are_used_in_rating_rows(self):
         batting, _ = collect_stats([{
             "obj": self.match, "match_id": "test-match", "division": "Division One"
