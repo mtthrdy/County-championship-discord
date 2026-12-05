@@ -3,38 +3,38 @@
 Matches included: 4
 
 ## Awards
-- **Batter of the Week:** JJ Bohannon (Lancashire) — 97.69/100; 52 runs, average 26.00, strike rate 43.70.
-- **Bowler of the Week:** Codi Yusuf (Hampshire) — 63.99/100; 3 wickets, average 38.00, economy 3.56.
+- **Batter of the Week:** JJG Sales (Northamptonshire) — 95.97/100; 164 runs, average 164.00, strike rate 61.89.
+- **Bowler of the Week:** GP Balderson (Lancashire) — 93.98/100; 9 wickets, average 12.11, economy 2.44.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | BG Charlesworth | Gloucestershire | 39 | 19.50 | 36.45 | 100.00 |
-| 2 | HPN Singh | Lancashire | 0 | 0.00 | 0.00 | 98.85 |
-| 3 | JJ Bohannon | Lancashire | 52 | 26.00 | 43.70 | 97.69 |
-| 4 | CG Harrison | Northamptonshire | 0 | 0.00 | 0.00 | 96.54 |
-| 5 | Codi Yusuf | Hampshire | 20 | 20.00 | 34.48 | 95.39 |
-| 6 | OW Sutton | Lancashire | 19 | 19.00 | 46.34 | 94.23 |
-| 7 | BA Mayes | Hampshire | 34 | 17.00 | 45.33 | 93.08 |
-| 8 | R Vasconcelos | Northamptonshire | 27 | 27.00 | 93.10 | 91.93 |
-| 9 | C Overton | Somerset | 34 | 17.00 | 49.28 | 90.77 |
-| 10 | NA McSweeney | Northamptonshire | 107 | 107.00 | 56.02 | 89.62 |
+| 1 | JJG Sales | Northamptonshire | 164 | 164.00 | 61.89 | 95.97 |
+| 2 | JEK Rew | Somerset | 145 | 72.50 | 69.05 | 92.01 |
+| 3 | KK Jennings | Lancashire | 148 | 148.00 | 51.93 | 92.01 |
+| 4 | SD Robson | Middlesex | 175 | 87.50 | 52.24 | 91.20 |
+| 5 | BJ Webster | Warwickshire | 105 | 52.50 | 75.00 | 90.00 |
+| 6 | TB Abell | Somerset | 150 | 150.00 | 44.78 | 89.53 |
+| 7 | JL du Plooy | Middlesex | 117 | 117.00 | 63.59 | 89.49 |
+| 8 | NA McSweeney | Northamptonshire | 107 | 107.00 | 56.02 | 89.36 |
+| 9 | JS Lehmann | Hampshire | 126 | 63.00 | 61.46 | 88.01 |
+| 10 | James Bracey | Gloucestershire | 126 | 63.00 | 50.00 | 87.45 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | JJ Bohannon | Lancashire | 0 | — | 7.00 | 81.25 |
-| 2 | OW Sutton | Lancashire | 0 | — | 4.00 | 77.57 |
-| 3 | NA McSweeney | Northamptonshire | 0 | — | 4.50 | 75.12 |
-| 4 | LBK Hollman | Middlesex | 0 | — | 9.25 | 69.79 |
-| 5 | AR Shetty | Lancashire | 0 | — | 3.79 | 69.42 |
-| 6 | SA Zaib | Northamptonshire | 0 | — | 2.07 | 64.09 |
-| 7 | Codi Yusuf | Hampshire | 3 | 38.00 | 3.56 | 63.99 |
-| 8 | CG Harrison | Northamptonshire | 3 | 46.67 | 3.11 | 63.58 |
-| 9 | C Overton | Somerset | 3 | 32.33 | 3.23 | 62.10 |
-| 10 | BW Sanderson | Northamptonshire | 5 | 21.40 | 2.97 | 60.66 |
+| 1 | GP Balderson | Lancashire | 9 | 12.11 | 2.44 | 93.98 |
+| 2 | JM Anderson | Lancashire | 7 | 9.00 | 1.91 | 93.29 |
+| 3 | L Gregory | Somerset | 8 | 10.88 | 3.11 | 89.81 |
+| 4 | KHD Barker | Warwickshire | 6 | 11.00 | 1.94 | 87.68 |
+| 5 | SJ Cook | Essex | 7 | 13.71 | 2.84 | 86.41 |
+| 6 | MD Taylor | Gloucestershire | 7 | 15.00 | 3.15 | 85.80 |
+| 7 | S Snater | Essex | 5 | 9.80 | 2.28 | 84.29 |
+| 8 | S Baker | Hampshire | 6 | 19.00 | 3.26 | 79.09 |
+| 9 | JA Porter | Essex | 5 | 18.00 | 2.73 | 78.43 |
+| 10 | BW Sanderson | Northamptonshire | 5 | 21.40 | 2.97 | 77.97 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.

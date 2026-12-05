@@ -3,38 +3,38 @@
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** BG Charlesworth (Gloucestershire) — 100.00/100; 91 runs, average 45.50, strike rate 52.30.
-- **Bowler of the Week:** ZJ Chappell (Derbyshire) — 64.79/100; 5 wickets, average 14.00, economy 1.76.
+- **Batter of the Week:** BM Duckett (Nottinghamshire) — 96.37/100; 245 runs, average 245.00, strike rate 66.22.
+- **Bowler of the Week:** JPA Taylor (Kent) — 95.98/100; 10 wickets, average 10.60, economy 2.45.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | BG Charlesworth | Gloucestershire | 91 | 45.50 | 52.30 | 100.00 |
-| 2 | ZJ Chappell | Derbyshire | 8 | — | 160.00 | 99.49 |
-| 3 | JA Haynes | Nottinghamshire | 135 | 67.50 | 58.70 | 99.09 |
-| 4 | H Hameed | Nottinghamshire | 19 | 9.50 | 42.22 | 98.57 |
-| 5 | JJ Bohannon | Lancashire | 17 | 8.50 | 32.69 | 98.05 |
-| 6 | MA Cohen | Kent | 18 | 18.00 | 36.73 | 97.52 |
-| 7 | AY Patel | Leicestershire | 25 | 12.50 | 42.37 | 97.00 |
-| 8 | MT Stanley | Lancashire | 9 | 4.50 | 14.75 | 96.48 |
-| 9 | CG Harrison | Northamptonshire | 144 | 72.00 | 40.79 | 95.95 |
-| 10 | Kashif Ali | Worcestershire | 28 | 14.00 | 68.29 | 95.43 |
+| 1 | BM Duckett | Nottinghamshire | 245 | 245.00 | 66.22 | 96.37 |
+| 2 | TS Muyeye | Kent | 198 | 99.00 | 73.33 | 96.32 |
+| 3 | MJJ Critchley | Essex | 117 | 117.00 | 95.90 | 95.62 |
+| 4 | BD Guest | Derbyshire | 141 | 141.00 | 81.03 | 95.36 |
+| 5 | BS McKinney | Durham | 101 | 101.00 | 107.45 | 93.83 |
+| 6 | SR Hain | Warwickshire | 221 | 221.00 | 53.12 | 93.76 |
+| 7 | DP Hughes | Sussex | 136 | 68.00 | 83.44 | 93.18 |
+| 8 | BC Brown | Hampshire | 130 | 130.00 | 63.41 | 93.08 |
+| 9 | JA Simpson | Sussex | 114 | — | 80.85 | 92.98 |
+| 10 | BBA Geddes | Middlesex | 85 | 85.00 | 88.54 | 92.37 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Codi Yusuf | Hampshire | 0 | — | 4.26 | 77.84 |
-| 2 | BI Kellaway | Glamorgan | 0 | — | 3.62 | 76.14 |
-| 3 | GL van Buuren | Gloucestershire | 0 | — | 3.14 | 66.85 |
-| 4 | MJJ Critchley | Essex | 0 | — | 3.00 | 66.68 |
-| 5 | BG Charlesworth | Gloucestershire | 2 | 34.00 | 4.86 | 65.00 |
-| 6 | ZJ Chappell | Derbyshire | 5 | 14.00 | 1.76 | 64.79 |
-| 7 | MA Cohen | Kent | 2 | 52.00 | 3.06 | 64.58 |
-| 8 | MT Stanley | Lancashire | 3 | 21.00 | 5.25 | 64.36 |
-| 9 | EWO Middleton | Gloucestershire | 0 | — | 4.36 | 64.20 |
-| 10 | AY Patel | Leicestershire | 3 | 37.33 | 4.20 | 64.16 |
+| 1 | JPA Taylor | Kent | 10 | 10.60 | 2.45 | 95.98 |
+| 2 | OJ Hannon-Dalby | Warwickshire | 7 | 10.14 | 2.22 | 93.63 |
+| 3 | RF Higgins | Middlesex | 7 | 10.71 | 2.08 | 93.55 |
+| 4 | KJ Abbott | Hampshire | 6 | 13.33 | 2.11 | 91.94 |
+| 5 | DJ Worrall | Surrey | 7 | 16.14 | 2.51 | 91.32 |
+| 6 | CF Parkinson | Durham | 6 | 8.50 | 1.82 | 90.78 |
+| 7 | WSA Williams | Gloucestershire | 7 | 16.43 | 2.52 | 90.13 |
+| 8 | BA Raine | Durham | 6 | 13.50 | 1.98 | 88.42 |
+| 9 | M Pretorius | Somerset | 7 | 17.71 | 2.70 | 88.18 |
+| 10 | ER Bamber | Warwickshire | 6 | 16.00 | 3.00 | 82.59 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.

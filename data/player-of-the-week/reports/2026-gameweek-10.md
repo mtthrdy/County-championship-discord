@@ -3,38 +3,38 @@
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** JA Haynes (Nottinghamshire) — 100.00/100; 137 runs, average —, strike rate 66.50.
-- **Bowler of the Week:** AY Patel (Leicestershire) — 64.38/100; 4 wickets, average 19.25, economy 2.96.
+- **Batter of the Week:** MDE Holden (Middlesex) — 97.18/100; 191 runs, average 95.50, strike rate 73.18.
+- **Bowler of the Week:** KJ Abbott (Hampshire) — 98.51/100; 9 wickets, average 6.11, economy 1.78.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | JA Haynes | Nottinghamshire | 137 | — | 66.50 | 100.00 |
-| 2 | TE Lawes | Surrey | 66 | — | 78.57 | 99.50 |
-| 3 | H Hameed | Nottinghamshire | 89 | 89.00 | 43.63 | 99.25 |
-| 4 | Harry Singh | Lancashire | 40 | 20.00 | 37.74 | 98.75 |
-| 5 | JJ Bohannon | Lancashire | 19 | 9.50 | 54.29 | 98.17 |
-| 6 | AY Patel | Leicestershire | 1 | — | 16.67 | 97.51 |
-| 7 | MT Stanley | Lancashire | 19 | 9.50 | 44.19 | 97.43 |
-| 8 | T Kohler-Cadmore | Somerset | 12 | 6.00 | 66.67 | 96.85 |
-| 9 | CG Harrison | Northamptonshire | 1 | 0.50 | 14.29 | 96.35 |
-| 10 | WMH Rhodes | Durham | 85 | 42.50 | 44.97 | 95.84 |
+| 1 | MDE Holden | Middlesex | 191 | 95.50 | 73.18 | 97.18 |
+| 2 | Rehan Ahmed | Leicestershire | 128 | 128.00 | 76.19 | 96.36 |
+| 3 | CA Ingram | Glamorgan | 141 | 141.00 | 69.12 | 95.88 |
+| 4 | JA Haynes | Nottinghamshire | 137 | — | 66.50 | 95.18 |
+| 5 | R Vasconcelos | Northamptonshire | 192 | 96.00 | 60.76 | 94.71 |
+| 6 | NF Kelly | Leicestershire | 121 | 121.00 | 60.80 | 93.53 |
+| 7 | Zafar Gohar | Middlesex | 161 | 161.00 | 53.31 | 93.46 |
+| 8 | BA Stokes | Durham | 95 | 95.00 | 80.51 | 93.29 |
+| 9 | CB Cooke | Glamorgan | 101 | 101.00 | 66.45 | 93.09 |
+| 10 | THS Rew | Somerset | 184 | 92.00 | 52.87 | 92.57 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | TE Lawes | Surrey | 0 | — | 5.67 | 81.25 |
-| 2 | LP Goldsworthy | Somerset | 0 | — | 8.00 | 77.51 |
-| 3 | SM Curran | Surrey | 0 | — | 2.44 | 75.72 |
-| 4 | NA McSweeney | Northamptonshire | 0 | — | 2.74 | 75.56 |
-| 5 | AJ Neal | Hampshire | 0 | — | 3.44 | 71.63 |
-| 6 | MK Andersson | Derbyshire | 0 | — | 4.60 | 70.03 |
-| 7 | JJ Bohannon | Lancashire | 1 | 38.00 | 6.33 | 64.57 |
-| 8 | AY Patel | Leicestershire | 4 | 19.25 | 2.96 | 64.38 |
-| 9 | MT Stanley | Lancashire | 5 | 16.00 | 4.00 | 64.18 |
-| 10 | CG Harrison | Northamptonshire | 2 | 78.00 | 4.11 | 63.98 |
+| 1 | KJ Abbott | Hampshire | 9 | 6.11 | 1.78 | 98.51 |
+| 2 | LA Patterson-White | Nottinghamshire | 9 | 12.11 | 2.07 | 96.74 |
+| 3 | GL van Buuren | Gloucestershire | 8 | 16.50 | 2.14 | 93.81 |
+| 4 | BW Aitchison | Derbyshire | 7 | 11.29 | 2.55 | 90.19 |
+| 5 | B Swanepoel | Worcestershire | 7 | 14.57 | 2.48 | 89.06 |
+| 6 | TJ Price | Sussex | 6 | 11.33 | 2.34 | 87.39 |
+| 7 | ME Milnes | Kent | 7 | 15.57 | 2.87 | 86.84 |
+| 8 | F O'Neill | Nottinghamshire | 6 | 13.67 | 2.75 | 85.36 |
+| 9 | MJ Suthar | Warwickshire | 7 | 21.43 | 2.31 | 84.70 |
+| 10 | TG Helm | Middlesex | 8 | 19.38 | 3.32 | 84.36 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.

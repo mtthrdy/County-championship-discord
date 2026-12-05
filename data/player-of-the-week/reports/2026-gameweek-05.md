@@ -3,38 +3,38 @@
 Matches included: 7
 
 ## Awards
-- **Batter of the Week:** H Hameed (Nottinghamshire) — 98.63/100; 64 runs, average 64.00, strike rate 59.81.
-- **Bowler of the Week:** MS Crane (Glamorgan) — 63.12/100; 6 wickets, average 13.17, economy 2.03.
+- **Batter of the Week:** KS Carlson (Glamorgan) — 98.54/100; 209 runs, average 209.00, strike rate 90.09.
+- **Bowler of the Week:** BA Raine (Durham) — 97.12/100; 8 wickets, average 10.12, economy 1.84.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | ZJ Chappell | Derbyshire | 31 | 15.50 | 63.27 | 100.00 |
-| 2 | JA Haynes | Nottinghamshire | 15 | 15.00 | 46.88 | 99.31 |
-| 3 | H Hameed | Nottinghamshire | 64 | 64.00 | 59.81 | 98.63 |
-| 4 | AW Finch | Worcestershire | 10 | 10.00 | 34.48 | 97.94 |
-| 5 | AY Patel | Leicestershire | 77 | 38.50 | 64.71 | 97.26 |
-| 6 | CG Harrison | Northamptonshire | 27 | 27.00 | 100.00 | 96.57 |
-| 7 | DP Hughes | Sussex | 61 | 30.50 | 47.66 | 95.88 |
-| 8 | JA Leaning | Sussex | 18 | 9.00 | 39.13 | 95.20 |
-| 9 | Codi Yusuf | Hampshire | 33 | 16.50 | 30.00 | 94.51 |
-| 10 | BA Mayes | Hampshire | 73 | 36.50 | 52.14 | 93.83 |
+| 1 | KS Carlson | Glamorgan | 209 | 209.00 | 90.09 | 98.54 |
+| 2 | BT Slater | Nottinghamshire | 230 | 230.00 | 69.49 | 96.31 |
+| 3 | GH Roderick | Worcestershire | 197 | 197.00 | 65.67 | 94.97 |
+| 4 | LM Reece | Derbyshire | 151 | 75.50 | 78.65 | 91.92 |
+| 5 | DG Bedingham | Durham | 147 | 147.00 | 65.04 | 91.62 |
+| 6 | CG Benjamin | Kent | 179 | 89.50 | 69.38 | 91.27 |
+| 7 | JJG Sales | Northamptonshire | 146 | — | 69.86 | 90.56 |
+| 8 | JF Thomas | Somerset | 193 | 96.50 | 60.31 | 90.48 |
+| 9 | JJ Carson | Sussex | 153 | 76.50 | 69.86 | 90.41 |
+| 10 | OE Robinson | Sussex | 142 | 142.00 | 67.30 | 90.12 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | AW Finch | Worcestershire | 0 | — | 4.19 | 80.55 |
-| 2 | TGR Clark | Sussex | 0 | — | 3.61 | 76.33 |
-| 3 | NA McSweeney | Northamptonshire | 0 | — | 2.75 | 74.23 |
-| 4 | OJ Hannon-Dalby | Worcestershire | 0 | — | 2.64 | 72.58 |
-| 5 | Shoaib Bashir | Derbyshire | 0 | — | 3.23 | 72.37 |
-| 6 | JH Davey | Leicestershire | 0 | — | 3.69 | 70.01 |
-| 7 | JF Thomas | Somerset | 0 | — | 2.20 | 66.96 |
-| 8 | SW Currie | Hampshire | 0 | — | 4.86 | 66.75 |
-| 9 | ZJ Chappell | Derbyshire | 2 | 79.50 | 4.42 | 65.00 |
-| 10 | JPH Hayes | Nottinghamshire | 0 | — | 4.71 | 64.40 |
+| 1 | BA Raine | Durham | 8 | 10.12 | 1.84 | 97.12 |
+| 2 | BW Sanderson | Northamptonshire | 11 | 9.91 | 2.95 | 95.51 |
+| 3 | ME Milnes | Kent | 9 | 11.00 | 2.83 | 94.29 |
+| 4 | OP Stone | Nottinghamshire | 8 | 13.62 | 2.92 | 90.29 |
+| 5 | MS Crane | Glamorgan | 6 | 13.17 | 2.03 | 89.17 |
+| 6 | J Clark | Surrey | 8 | 13.50 | 3.34 | 89.01 |
+| 7 | ROL Haydon | Derbyshire | 10 | 16.30 | 3.47 | 88.93 |
+| 8 | T van der Gugten | Glamorgan | 7 | 16.86 | 2.89 | 87.05 |
+| 9 | LA Patterson-White | Nottinghamshire | 6 | 17.50 | 1.81 | 86.67 |
+| 10 | L Gregory | Somerset | 7 | 17.43 | 3.13 | 85.91 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.

@@ -3,38 +3,38 @@
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** JA Haynes (Nottinghamshire) — 100.00/100; 159 runs, average 159.00, strike rate 86.89.
-- **Bowler of the Week:** TE Lawes (Surrey) — 64.55/100; 6 wickets, average 8.17, economy 2.16.
+- **Batter of the Week:** JA Haynes (Nottinghamshire) — 98.51/100; 159 runs, average 159.00, strike rate 86.89.
+- **Bowler of the Week:** MD Fisher (Surrey) — 92.53/100; 8 wickets, average 9.50, economy 2.71.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | JA Haynes | Nottinghamshire | 159 | 159.00 | 86.89 | 100.00 |
-| 2 | TE Lawes | Surrey | 18 | 9.00 | 51.43 | 99.48 |
-| 3 | H Hameed | Nottinghamshire | 148 | 148.00 | 79.14 | 98.97 |
-| 4 | Harry Singh | Lancashire | 4 | 2.00 | 66.67 | 98.45 |
-| 5 | BT Foakes | Surrey | 12 | 6.00 | 32.43 | 97.94 |
-| 6 | AW Finch | Worcestershire | 14 | 7.00 | 43.75 | 97.42 |
-| 7 | CPH O'Riordan | Glamorgan | 0 | 0.00 | 0.00 | 96.91 |
-| 8 | CG Harrison | Northamptonshire | 11 | 5.50 | 18.03 | 96.39 |
-| 9 | WMH Rhodes | Durham | 28 | 14.00 | 43.08 | 95.87 |
-| 10 | SM Whiteman | Yorkshire | 0 | 0.00 | 0.00 | 95.36 |
+| 1 | JA Haynes | Nottinghamshire | 159 | 159.00 | 86.89 | 98.51 |
+| 2 | James Bracey | Gloucestershire | 217 | 217.00 | 69.33 | 97.55 |
+| 3 | H Hameed | Nottinghamshire | 148 | 148.00 | 79.14 | 96.93 |
+| 4 | MJJ Critchley | Essex | 115 | 115.00 | 67.25 | 95.29 |
+| 5 | LA Patterson-White | Nottinghamshire | 111 | — | 64.16 | 93.13 |
+| 6 | SA Northeast | Kent | 175 | 87.50 | 53.52 | 92.66 |
+| 7 | RM Yates | Warwickshire | 109 | 109.00 | 52.40 | 91.10 |
+| 8 | SR Hain | Warwickshire | 90 | 90.00 | 58.82 | 90.54 |
+| 9 | CWJ Allison | Essex | 98 | 49.00 | 65.33 | 90.37 |
+| 10 | Miles Hammond | Gloucestershire | 128 | 64.00 | 53.56 | 90.16 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | JA Haynes | Nottinghamshire | 0 | — | 6.00 | 81.25 |
-| 2 | CPH O'Riordan | Glamorgan | 0 | — | 5.14 | 79.56 |
-| 3 | BA Mayes | Hampshire | 0 | — | 4.50 | 78.24 |
-| 4 | JA Leaning | Sussex | 0 | — | 4.00 | 78.07 |
-| 5 | TGR Clark | Sussex | 0 | — | 1.50 | 76.75 |
-| 6 | NA McSweeney | Northamptonshire | 0 | — | 2.32 | 75.06 |
-| 7 | SSE Gumbs | Leicestershire | 0 | — | 5.50 | 73.73 |
-| 8 | CN Ackermann | Durham | 0 | — | 3.08 | 73.56 |
-| 9 | DC Goodman | Sussex | 0 | — | 5.67 | 69.43 |
-| 10 | LA Patterson-White | Nottinghamshire | 0 | — | 1.81 | 67.74 |
+| 1 | MD Fisher | Surrey | 8 | 9.50 | 2.71 | 92.53 |
+| 2 | TG Helm | Middlesex | 8 | 9.50 | 2.71 | 92.53 |
+| 3 | CF Parkinson | Durham | 8 | 11.50 | 2.63 | 91.76 |
+| 4 | R Sai Kishore | Gloucestershire | 7 | 11.29 | 1.93 | 90.86 |
+| 5 | YS Chahal | Northamptonshire | 9 | 13.33 | 2.85 | 90.01 |
+| 6 | OJ Price | Gloucestershire | 9 | 11.56 | 3.01 | 89.55 |
+| 7 | TE Lawes | Surrey | 6 | 8.17 | 2.16 | 87.02 |
+| 8 | DY Pennington | Nottinghamshire | 5 | 9.80 | 2.13 | 86.73 |
+| 9 | MJ Potts | Durham | 6 | 10.33 | 2.21 | 86.66 |
+| 10 | MJ Suthar | Warwickshire | 7 | 13.43 | 2.38 | 86.35 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.

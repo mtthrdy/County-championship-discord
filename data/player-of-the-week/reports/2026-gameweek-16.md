@@ -3,38 +3,38 @@
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** JA Haynes (Nottinghamshire) — 99.78/100; 75 runs, average 37.50, strike rate 50.68.
-- **Bowler of the Week:** AY Patel (Leicestershire) — 65.00/100; 3 wickets, average 26.00, economy 3.06.
+- **Batter of the Week:** TB Abell (Somerset) — 98.04/100; 307 runs, average 307.00, strike rate 75.43.
+- **Bowler of the Week:** BMJ Allison (Worcestershire) — 96.42/100; 11 wickets, average 5.82, economy 2.46.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | JA Haynes | Nottinghamshire | 75 | 37.50 | 50.68 | 99.78 |
-| 2 | H Hameed | Nottinghamshire | 75 | 37.50 | 38.86 | 99.70 |
-| 3 | JJ Bohannon | Lancashire | 190 | — | 49.48 | 98.98 |
-| 4 | BT Foakes | Surrey | 91 | 91.00 | 45.27 | 98.58 |
-| 5 | AY Patel | Leicestershire | 10 | 5.00 | 40.00 | 98.06 |
-| 6 | NRM Thain | Essex | 22 | 22.00 | 70.97 | 97.37 |
-| 7 | T Kohler-Cadmore | Somerset | 22 | 22.00 | 88.00 | 97.19 |
-| 8 | CG Harrison | Northamptonshire | 16 | 8.00 | 21.92 | 96.50 |
-| 9 | SM Whiteman | Yorkshire | 14 | 7.00 | 36.84 | 95.98 |
-| 10 | JA Leaning | Sussex | 90 | 45.00 | 62.50 | 95.46 |
+| 1 | TB Abell | Somerset | 307 | 307.00 | 75.43 | 98.04 |
+| 2 | DW Lawrence | Surrey | 139 | 139.00 | 85.28 | 96.51 |
+| 3 | RF Higgins | Middlesex | 115 | 115.00 | 92.74 | 96.36 |
+| 4 | TA Lammonby | Somerset | 229 | 229.00 | 63.79 | 95.53 |
+| 5 | EN Gay | Durham | 141 | 141.00 | 68.78 | 94.99 |
+| 6 | AM Tribe | Glamorgan | 184 | 184.00 | 48.04 | 91.74 |
+| 7 | BBA Geddes | Middlesex | 116 | 116.00 | 55.50 | 91.57 |
+| 8 | KS Carlson | Glamorgan | 107 | 107.00 | 67.72 | 91.53 |
+| 9 | SR Hain | Warwickshire | 142 | 142.00 | 47.18 | 91.27 |
+| 10 | JJ Bohannon | Lancashire | 190 | — | 49.48 | 90.88 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | T Kohler-Cadmore | Somerset | 0 | — | 2.00 | 80.10 |
-| 2 | JA Leaning | Sussex | 0 | — | 11.00 | 78.96 |
-| 3 | TGR Clark | Sussex | 0 | — | 3.25 | 77.24 |
-| 4 | Shoaib Bashir | Derbyshire | 0 | — | 3.86 | 74.74 |
-| 5 | CN Ackermann | Durham | 0 | — | 2.33 | 74.57 |
-| 6 | OJ Price | Gloucestershire | 0 | — | 4.92 | 73.22 |
-| 7 | JF Thomas | Somerset | 0 | — | 1.70 | 65.77 |
-| 8 | AY Patel | Leicestershire | 3 | 26.00 | 3.06 | 65.00 |
-| 9 | MT Stanley | Lancashire | 1 | 112.00 | 5.21 | 64.78 |
-| 10 | CG Harrison | Northamptonshire | 2 | 26.00 | 4.05 | 64.10 |
+| 1 | BMJ Allison | Worcestershire | 11 | 5.82 | 2.46 | 96.42 |
+| 2 | ME Milnes | Kent | 9 | 9.78 | 2.46 | 93.66 |
+| 3 | JD Unadkat | Sussex | 7 | 8.71 | 2.18 | 93.57 |
+| 4 | ER Bamber | Warwickshire | 9 | 10.44 | 2.60 | 92.26 |
+| 5 | TJ Price | Sussex | 7 | 8.00 | 2.85 | 90.51 |
+| 6 | CR Woakes | Warwickshire | 6 | 9.67 | 2.07 | 90.07 |
+| 7 | Mohammad Abbas | Derbyshire | 9 | 14.22 | 2.84 | 89.83 |
+| 8 | CJ White | Yorkshire | 6 | 11.00 | 1.89 | 89.61 |
+| 9 | Zain-ul-Hassan | Glamorgan | 6 | 10.17 | 2.63 | 89.18 |
+| 10 | BO Coad | Yorkshire | 6 | 12.33 | 1.96 | 88.85 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.

@@ -3,38 +3,38 @@
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** JA Haynes (Nottinghamshire) — 100.00/100; 55 runs, average 27.50, strike rate 78.57.
-- **Bowler of the Week:** TE Lawes (Surrey) — 65.00/100; 4 wickets, average 27.75, economy 2.79.
+- **Batter of the Week:** DJ Ahmed (Gloucestershire) — 97.22/100; 132 runs, average 132.00, strike rate 81.48.
+- **Bowler of the Week:** IG Holland (Leicestershire) — 96.96/100; 9 wickets, average 8.33, economy 2.09.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | JA Haynes | Nottinghamshire | 55 | 27.50 | 78.57 | 100.00 |
-| 2 | TE Lawes | Surrey | 62 | 31.00 | 55.86 | 99.49 |
-| 3 | H Hameed | Nottinghamshire | 74 | 37.00 | 58.73 | 98.99 |
-| 4 | JJ Bohannon | Lancashire | 34 | 17.00 | 39.08 | 98.48 |
-| 5 | BT Foakes | Surrey | 58 | 29.00 | 58.00 | 97.97 |
-| 6 | AY Patel | Leicestershire | 17 | 17.00 | 73.91 | 97.47 |
-| 7 | MT Stanley | Lancashire | 1 | 0.50 | 6.25 | 96.96 |
-| 8 | NRM Thain | Essex | 31 | 15.50 | 30.69 | 96.45 |
-| 9 | CG Harrison | Northamptonshire | 70 | 35.00 | 73.68 | 95.95 |
-| 10 | WMH Rhodes | Durham | 30 | 15.00 | 44.12 | 95.44 |
+| 1 | DJ Ahmed | Gloucestershire | 132 | 132.00 | 81.48 | 97.22 |
+| 2 | MA Agarwal | Durham | 186 | 93.00 | 78.81 | 96.53 |
+| 3 | BW Aitchison | Derbyshire | 106 | 106.00 | 80.30 | 95.44 |
+| 4 | WL Madsen | Derbyshire | 167 | 83.50 | 69.01 | 94.05 |
+| 5 | MS Crane | Glamorgan | 115 | 115.00 | 82.73 | 93.54 |
+| 6 | RS Patel | Surrey | 158 | 79.00 | 63.20 | 93.03 |
+| 7 | R Vasconcelos | Northamptonshire | 190 | 95.00 | 51.91 | 92.15 |
+| 8 | HG Duke | Middlesex | 124 | 62.00 | 69.27 | 90.77 |
+| 9 | OG Robinson | Durham | 119 | 59.50 | 74.38 | 90.68 |
+| 10 | AM Tribe | Glamorgan | 186 | 93.00 | 48.82 | 89.98 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | JJ Bohannon | Lancashire | 0 | — | 2.00 | 80.70 |
-| 2 | TGR Clark | Sussex | 0 | — | 4.00 | 77.38 |
-| 3 | Shoaib Bashir | Derbyshire | 0 | — | 2.43 | 74.97 |
-| 4 | CN Ackermann | Durham | 0 | — | 8.00 | 74.81 |
-| 5 | OJ Price | Gloucestershire | 0 | — | 3.58 | 72.95 |
-| 6 | JH Davey | Leicestershire | 0 | — | 5.20 | 69.63 |
-| 7 | AR Shetty | Lancashire | 0 | — | 11.00 | 67.42 |
-| 8 | TE Lawes | Surrey | 4 | 27.75 | 2.79 | 65.00 |
-| 9 | AM Foreman | Kent | 0 | — | 2.00 | 64.66 |
-| 10 | MT Stanley | Lancashire | 4 | 21.75 | 4.70 | 64.31 |
+| 1 | IG Holland | Leicestershire | 9 | 8.33 | 2.09 | 96.96 |
+| 2 | ER Bamber | Warwickshire | 7 | 7.43 | 2.08 | 94.30 |
+| 3 | BM Cliff | Yorkshire | 11 | 9.55 | 3.32 | 91.26 |
+| 4 | ME Milnes | Kent | 7 | 12.86 | 2.61 | 90.13 |
+| 5 | Khaled Ahmed | Kent | 8 | 11.75 | 3.05 | 90.10 |
+| 6 | A Karvelas | Sussex | 6 | 11.83 | 1.87 | 89.77 |
+| 7 | BA Stokes | Durham | 6 | 15.83 | 2.97 | 86.22 |
+| 8 | RF Higgins | Middlesex | 6 | 12.50 | 2.88 | 86.02 |
+| 9 | BO Coad | Yorkshire | 5 | 11.40 | 1.68 | 85.31 |
+| 10 | BG Randell | Derbyshire | 6 | 17.00 | 2.91 | 84.88 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.

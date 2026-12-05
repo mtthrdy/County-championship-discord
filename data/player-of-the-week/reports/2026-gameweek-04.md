@@ -3,38 +3,38 @@
 Matches included: 7
 
 ## Awards
-- **Batter of the Week:** ZJ Chappell (Derbyshire) — 99.34/100; 61 runs, average 61.00, strike rate 31.44.
-- **Bowler of the Week:** MT Stanley (Lancashire) — 62.82/100; 3 wickets, average 32.67, economy 3.63.
+- **Batter of the Week:** EG Barnard (Warwickshire) — 97.70/100; 165 runs, average 165.00, strike rate 76.04.
+- **Bowler of the Week:** BA Raine (Durham) — 94.75/100; 7 wickets, average 18.14, economy 2.85.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | BG Charlesworth | Gloucestershire | 23 | 23.00 | 109.52 | 100.00 |
-| 2 | ZJ Chappell | Derbyshire | 61 | 61.00 | 31.44 | 99.34 |
-| 3 | JA Haynes | Nottinghamshire | 1 | 0.50 | 8.33 | 98.67 |
-| 4 | TE Lawes | Surrey | 36 | 36.00 | 50.70 | 98.01 |
-| 5 | J Minto | Durham | 19 | 19.00 | 52.78 | 97.34 |
-| 6 | H Hameed | Nottinghamshire | 115 | 57.50 | 44.40 | 96.68 |
-| 7 | JJ Bohannon | Lancashire | 13 | 6.50 | 28.89 | 96.01 |
-| 8 | BT Foakes | Surrey | 33 | 33.00 | 55.93 | 95.35 |
-| 9 | MA Cohen | Kent | 18 | 18.00 | 22.50 | 94.69 |
-| 10 | AY Patel | Leicestershire | 16 | — | 57.14 | 94.16 |
+| 1 | EG Barnard | Warwickshire | 165 | 165.00 | 76.04 | 97.70 |
+| 2 | EN Gay | Durham | 200 | 200.00 | 66.67 | 96.95 |
+| 3 | DG Bedingham | Durham | 146 | 146.00 | 82.95 | 95.99 |
+| 4 | Miles Hammond | Gloucestershire | 145 | 145.00 | 60.17 | 92.86 |
+| 5 | D Elgar | Essex | 199 | 199.00 | 49.87 | 92.16 |
+| 6 | DW Lawrence | Surrey | 125 | 125.00 | 61.27 | 91.40 |
+| 7 | P Coughlin | Lancashire | 131 | 131.00 | 62.98 | 91.19 |
+| 8 | KS Carlson | Glamorgan | 123 | 123.00 | 59.42 | 89.67 |
+| 9 | BM Duckett | Nottinghamshire | 155 | 77.50 | 67.69 | 89.27 |
+| 10 | MS Harris | Lancashire | 158 | 79.00 | 55.44 | 89.04 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | BG Charlesworth | Gloucestershire | 0 | — | 4.29 | 81.25 |
-| 2 | BT Foakes | Surrey | 0 | — | 3.50 | 78.70 |
-| 3 | TGR Clark | Sussex | 0 | — | 3.57 | 74.87 |
-| 4 | Anuj Dal | Derbyshire | 0 | — | 3.78 | 73.60 |
-| 5 | LA Patterson-White | Nottinghamshire | 0 | — | 2.67 | 71.88 |
-| 6 | T van der Gugten | Glamorgan | 0 | — | 3.21 | 71.68 |
-| 7 | OJ Price | Gloucestershire | 0 | — | 3.25 | 71.49 |
-| 8 | Zain-ul-Hassan | Glamorgan | 0 | — | 2.10 | 69.13 |
-| 9 | Miles Hammond | Gloucestershire | 0 | — | 0.00 | 67.86 |
-| 10 | ZJ Chappell | Derbyshire | 1 | 95.00 | 3.80 | 64.49 |
+| 1 | BA Raine | Durham | 7 | 18.14 | 2.85 | 94.75 |
+| 2 | WSA Williams | Gloucestershire | 5 | 18.80 | 2.04 | 91.46 |
+| 3 | GT Bell | Gloucestershire | 6 | 21.33 | 2.91 | 90.53 |
+| 4 | DW Lawrence | Surrey | 4 | 17.00 | 2.81 | 90.23 |
+| 5 | MJ Potts | Durham | 6 | 22.17 | 3.09 | 89.06 |
+| 6 | TAI Taylor | Worcestershire | 6 | 19.00 | 3.45 | 87.37 |
+| 7 | CJ White | Yorkshire | 4 | 19.00 | 2.19 | 86.84 |
+| 8 | OJ Hannon-Dalby | Worcestershire | 4 | 17.25 | 2.16 | 86.79 |
+| 9 | GL van Buuren | Gloucestershire | 4 | 19.50 | 2.05 | 86.01 |
+| 10 | ME Milnes | Kent | 4 | 20.25 | 3.22 | 85.22 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.

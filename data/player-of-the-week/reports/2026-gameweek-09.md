@@ -3,38 +3,38 @@
 Matches included: 8
 
 ## Awards
-- **Batter of the Week:** JM Cox (Essex) — 100.00/100; 204 runs, average 204.00, strike rate 101.49.
-- **Bowler of the Week:** AW Finch (Worcestershire) — 64.54/100; 4 wickets, average 28.25, economy 3.77.
+- **Batter of the Week:** JM Coles (Sussex) — 98.76/100; 224 runs, average —, strike rate 99.12.
+- **Bowler of the Week:** C Overton (Somerset) — 94.88/100; 7 wickets, average 9.14, economy 2.12.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | JM Cox | Essex | 204 | 204.00 | 101.49 | 100.00 |
-| 2 | JA Haynes | Nottinghamshire | 81 | 40.50 | 52.60 | 99.43 |
-| 3 | H Hameed | Nottinghamshire | 25 | 12.50 | 33.78 | 98.86 |
-| 4 | Harry Singh | Lancashire | 15 | 7.50 | 40.54 | 98.29 |
-| 5 | JJ Bohannon | Lancashire | 34 | 17.00 | 59.65 | 97.71 |
-| 6 | AW Finch | Worcestershire | 4 | 4.00 | 50.00 | 97.14 |
-| 7 | NRM Thain | Essex | 2 | 2.00 | 18.18 | 96.57 |
-| 8 | CG Harrison | Northamptonshire | 113 | 113.00 | 87.60 | 96.00 |
-| 9 | WMH Rhodes | Durham | 34 | 34.00 | 40.48 | 95.43 |
-| 10 | SM Whiteman | Yorkshire | 63 | 31.50 | 64.95 | 94.86 |
+| 1 | JM Coles | Sussex | 224 | — | 99.12 | 98.76 |
+| 2 | JM Cox | Essex | 204 | 204.00 | 101.49 | 98.67 |
+| 3 | James Bracey | Gloucestershire | 220 | 220.00 | 64.33 | 96.69 |
+| 4 | THS Rew | Somerset | 195 | 195.00 | 68.66 | 96.43 |
+| 5 | SA Zaib | Northamptonshire | 176 | 176.00 | 90.72 | 96.41 |
+| 6 | W Luxton | Yorkshire | 236 | 118.00 | 62.77 | 95.74 |
+| 7 | JL du Plooy | Middlesex | 186 | 186.00 | 62.42 | 94.81 |
+| 8 | MJJ Critchley | Essex | 125 | 125.00 | 73.96 | 93.12 |
+| 9 | CG Harrison | Northamptonshire | 113 | 113.00 | 87.60 | 92.46 |
+| 10 | EG Barnard | Warwickshire | 141 | 141.00 | 55.73 | 91.94 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Harry Singh | Lancashire | 0 | — | 4.25 | 81.25 |
-| 2 | WMH Rhodes | Durham | 0 | — | 1.29 | 79.31 |
-| 3 | CG Harrison | Northamptonshire | 0 | — | 3.75 | 79.14 |
-| 4 | Miles Hammond | Gloucestershire | 0 | — | 3.89 | 70.83 |
-| 5 | AM Green | Leicestershire | 0 | — | 4.67 | 69.10 |
-| 6 | GL van Buuren | Gloucestershire | 0 | — | 4.16 | 67.94 |
-| 7 | AW Finch | Worcestershire | 4 | 28.25 | 3.77 | 64.54 |
-| 8 | NRM Thain | Essex | 1 | 21.00 | 5.25 | 64.31 |
-| 9 | MS Crane | Glamorgan | 1 | 85.00 | 5.26 | 63.15 |
-| 10 | BI Kellaway | Glamorgan | 2 | 34.50 | 3.00 | 62.92 |
+| 1 | C Overton | Somerset | 7 | 9.14 | 2.12 | 94.88 |
+| 2 | Zafar Gohar | Middlesex | 7 | 10.43 | 2.04 | 94.83 |
+| 3 | MJ Potts | Durham | 10 | 9.30 | 2.78 | 93.98 |
+| 4 | TJ Haines | Sussex | 5 | 3.40 | 1.13 | 89.63 |
+| 5 | Kasey Aldridge | Durham | 6 | 8.83 | 2.69 | 88.93 |
+| 6 | KJ Dudgeon | Kent | 6 | 8.83 | 2.79 | 88.61 |
+| 7 | JM Anderson | Lancashire | 5 | 11.60 | 1.87 | 86.80 |
+| 8 | F O'Neill | Nottinghamshire | 7 | 18.71 | 3.20 | 85.56 |
+| 9 | TS Roland-Jones | Middlesex | 5 | 12.40 | 2.21 | 85.36 |
+| 10 | BW Aitchison | Derbyshire | 5 | 14.80 | 2.85 | 84.85 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.

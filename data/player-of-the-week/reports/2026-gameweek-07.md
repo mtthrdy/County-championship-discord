@@ -3,38 +3,38 @@
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** DP Hughes (Sussex) — 94.94/100; 128 runs, average 64.00, strike rate 64.00.
-- **Bowler of the Week:** BWM Mike (Leicestershire) — 62.72/100; 3 wickets, average 34.67, economy 4.95.
+- **Batter of the Week:** WL Madsen (Derbyshire) — 97.17/100; 150 runs, average 150.00, strike rate 75.38.
+- **Bowler of the Week:** F O'Neill (Nottinghamshire) — 94.82/100; 8 wickets, average 10.75, economy 2.05.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | BG Charlesworth | Gloucestershire | 0 | 0.00 | 0.00 | 100.00 |
-| 2 | JA Haynes | Nottinghamshire | 15 | 15.00 | 30.00 | 99.48 |
-| 3 | H Hameed | Nottinghamshire | 0 | 0.00 | 0.00 | 98.96 |
-| 4 | Harry Singh | Lancashire | 36 | 36.00 | 60.00 | 98.44 |
-| 5 | JJ Bohannon | Lancashire | 12 | 12.00 | 27.91 | 97.92 |
-| 6 | AW Finch | Worcestershire | 1 | — | 4.17 | 97.45 |
-| 7 | AY Patel | Leicestershire | 11 | 11.00 | 34.38 | 97.02 |
-| 8 | CG Harrison | Northamptonshire | 35 | 17.50 | 70.00 | 96.50 |
-| 9 | WMH Rhodes | Durham | 19 | 19.00 | 54.29 | 95.98 |
-| 10 | Kashif Ali | Worcestershire | 32 | 16.00 | 28.07 | 95.46 |
+| 1 | WL Madsen | Derbyshire | 150 | 150.00 | 75.38 | 97.17 |
+| 2 | SA Northeast | Kent | 141 | 141.00 | 68.78 | 95.23 |
+| 3 | BW Aitchison | Derbyshire | 112 | 112.00 | 71.34 | 94.51 |
+| 4 | C Overton | Somerset | 111 | 111.00 | 81.02 | 93.15 |
+| 5 | BJ Dawkins | Kent | 180 | 90.00 | 58.25 | 92.85 |
+| 6 | BA Raine | Durham | 106 | 106.00 | 79.10 | 92.57 |
+| 7 | CWJ Allison | Essex | 106 | 106.00 | 70.20 | 92.47 |
+| 8 | DP Hughes | Sussex | 128 | 64.00 | 64.00 | 92.42 |
+| 9 | MJ Waite | Worcestershire | 124 | 124.00 | 58.77 | 92.37 |
+| 10 | BI Kellaway | Glamorgan | 181 | 90.50 | 54.19 | 92.12 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | AW Finch | Worcestershire | 0 | — | 4.07 | 80.88 |
-| 2 | JJ Bohannon | Lancashire | 0 | — | 5.50 | 80.72 |
-| 3 | Harry Singh | Lancashire | 0 | — | 2.00 | 80.56 |
-| 4 | MS Crane | Glamorgan | 0 | — | 7.00 | 78.60 |
-| 5 | J Hermann | Somerset | 0 | — | 2.00 | 75.77 |
-| 6 | NA McSweeney | Northamptonshire | 0 | — | 1.00 | 75.61 |
-| 7 | LA Charlesworth | Gloucestershire | 0 | — | 6.67 | 70.13 |
-| 8 | MJJ Critchley | Essex | 0 | — | 4.00 | 68.35 |
-| 9 | BT Slater | Nottinghamshire | 0 | — | 1.88 | 68.19 |
-| 10 | CF Parkinson | Durham | 0 | — | 3.48 | 64.30 |
+| 1 | F O'Neill | Nottinghamshire | 8 | 10.75 | 2.05 | 94.82 |
+| 2 | BW Aitchison | Derbyshire | 8 | 14.25 | 2.43 | 92.65 |
+| 3 | BW Sanderson | Northamptonshire | 8 | 12.12 | 2.55 | 92.24 |
+| 4 | MD Taylor | Gloucestershire | 7 | 11.71 | 2.44 | 91.33 |
+| 5 | S Snater | Essex | 7 | 10.14 | 2.60 | 90.88 |
+| 6 | C Overton | Somerset | 5 | 7.40 | 1.48 | 90.59 |
+| 7 | ER Bamber | Warwickshire | 8 | 15.00 | 2.79 | 89.67 |
+| 8 | KJ Abbott | Hampshire | 4 | 10.00 | 1.90 | 88.63 |
+| 9 | S Baker | Hampshire | 5 | 9.00 | 2.97 | 87.79 |
+| 10 | MJ Potts | Durham | 6 | 15.33 | 3.19 | 85.71 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.

@@ -3,38 +3,38 @@
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** JA Haynes (Nottinghamshire) — 98.91/100; 111 runs, average 55.50, strike rate 62.71.
-- **Bowler of the Week:** TE Lawes (Surrey) — 64.58/100; 4 wickets, average 35.25, economy 4.55.
+- **Batter of the Week:** BS McKinney (Durham) — 98.64/100; 244 runs, average 244.00, strike rate 89.71.
+- **Bowler of the Week:** KJ Abbott (Hampshire) — 98.38/100; 10 wickets, average 7.00, economy 1.89.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | BG Charlesworth | Gloucestershire | 34 | 17.00 | 32.69 | 100.00 |
-| 2 | ZJ Chappell | Derbyshire | 16 | 8.00 | 59.26 | 99.45 |
-| 3 | JA Haynes | Nottinghamshire | 111 | 55.50 | 62.71 | 98.91 |
-| 4 | TE Lawes | Surrey | 36 | 36.00 | 83.72 | 98.36 |
-| 5 | H Hameed | Nottinghamshire | 2 | 1.00 | 28.57 | 97.82 |
-| 6 | Harry Singh | Lancashire | 13 | 6.50 | 28.26 | 97.27 |
-| 7 | JJ Bohannon | Lancashire | 77 | 38.50 | 56.62 | 96.73 |
-| 8 | BT Foakes | Surrey | 91 | 91.00 | 60.26 | 96.18 |
-| 9 | AW Finch | Worcestershire | 14 | 7.00 | 41.18 | 95.64 |
-| 10 | AY Patel | Leicestershire | 0 | 0.00 | 0.00 | 95.09 |
+| 1 | BS McKinney | Durham | 244 | 244.00 | 89.71 | 98.64 |
+| 2 | OJ Pope | Surrey | 186 | 186.00 | 78.15 | 96.02 |
+| 3 | LA Procter | Northamptonshire | 261 | — | 73.11 | 95.85 |
+| 4 | JL Smith | Surrey | 255 | 127.50 | 73.07 | 95.21 |
+| 5 | C Overton | Somerset | 141 | 141.00 | 78.33 | 95.20 |
+| 6 | CG Harrison | Northamptonshire | 153 | 153.00 | 79.27 | 94.31 |
+| 7 | OB Cox | Leicestershire | 162 | 162.00 | 69.83 | 92.97 |
+| 8 | JS Lehmann | Hampshire | 168 | 84.00 | 75.34 | 92.66 |
+| 9 | JM Clarke | Nottinghamshire | 169 | 84.50 | 70.42 | 92.25 |
+| 10 | BC Brown | Hampshire | 118 | 118.00 | 92.91 | 92.20 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | BG Charlesworth | Gloucestershire | 0 | — | 6.00 | 81.25 |
-| 2 | Harry Singh | Lancashire | 0 | — | 1.78 | 79.67 |
-| 3 | JA Leaning | Sussex | 0 | — | 5.50 | 77.05 |
-| 4 | TGR Clark | Sussex | 0 | — | 6.00 | 75.47 |
-| 5 | NA McSweeney | Northamptonshire | 0 | — | 4.50 | 73.90 |
-| 6 | OJ Price | Gloucestershire | 0 | — | 6.00 | 71.27 |
-| 7 | Zain-ul-Hassan | Glamorgan | 0 | — | 3.04 | 69.51 |
-| 8 | MK Andersson | Derbyshire | 0 | — | 4.67 | 69.35 |
-| 9 | Miles Hammond | Gloucestershire | 0 | — | 8.00 | 67.94 |
-| 10 | PWA Mulder | Essex | 0 | — | 3.00 | 67.78 |
+| 1 | KJ Abbott | Hampshire | 10 | 7.00 | 1.89 | 98.38 |
+| 2 | HNA Conway | Northamptonshire | 7 | 13.57 | 2.88 | 92.02 |
+| 3 | FJ Hudson-Prentice | Sussex | 6 | 11.67 | 2.15 | 91.88 |
+| 4 | JM Anderson | Lancashire | 6 | 13.33 | 2.44 | 91.60 |
+| 5 | RF Higgins | Middlesex | 7 | 15.29 | 2.83 | 91.01 |
+| 6 | T van der Gugten | Glamorgan | 6 | 14.83 | 2.62 | 90.55 |
+| 7 | OJ Hannon-Dalby | Worcestershire | 6 | 16.50 | 2.61 | 89.51 |
+| 8 | BA Hutton | Nottinghamshire | 6 | 16.00 | 2.59 | 88.53 |
+| 9 | BW Aitchison | Derbyshire | 6 | 15.83 | 2.94 | 86.49 |
+| 10 | P Coughlin | Lancashire | 6 | 15.33 | 3.47 | 84.75 |
 
 ---
 Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.
