@@ -54,12 +54,14 @@ class RatingEngineTests(unittest.TestCase):
         self.assertEqual(bowling[("x-id", "Surrey")]["runs_conceded"], 7)
         self.assertEqual(bowling[("x-id", "Surrey")]["legal_balls"], 3)
 
-    def test_missing_fixture_blocks_entire_round(self):
+    def test_missing_fixture_does_not_block_available_matches(self):
         round_data = ("2026-04-03", "2026-04-06",
-                      [("Division One", [("Somerset", "Surrey")])])
-        matches, errors = match_round(1, round_data, [])
-        self.assertEqual(matches, [])
-        self.assertTrue(errors)
+                      [("Division One", [("Somerset", "Surrey"), ("Essex", "Kent")])])
+        archive = [("available-match", self.match)]
+        matches, errors = match_round(1, round_data, archive)
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0]["match_id"], "available-match")
+        self.assertTrue(any("Essex v Kent" in error for error in errors))
 
 
 if __name__ == "__main__":
