@@ -1,5 +1,7 @@
 import unittest
-from rating_engine import collect_stats, match_round, percentiles
+import tempfile
+from pathlib import Path
+from rating_engine import collect_stats, load_player_names, match_round, percentiles
 
 
 class RatingEngineTests(unittest.TestCase):
@@ -53,6 +55,57 @@ class RatingEngineTests(unittest.TestCase):
         self.assertEqual(bowling[("x-id", "Surrey")]["wickets"], 1)
         self.assertEqual(bowling[("x-id", "Surrey")]["runs_conceded"], 7)
         self.assertEqual(bowling[("x-id", "Surrey")]["legal_balls"], 3)
+
+    def test_extras_and_dismissal_credit_rules(self):
+        info = {
+            "teams": ["Somerset", "Surrey"],
+            "registry": {"people": {"A": "a-id", "B": "b-id", "X": "x-id", "Y": "y-id"}},
+            "outcome": {"result": "draw"},
+            "dates": ["2026-04-03"],
+        }
+        match = {"info": info, "innings": [
+            {"team": "Somerset", "overs": [{"over": 0, "deliveries": [
+                {"batter": "A", "bowler": "X", "non_striker": "B", "runs": {"batter": 1, "total": 1}},
+                {"batter": "A", "bowler": "X", "non_striker": "B", "runs": {"batter": 0, "total": 2}, "extras": {"wides": 2}},
+                {"batter": "A", "bowler": "X", "non_striker": "B", "runs": {"batter": 4, "total": 5}, "extras": {"noballs": 1}},
+                {"batter": "A", "bowler": "X", "non_striker": "B", "runs": {"batter": 0, "total": 2}, "extras": {"byes": 2}},
+                {"batter": "A", "bowler": "X", "non_striker": "B", "runs": {"batter": 0, "total": 1}, "extras": {"legbyes": 1}},
+                {"batter": "A", "bowler": "X", "non_striker": "B", "runs": {"batter": 0, "total": 0}, "wickets": [{"kind": "run out", "player_out": "A"}]},
+                {"batter": "B", "bowler": "X", "non_striker": "A", "runs": {"batter": 0, "total": 0}, "wickets": [{"kind": "caught", "player_out": "B"}]},
+            ]}]},
+            {"team": "Surrey", "overs": [{"over": 0, "deliveries": [
+                {"batter": "X", "bowler": "A", "non_striker": "Y", "runs": {"batter": 0, "total": 0}},
+            ]}]},
+        ]}
+        batting, bowling = collect_stats([{"obj": match, "match_id": "extras-test"}])
+        batter = batting[("a-id", "Somerset")]
+        bowler = bowling[("x-id", "Surrey")]
+        self.assertEqual(batter["runs"], 5)
+        self.assertEqual(batter["balls_faced"], 4)  # wide excluded; no-ball, bye and leg-bye included
+        self.assertEqual(batter["outs"], 1)  # run-out is a batter dismissal
+        self.assertEqual(bowler["runs_conceded"], 8)  # byes and leg-byes are not charged
+        self.assertEqual(bowler["legal_balls"], 5)  # wide and no-ball are not legal
+        self.assertEqual(bowler["wickets"], 1)  # caught credited; run-out not credited
+
+    def test_full_names_are_loaded_from_cricsheet_register(self):
+        with tempfile.TemporaryDirectory() as folder:
+            people = Path(folder) / "people.csv"
+            names = Path(folder) / "names.csv"
+            people.write_text(
+                "identifier,name,unique_name\\na-id,DA Bedingham,DA Bedingham\\n",
+                encoding="utf-8",
+            )
+            names.write_text(
+                "identifier,name\\na-id,DG Bedingham\\na-id,David Bedingham\\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(load_player_names(people, names), {"a-id": "David Bedingham"})
+
+    def test_full_names_are_used_in_rating_rows(self):
+        batting, _ = collect_stats([{
+            "obj": self.match, "match_id": "test-match", "division": "Division One"
+        }], {"a-id": "Alice Example"})
+        self.assertEqual(batting[("a-id", "Somerset")]["player"], "Alice Example")
 
     def test_missing_fixture_does_not_block_available_matches(self):
         round_data = ("2026-04-03", "2026-04-06",
