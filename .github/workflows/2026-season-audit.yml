@@ -1,6 +1,9 @@
 name: Audit 2026 County Championship Data
 
 on:
+  pull_request:
+    branches:
+      - main
   push:
     branches:
       - 2026-county-championship-season
