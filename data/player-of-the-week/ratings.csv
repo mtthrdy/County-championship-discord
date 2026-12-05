@@ -41,7 +41,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,1,batter,Colin Ingram,c995d726,Glamorgan,1,178,362,2,89.0,49.171270718232044,0.3423076923076923,,,,,,89.23,Complete
 2026,1,batter,DH Lategan,b8e5ed34,Worcestershire,1,138,260,2,69.0,53.07692307692308,0.22044728434504793,,,,,,86.14,Complete
 2026,1,batter,DJ Bell-Drummond,8f938a32,Kent,1,37,82,2,18.5,45.1219512195122,0.08584686774941995,,,,,,49.39,Complete
-2026,1,batter,DP Sibley,97e434a6,Surrey,1,52,131,2,26.0,39.69465648854962,0.06709677419354838,,,,,,55.12,Complete
 2026,1,batter,DR Mousley,876dbe2d,Warwickshire,1,144,178,1,144.0,80.89887640449439,0.2647058823529412,,,,,,95.7,Complete
 2026,1,batter,DY Pennington,219cc59e,Nottinghamshire,1,5,7,1,5.0,71.42857142857143,0.014792899408284023,,,,,,24.28,Complete
 2026,1,batter,Dan Lawrence,4b685e2d,Surrey,1,166,278,1,166.0,59.71223021582734,0.21419354838709678,,,,,,91.95,Complete
@@ -49,6 +48,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,1,batter,David Bedingham,a1b69936,Durham,1,60,82,2,30.0,73.17073170731707,0.10849909584086799,,,,,,70.06,Complete
 2026,1,batter,Dean Elgar,33085ffb,Essex,1,2,4,1,2.0,50.0,0.004338394793926247,,,,,,14.14,Complete
 2026,1,batter,Dom Bess,ad46c747,Yorkshire,1,40,49,2,20.0,81.63265306122449,0.08602150537634409,,,,,,59.57,Complete
+2026,1,batter,Dom Sibley,97e434a6,Surrey,1,52,131,2,26.0,39.69465648854962,0.06709677419354838,,,,,,55.12,Complete
 2026,1,batter,EA Brookes,6ce9f3eb,Worcestershire,1,69,175,2,34.5,39.42857142857143,0.11022364217252396,,,,,,64.51,Complete
 2026,1,batter,EG Barnard,a510bdd3,Warwickshire,1,25,33,1,25.0,75.75757575757575,0.04595588235294118,,,,,,49.23,Complete
 2026,1,batter,EJ Byrom,9e1b7792,Glamorgan,1,45,121,2,22.5,37.1900826446281,0.08653846153846154,,,,,,52.26,Complete
@@ -355,7 +355,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,2,batter,Colin Ingram,c995d726,Glamorgan,1,32,52,2,16.0,61.53846153846154,0.08040201005025126,,,,,,52.99,Complete
 2026,2,batter,DH Lategan,b8e5ed34,Worcestershire,1,96,107,2,48.0,89.7196261682243,0.21621621621621623,,,,,,88.17,Complete
 2026,2,batter,DJ Bell-Drummond,8f938a32,Kent,1,55,130,1,55.0,42.30769230769231,0.12761020881670534,,,,,,68.87,Complete
-2026,2,batter,DP Sibley,97e434a6,Surrey,1,36,97,2,18.0,37.11340206185567,0.04597701149425287,,,,,,46.04,Complete
 2026,2,batter,DR Mousley,876dbe2d,Warwickshire,1,13,13,2,6.5,100.0,0.02448210922787194,,,,,,34.76,Complete
 2026,2,batter,DY Pennington,219cc59e,Nottinghamshire,1,23,46,0,,50.0,0.03898305084745763,,,,,,41.05,Complete
 2026,2,batter,Dan Lawrence,4b685e2d,Surrey,1,31,39,2,15.5,79.48717948717949,0.03959131545338442,,,,,,51.4,Complete
@@ -363,6 +362,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,2,batter,David Bedingham,a1b69936,Durham,1,118,135,1,118.0,87.4074074074074,0.19504132231404958,,,,,,91.67,Complete
 2026,2,batter,Dean Elgar,33085ffb,Essex,1,48,128,2,24.0,37.5,0.1218274111675127,,,,,,59.21,Complete
 2026,2,batter,Dom Bess,ad46c747,Yorkshire,1,57,91,2,28.5,62.637362637362635,0.14690721649484537,,,,,,70.7,Complete
+2026,2,batter,Dom Sibley,97e434a6,Surrey,1,36,97,2,18.0,37.11340206185567,0.04597701149425287,,,,,,46.04,Complete
 2026,2,batter,EA Brookes,6ce9f3eb,Worcestershire,1,10,54,2,5.0,18.51851851851852,0.02252252252252252,,,,,,18.06,Complete
 2026,2,batter,EG Barnard,a510bdd3,Warwickshire,1,59,97,2,29.5,60.824742268041234,0.1111111111111111,,,,,,69.2,Complete
 2026,2,batter,EJ Byrom,9e1b7792,Glamorgan,1,10,51,2,5.0,19.607843137254903,0.02512562814070352,,,,,,18.56,Complete
@@ -798,7 +798,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,4,batter,Colin Ingram,c995d726,Glamorgan,1,26,27,1,26.0,96.29629629629629,0.05909090909090909,,,,,,52.92,Complete
 2026,4,batter,DH Lategan,b8e5ed34,Worcestershire,1,25,19,1,25.0,131.57894736842104,0.05592841163310962,,,,,,52.04,Complete
 2026,4,batter,DJ Bell-Drummond,8f938a32,Kent,1,53,119,2,26.5,44.53781512605042,0.11910112359550562,,,,,,57.02,Complete
-2026,4,batter,DP Sibley,97e434a6,Surrey,1,101,283,1,101.0,35.68904593639576,0.21398305084745764,,,,,,80.54,Complete
 2026,4,batter,DR Mousley,876dbe2d,Warwickshire,1,49,49,1,49.0,100.0,0.10675381263616558,,,,,,67.24,Complete
 2026,4,batter,DY Pennington,219cc59e,Nottinghamshire,1,0,1,1,0.0,0.0,0.0,,,,,,1.82,Complete
 2026,4,batter,Dan Lawrence,4b685e2d,Surrey,1,125,204,1,125.0,61.27450980392157,0.2648305084745763,,,,,,91.4,Complete
@@ -806,6 +805,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,4,batter,David Bedingham,a1b69936,Durham,1,146,176,1,146.0,82.95454545454545,0.23137876386687797,,,,,,95.99,Complete
 2026,4,batter,Dean Elgar,33085ffb,Essex,1,199,399,1,199.0,49.87468671679198,0.279887482419128,,,,,,92.16,Complete
 2026,4,batter,Dom Bess,ad46c747,Yorkshire,1,22,19,1,22.0,115.78947368421052,0.043052837573385516,,,,,,48.71,Complete
+2026,4,batter,Dom Sibley,97e434a6,Surrey,1,101,283,1,101.0,35.68904593639576,0.21398305084745764,,,,,,80.54,Complete
 2026,4,batter,EA Brookes,6ce9f3eb,Worcestershire,1,25,40,1,25.0,62.5,0.05592841163310962,,,,,,48.44,Complete
 2026,4,batter,EG Barnard,a510bdd3,Warwickshire,1,165,217,1,165.0,76.036866359447,0.35947712418300654,,,,,,97.7,Complete
 2026,4,batter,EJ Byrom,9e1b7792,Glamorgan,1,6,21,2,3.0,28.571428571428573,0.010398613518197574,,,,,,13.72,Complete
@@ -936,11 +936,11 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,4,bowler,CJ White,5a74e559,Yorkshire,1,,,,19.0,,,76,208,4,2.1923076923076925,0.2222222222222222,86.84,Complete
 2026,4,bowler,CN Miles,5fed6272,Gloucestershire,1,,,,33.5,,,67,114,2,3.526315789473684,0.1,53.46,Complete
 2026,4,bowler,Chris Woakes,4c5d73db,Warwickshire,1,,,,33.666666666666664,,,101,193,3,3.139896373056995,0.17647058823529413,67.68,Complete
-2026,4,bowler,DP Sibley,97e434a6,Surrey,1,,,,,,,24,36,0,4.0,0.0,14.48,Complete
 2026,4,bowler,DR Mousley,876dbe2d,Warwickshire,1,,,,68.0,,,68,126,1,3.238095238095238,0.058823529411764705,34.92,Complete
 2026,4,bowler,DY Pennington,219cc59e,Nottinghamshire,1,,,,,,,113,162,0,4.185185185185185,0.0,13.42,Complete
 2026,4,bowler,Dan Lawrence,4b685e2d,Surrey,1,,,,17.0,,,68,145,4,2.8137931034482757,0.3333333333333333,90.23,Complete
 2026,4,bowler,Dom Bess,ad46c747,Yorkshire,1,,,,78.5,,,157,318,2,2.9622641509433962,0.1111111111111111,49.76,Complete
+2026,4,bowler,Dom Sibley,97e434a6,Surrey,1,,,,,,,24,36,0,4.0,0.0,14.48,Complete
 2026,4,bowler,EA Brookes,6ce9f3eb,Worcestershire,1,,,,23.0,,,46,90,2,3.066666666666667,0.1,59.98,Complete
 2026,4,bowler,EG Barnard,a510bdd3,Warwickshire,1,,,,77.0,,,77,174,1,2.6551724137931036,0.058823529411764705,38.99,Complete
 2026,4,bowler,ER Bamber,948beb1f,Warwickshire,1,,,,87.0,,,87,222,1,2.3513513513513513,0.058823529411764705,38.48,Complete
@@ -1053,12 +1053,12 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,5,batter,Colin Ingram,c995d726,Glamorgan,1,32,38,1,32.0,84.21052631578948,0.05970149253731343,,,,,,59.09,Complete
 2026,5,batter,DH Lategan,b8e5ed34,Worcestershire,1,49,89,2,24.5,55.056179775280896,0.11666666666666667,,,,,,62.02,Complete
 2026,5,batter,DJ Bell-Drummond,8f938a32,Kent,1,133,146,2,66.5,91.0958904109589,0.19359534206695778,,,,,,89.31,Complete
-2026,5,batter,DP Sibley,97e434a6,Surrey,1,191,386,1,191.0,49.48186528497409,0.29984301412872844,,,,,,89.45,Complete
 2026,5,batter,DY Pennington,219cc59e,Nottinghamshire,1,10,29,0,,34.48275862068966,0.02040816326530612,,,,,,23.96,Complete
 2026,5,batter,Dan Lawrence,4b685e2d,Surrey,1,13,18,1,13.0,72.22222222222223,0.02090032154340836,,,,,,37.44,Complete
 2026,5,batter,Daniel Hughes,f3982af9,Sussex,1,61,128,2,30.5,47.65625,0.09606299212598425,,,,,,64.46,Complete
 2026,5,batter,David Bedingham,a1b69936,Durham,1,147,226,1,147.0,65.04424778761062,0.25925925925925924,,,,,,91.62,Complete
 2026,5,batter,Dom Bess,ad46c747,Yorkshire,1,40,92,2,20.0,43.47826086956522,0.075046904315197,,,,,,51.55,Complete
+2026,5,batter,Dom Sibley,97e434a6,Surrey,1,191,386,1,191.0,49.48186528497409,0.29984301412872844,,,,,,89.45,Complete
 2026,5,batter,EA Brookes,6ce9f3eb,Worcestershire,1,32,72,2,16.0,44.44444444444444,0.0761904761904762,,,,,,47.25,Complete
 2026,5,batter,EN Gay,aa710a58,Durham,1,129,198,1,129.0,65.15151515151516,0.2275132275132275,,,,,,88.36,Complete
 2026,5,batter,Eathan Bosch,28d6c44d,Middlesex,1,13,25,0,,52.0,0.030232558139534883,,,,,,33.83,Complete
@@ -1300,7 +1300,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,6,batter,D Ibrahim,457cab44,Sussex,1,48,37,2,24.0,129.72972972972974,0.0855614973262032,,,,,,67.09,Complete
 2026,6,batter,DH Lategan,b8e5ed34,Worcestershire,1,22,61,2,11.0,36.0655737704918,0.05365853658536585,,,,,,37.21,Complete
 2026,6,batter,DJ Bell-Drummond,8f938a32,Kent,1,41,79,2,20.5,51.89873417721519,0.06972789115646258,,,,,,56.12,Complete
-2026,6,batter,DP Sibley,97e434a6,Surrey,1,77,196,1,77.0,39.285714285714285,0.1714922048997773,,,,,,78.15,Complete
 2026,6,batter,DR Mousley,876dbe2d,Warwickshire,1,79,145,2,39.5,54.48275862068966,0.11285714285714285,,,,,,76.26,Complete
 2026,6,batter,Dan Lawrence,4b685e2d,Surrey,1,104,152,1,104.0,68.42105263157895,0.23162583518930957,,,,,,91.62,Complete
 2026,6,batter,Daniel Hughes,f3982af9,Sussex,1,136,163,2,68.0,83.43558282208589,0.24242424242424243,,,,,,93.18,Complete
@@ -1308,6 +1307,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,6,batter,David Bedingham,a1b69936,Durham,1,83,124,1,83.0,66.93548387096774,0.30970149253731344,,,,,,90.07,Complete
 2026,6,batter,Dean Elgar,33085ffb,Essex,1,26,92,2,13.0,28.26086956521739,0.057649667405764965,,,,,,39.22,Complete
 2026,6,batter,Dom Bess,ad46c747,Yorkshire,1,40,63,1,40.0,63.492063492063494,0.1238390092879257,,,,,,68.81,Complete
+2026,6,batter,Dom Sibley,97e434a6,Surrey,1,77,196,1,77.0,39.285714285714285,0.1714922048997773,,,,,,78.15,Complete
 2026,6,batter,EA Brookes,6ce9f3eb,Worcestershire,1,30,77,2,15.0,38.96103896103896,0.07317073170731707,,,,,,46.04,Complete
 2026,6,batter,EG Barnard,a510bdd3,Warwickshire,1,63,62,2,31.5,101.61290322580645,0.09,,,,,,74.23,Complete
 2026,6,batter,EN Gay,aa710a58,Durham,1,79,129,1,79.0,61.24031007751938,0.1922141119221411,,,,,,85.41,Complete
@@ -1473,10 +1473,10 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,6,bowler,CJ White,5a74e559,Yorkshire,1,,,,15.4,,,77,192,5,2.40625,0.3125,82.31,Complete
 2026,6,bowler,Codi Yusuf,f2397e48,Hampshire,1,,,,,,,132,186,0,4.258064516129032,0.0,13.55,Complete
 2026,6,bowler,D Ibrahim,457cab44,Sussex,1,,,,,,,16,12,0,8.0,0.0,10.31,Complete
-2026,6,bowler,DP Sibley,97e434a6,Surrey,1,,,,,,,14,12,0,7.0,0.0,10.65,Complete
 2026,6,bowler,Dan Lawrence,4b685e2d,Surrey,1,,,,,,,149,246,0,3.6341463414634148,0.0,16.62,Complete
 2026,6,bowler,Daniel Worrall,208f22ea,Surrey,1,,,,16.142857142857142,,,113,270,7,2.511111111111111,0.5384615384615384,91.32,Complete
 2026,6,bowler,Dom Bess,ad46c747,Yorkshire,1,,,,119.0,,,119,198,1,3.606060606060606,0.16666666666666666,32.13,Complete
+2026,6,bowler,Dom Sibley,97e434a6,Surrey,1,,,,,,,14,12,0,7.0,0.0,10.65,Complete
 2026,6,bowler,EA Brookes,6ce9f3eb,Worcestershire,1,,,,20.0,,,40,69,2,3.4782608695652173,0.18181818181818182,53.68,Complete
 2026,6,bowler,EG Barnard,a510bdd3,Warwickshire,1,,,,17.5,,,35,90,2,2.3333333333333335,0.1,57.72,Complete
 2026,6,bowler,ER Bamber,948beb1f,Warwickshire,1,,,,16.0,,,96,192,6,3.0,0.3,82.59,Complete
@@ -1607,7 +1607,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,7,batter,Colin Ingram,c995d726,Glamorgan,1,109,179,2,54.5,60.89385474860335,0.17609046849757673,,,,,,86.7,Complete
 2026,7,batter,DH Lategan,b8e5ed34,Worcestershire,1,101,243,2,50.5,41.56378600823045,0.20997920997921,,,,,,82.18,Complete
 2026,7,batter,DJ Bell-Drummond,8f938a32,Kent,1,1,4,1,1.0,25.0,0.0019120458891013384,,,,,,9.49,Complete
-2026,7,batter,DP Sibley,97e434a6,Surrey,1,59,135,2,29.5,43.7037037037037,0.16434540389972144,,,,,,73.01,Complete
 2026,7,batter,DR Mousley,876dbe2d,Warwickshire,1,45,79,2,22.5,56.962025316455694,0.1278409090909091,,,,,,68.04,Complete
 2026,7,batter,Dan Lawrence,4b685e2d,Surrey,1,22,26,2,11.0,84.61538461538461,0.06128133704735376,,,,,,49.95,Complete
 2026,7,batter,Daniel Hughes,f3982af9,Sussex,1,128,200,2,64.0,64.0,0.34972677595628415,,,,,,92.42,Complete
@@ -1616,6 +1615,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,7,batter,Dean Elgar,33085ffb,Essex,1,32,47,2,16.0,68.08510638297872,0.08060453400503778,,,,,,56.78,Complete
 2026,7,batter,Delano Potgieter,60fbf53a,Hampshire,1,33,128,2,16.5,25.78125,0.07838479809976247,,,,,,48.41,Complete
 2026,7,batter,Dom Bess,ad46c747,Yorkshire,1,42,68,1,42.0,61.76470588235294,0.08641975308641975,,,,,,69.9,Complete
+2026,7,batter,Dom Sibley,97e434a6,Surrey,1,59,135,2,29.5,43.7037037037037,0.16434540389972144,,,,,,73.01,Complete
 2026,7,batter,EG Barnard,a510bdd3,Warwickshire,1,10,25,1,10.0,40.0,0.03968253968253968,,,,,,31.3,Complete
 2026,7,batter,EN Gay,aa710a58,Durham,1,0,6,1,0.0,0.0,0.0,,,,,,3.31,Complete
 2026,7,batter,ER Bamber,948beb1f,Warwickshire,1,46,48,1,46.0,95.83333333333333,0.18253968253968253,,,,,,80.77,Complete
@@ -1882,9 +1882,9 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,7,bowler,van Buuren,ba377b40,Gloucestershire,1,,,,18.0,,,18,36,1,3.0,0.125,47.42,Complete
 2026,8,batter,AGH Orr,1ab18b25,Hampshire,1,56,136,1,56.0,41.1764705882353,0.12903225806451613,,,,,,69.15,Complete
 2026,8,batter,BC Brown,8af86756,Hampshire,1,7,28,1,7.0,25.0,0.021021021021021023,,,,,,20.03,Complete
-2026,8,batter,DP Sibley,97e434a6,Surrey,1,144,244,1,144.0,59.01639344262295,0.21176470588235294,,,,,,88.92,Complete
 2026,8,batter,Dan Lawrence,4b685e2d,Surrey,1,319,254,2,159.5,125.59055118110236,0.46911764705882353,,,,,,98.57,Complete
 2026,8,batter,Delano Potgieter,60fbf53a,Hampshire,1,84,171,0,,49.12280701754386,0.25225225225225223,,,,,,79.68,Complete
+2026,8,batter,Dom Sibley,97e434a6,Surrey,1,144,244,1,144.0,59.01639344262295,0.21176470588235294,,,,,,88.92,Complete
 2026,8,batter,FS Organ,819ae1ad,Hampshire,1,8,4,1,8.0,200.0,0.024024024024024024,,,,,,39.38,Complete
 2026,8,batter,J Clark,c672e80e,Surrey,1,8,16,1,8.0,50.0,0.019002375296912115,,,,,,29.97,Complete
 2026,8,batter,JK Fuller,dda5aae5,Hampshire,1,24,21,1,24.0,114.28571428571429,0.07207207207207207,,,,,,65.79,Complete
@@ -2252,7 +2252,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,10,batter,DH Lategan,b8e5ed34,Worcestershire,1,33,81,2,16.5,40.74074074074074,0.06947368421052631,,,,,,47.54,Complete
 2026,10,batter,DJ Ahmed,d74ce089,Gloucestershire,1,41,77,2,20.5,53.246753246753244,0.08649789029535865,,,,,,58.03,Complete
 2026,10,batter,DJ Bell-Drummond,8f938a32,Kent,1,65,106,2,32.5,61.320754716981135,0.09658246656760773,,,,,,76.13,Complete
-2026,10,batter,DP Sibley,97e434a6,Surrey,1,30,96,2,15.0,31.25,0.05434782608695652,,,,,,39.7,Complete
 2026,10,batter,DR Mousley,876dbe2d,Warwickshire,1,56,117,2,28.0,47.863247863247864,0.1308411214953271,,,,,,68.32,Complete
 2026,10,batter,Dan Lawrence,4b685e2d,Surrey,1,8,9,2,4.0,88.88888888888889,0.014492753623188406,,,,,,26.3,Complete
 2026,10,batter,Daniel Hughes,f3982af9,Sussex,1,55,105,2,27.5,52.38095238095238,0.18771331058020477,,,,,,70.19,Complete
@@ -2260,6 +2259,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,10,batter,Dean Elgar,33085ffb,Essex,1,54,115,2,27.0,46.95652173913044,0.13333333333333333,,,,,,65.45,Complete
 2026,10,batter,Delano Potgieter,60fbf53a,Hampshire,1,56,145,2,28.0,38.62068965517241,0.1362530413625304,,,,,,64.87,Complete
 2026,10,batter,Dom Bess,ad46c747,Yorkshire,1,49,86,2,24.5,56.97674418604651,0.11835748792270531,,,,,,63.63,Complete
+2026,10,batter,Dom Sibley,97e434a6,Surrey,1,30,96,2,15.0,31.25,0.05434782608695652,,,,,,39.7,Complete
 2026,10,batter,EA Brookes,6ce9f3eb,Worcestershire,1,77,244,1,77.0,31.557377049180328,0.16210526315789472,,,,,,76.89,Complete
 2026,10,batter,EG Barnard,a510bdd3,Warwickshire,1,19,41,1,19.0,46.34146341463415,0.05757575757575758,,,,,,41.41,Complete
 2026,10,batter,ER Bamber,948beb1f,Warwickshire,1,6,10,0,,60.0,0.01818181818181818,,,,,,26.61,Complete
@@ -2571,7 +2571,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,11,batter,DH Lategan,b8e5ed34,Worcestershire,1,159,195,2,79.5,81.53846153846153,0.29014598540145986,,,,,,97.79,Complete
 2026,11,batter,DJ Ahmed,d74ce089,Gloucestershire,1,13,21,2,6.5,61.904761904761905,0.023853211009174313,,,,,,32.72,Complete
 2026,11,batter,DJ Bell-Drummond,8f938a32,Kent,1,47,87,2,23.5,54.02298850574713,0.07781456953642384,,,,,,63.6,Complete
-2026,11,batter,DP Sibley,97e434a6,Surrey,1,6,23,2,3.0,26.08695652173913,0.017391304347826087,,,,,,15.25,Complete
 2026,11,batter,DR Mousley,876dbe2d,Warwickshire,1,87,129,2,43.5,67.44186046511628,0.23705722070844687,,,,,,87.98,Complete
 2026,11,batter,DY Pennington,219cc59e,Nottinghamshire,1,29,63,1,29.0,46.03174603174603,0.05918367346938776,,,,,,54.51,Complete
 2026,11,batter,Daniel Hughes,f3982af9,Sussex,1,11,15,2,5.5,73.33333333333333,0.030303030303030304,,,,,,31.93,Complete
@@ -2579,6 +2578,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,11,batter,David Bedingham,a1b69936,Durham,1,27,41,2,13.5,65.85365853658537,0.04671280276816609,,,,,,48.19,Complete
 2026,11,batter,Dean Elgar,33085ffb,Essex,1,56,127,2,28.0,44.09448818897638,0.09824561403508772,,,,,,67.13,Complete
 2026,11,batter,Dom Bess,ad46c747,Yorkshire,1,63,122,1,63.0,51.63934426229508,0.13291139240506328,,,,,,80.1,Complete
+2026,11,batter,Dom Sibley,97e434a6,Surrey,1,6,23,2,3.0,26.08695652173913,0.017391304347826087,,,,,,15.25,Complete
 2026,11,batter,Duanne Olivier,a8e56914,Durham,1,1,5,0,,20.0,0.0035335689045936395,,,,,,6.25,Complete
 2026,11,batter,EG Barnard,a510bdd3,Warwickshire,1,2,16,2,1.0,12.5,0.005449591280653951,,,,,,6.02,Complete
 2026,11,batter,ER Bamber,948beb1f,Warwickshire,1,33,46,2,16.5,71.73913043478261,0.08991825613079019,,,,,,60.2,Complete
@@ -2873,13 +2873,13 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,12,batter,DH Lategan,b8e5ed34,Worcestershire,1,0,4,1,0.0,0.0,0.0,,,,,,3.62,Provisional
 2026,12,batter,DJ Ahmed,d74ce089,Gloucestershire,1,17,44,2,8.5,38.63636363636363,0.04392764857881137,,,,,,38.05,Provisional
 2026,12,batter,DJ Bell-Drummond,8f938a32,Kent,1,70,109,1,70.0,64.22018348623853,0.2028985507246377,,,,,,86.11,Provisional
-2026,12,batter,DP Sibley,97e434a6,Surrey,1,31,83,2,15.5,37.34939759036145,0.06444906444906445,,,,,,52.13,Provisional
 2026,12,batter,DR Mousley,876dbe2d,Warwickshire,1,20,43,1,20.0,46.51162790697674,0.10810810810810811,,,,,,52.81,Provisional
 2026,12,batter,Daniel Hughes,f3982af9,Sussex,1,24,59,2,12.0,40.67796610169491,0.07692307692307693,,,,,,49.13,Provisional
 2026,12,batter,Daniel Worrall,208f22ea,Surrey,1,12,12,0,,100.0,0.06557377049180328,,,,,,51.87,Provisional
 2026,12,batter,David Bedingham,a1b69936,Durham,1,122,126,1,122.0,96.82539682539682,0.3177083333333333,,,,,,97.4,Provisional
 2026,12,batter,Dean Elgar,33085ffb,Essex,1,113,191,1,113.0,59.16230366492147,0.4050179211469534,,,,,,91.87,Provisional
 2026,12,batter,Dom Bess,ad46c747,Yorkshire,1,21,45,1,21.0,46.666666666666664,0.07984790874524715,,,,,,52.62,Provisional
+2026,12,batter,Dom Sibley,97e434a6,Surrey,1,31,83,2,15.5,37.34939759036145,0.06444906444906445,,,,,,52.13,Provisional
 2026,12,batter,EG Barnard,a510bdd3,Warwickshire,1,10,26,1,10.0,38.46153846153846,0.05405405405405406,,,,,,36.41,Provisional
 2026,12,batter,ER Bamber,948beb1f,Warwickshire,1,13,40,1,13.0,32.5,0.07027027027027027,,,,,,40.09,Provisional
 2026,12,batter,EV Jack,52912da9,Hampshire,1,23,21,1,23.0,109.52380952380952,0.049783549783549784,,,,,,58.96,Provisional
@@ -3139,13 +3139,13 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,13,batter,DC Goodman,dbb15645,Sussex,1,28,74,2,14.0,37.83783783783784,0.055445544554455446,,,,,,46.09,Complete
 2026,13,batter,DH Lategan,b8e5ed34,Worcestershire,1,64,127,2,32.0,50.39370078740158,0.125,,,,,,75.65,Complete
 2026,13,batter,DJ Bell-Drummond,8f938a32,Kent,1,96,194,2,48.0,49.48453608247423,0.1610738255033557,,,,,,83.78,Complete
-2026,13,batter,DP Sibley,97e434a6,Surrey,1,28,57,2,14.0,49.12280701754386,0.1037037037037037,,,,,,52.34,Complete
 2026,13,batter,DR Mousley,876dbe2d,Warwickshire,1,77,138,1,77.0,55.79710144927536,0.1934673366834171,,,,,,87.45,Complete
 2026,13,batter,Daniel Hughes,f3982af9,Sussex,1,45,107,1,45.0,42.05607476635514,0.16363636363636364,,,,,,71.75,Complete
 2026,13,batter,Daniel Worrall,208f22ea,Surrey,1,8,13,0,,61.53846153846154,0.02962962962962963,,,,,,33.61,Complete
 2026,13,batter,David Bedingham,a1b69936,Durham,1,86,117,2,43.0,73.5042735042735,0.18454935622317598,,,,,,88.12,Complete
 2026,13,batter,Dean Elgar,33085ffb,Essex,1,79,160,2,39.5,49.375,0.17248908296943233,,,,,,80.76,Complete
 2026,13,batter,Dom Bess,ad46c747,Yorkshire,1,61,134,1,61.0,45.52238805970149,0.22846441947565543,,,,,,82.45,Complete
+2026,13,batter,Dom Sibley,97e434a6,Surrey,1,28,57,2,14.0,49.12280701754386,0.1037037037037037,,,,,,52.34,Complete
 2026,13,batter,EG Barnard,a510bdd3,Warwickshire,1,8,11,1,8.0,72.72727272727273,0.020100502512562814,,,,,,32.18,Complete
 2026,13,batter,ER Bamber,948beb1f,Warwickshire,1,2,5,1,2.0,40.0,0.005025125628140704,,,,,,12.67,Complete
 2026,13,batter,EV Jack,52912da9,Hampshire,1,3,11,2,1.5,27.272727272727273,0.011152416356877323,,,,,,11.1,Complete
@@ -3443,12 +3443,12 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,14,batter,DH Lategan,b8e5ed34,Worcestershire,1,13,25,2,6.5,52.0,0.034031413612565446,,,,,,34.04,Complete
 2026,14,batter,DJ Ahmed,d74ce089,Gloucestershire,1,59,136,2,29.5,43.38235294117647,0.15485564304461943,,,,,,73.01,Complete
 2026,14,batter,DJ Bell-Drummond,8f938a32,Kent,1,46,87,2,23.0,52.87356321839081,0.09766454352441614,,,,,,67.73,Complete
-2026,14,batter,DP Sibley,97e434a6,Surrey,1,14,53,1,14.0,26.41509433962264,0.04361370716510903,,,,,,34.99,Complete
 2026,14,batter,DR Mousley,876dbe2d,Warwickshire,1,5,11,1,5.0,45.45454545454545,0.01278772378516624,,,,,,21.79,Complete
 2026,14,batter,DY Pennington,219cc59e,Nottinghamshire,1,30,35,2,15.0,85.71428571428571,0.062370062370062374,,,,,,58.17,Complete
 2026,14,batter,Daniel Worrall,208f22ea,Surrey,1,14,27,0,,51.851851851851855,0.04361370716510903,,,,,,39.78,Complete
 2026,14,batter,Dean Elgar,33085ffb,Essex,1,38,129,2,19.0,29.45736434108527,0.13380281690140844,,,,,,60.3,Complete
 2026,14,batter,Dom Bess,ad46c747,Yorkshire,1,80,137,0,,58.394160583941606,0.20512820512820512,,,,,,86.23,Complete
+2026,14,batter,Dom Sibley,97e434a6,Surrey,1,14,53,1,14.0,26.41509433962264,0.04361370716510903,,,,,,34.99,Complete
 2026,14,batter,EG Barnard,a510bdd3,Warwickshire,1,51,75,1,51.0,68.0,0.13043478260869565,,,,,,79.93,Complete
 2026,14,batter,ER Bamber,948beb1f,Warwickshire,1,0,2,1,0.0,0.0,0.0,,,,,,2.83,Complete
 2026,14,batter,EV Jack,52912da9,Hampshire,1,3,27,2,1.5,11.11111111111111,0.00702576112412178,,,,,,10.55,Complete
@@ -3753,12 +3753,12 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,15,batter,DJ Ahmed,d74ce089,Gloucestershire,1,132,162,1,132.0,81.48148148148148,0.29931972789115646,,,,,,97.22,Complete
 2026,15,batter,DJ Bell-Drummond,8f938a32,Kent,1,28,81,1,28.0,34.5679012345679,0.07865168539325842,,,,,,48.52,Complete
 2026,15,batter,DK Ferns,f28c7456,Middlesex,1,17,53,1,17.0,32.075471698113205,0.024745269286754003,,,,,,30.48,Complete
-2026,15,batter,DP Sibley,97e434a6,Surrey,1,27,53,2,13.5,50.943396226415096,0.04981549815498155,,,,,,40.26,Complete
 2026,15,batter,DR Mousley,876dbe2d,Warwickshire,1,31,35,1,31.0,88.57142857142857,0.09422492401215805,,,,,,63.37,Complete
 2026,15,batter,Dan Lawrence,4b685e2d,Surrey,1,55,78,2,27.5,70.51282051282051,0.1014760147601476,,,,,,69.37,Complete
 2026,15,batter,Daniel Worrall,208f22ea,Surrey,1,12,10,0,,120.0,0.02214022140221402,,,,,,36.13,Complete
 2026,15,batter,Dean Elgar,33085ffb,Essex,1,41,103,2,20.5,39.80582524271845,0.12693498452012383,,,,,,57.77,Complete
 2026,15,batter,Dom Bess,ad46c747,Yorkshire,1,77,187,2,38.5,41.1764705882353,0.15811088295687886,,,,,,76.08,Complete
+2026,15,batter,Dom Sibley,97e434a6,Surrey,1,27,53,2,13.5,50.943396226415096,0.04981549815498155,,,,,,40.26,Complete
 2026,15,batter,EG Barnard,a510bdd3,Warwickshire,1,12,31,1,12.0,38.70967741935484,0.06282722513089005,,,,,,30.21,Complete
 2026,15,batter,ER Bamber,948beb1f,Warwickshire,1,0,3,1,0.0,0.0,0.0,,,,,,2.91,Complete
 2026,15,batter,EWO Middleton,adaf51be,Gloucestershire,1,19,34,2,9.5,55.88235294117647,0.04308390022675737,,,,,,35.19,Complete
@@ -4071,12 +4071,12 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,16,batter,DJ Ahmed,d74ce089,Gloucestershire,1,38,45,2,19.0,84.44444444444444,0.08085106382978724,,,,,,64.96,Complete
 2026,16,batter,DJ Bell-Drummond,8f938a32,Kent,1,74,132,1,74.0,56.06060606060606,0.15644820295983086,,,,,,84.1,Complete
 2026,16,batter,DK Ferns,f28c7456,Middlesex,1,1,3,0,,33.333333333333336,0.00392156862745098,,,,,,11.84,Complete
-2026,16,batter,DP Sibley,97e434a6,Surrey,1,72,198,2,36.0,36.36363636363637,0.13114754098360656,,,,,,73.8,Complete
 2026,16,batter,DR Mousley,876dbe2d,Warwickshire,1,19,22,1,19.0,86.36363636363636,0.051075268817204304,,,,,,53.09,Complete
 2026,16,batter,Dan Lawrence,4b685e2d,Surrey,1,139,163,1,139.0,85.2760736196319,0.3293838862559242,,,,,,96.51,Complete
 2026,16,batter,Daniel Worrall,208f22ea,Surrey,1,5,36,1,5.0,13.88888888888889,0.011848341232227487,,,,,,16.83,Complete
 2026,16,batter,Dean Elgar,33085ffb,Essex,1,110,192,2,55.0,57.291666666666664,0.22916666666666666,,,,,,87.93,Complete
 2026,16,batter,Dom Bess,ad46c747,Yorkshire,1,0,10,2,0.0,0.0,0.0,,,,,,2.13,Complete
+2026,16,batter,Dom Sibley,97e434a6,Surrey,1,72,198,2,36.0,36.36363636363637,0.13114754098360656,,,,,,73.8,Complete
 2026,16,batter,Duanne Olivier,a8e56914,Durham,1,5,26,1,5.0,19.23076923076923,0.010141987829614604,,,,,,17.03,Complete
 2026,16,batter,EG Barnard,a510bdd3,Warwickshire,1,88,155,1,88.0,56.774193548387096,0.23655913978494625,,,,,,88.68,Complete
 2026,16,batter,EN Gay,aa710a58,Durham,1,141,205,1,141.0,68.78048780487805,0.28600405679513186,,,,,,94.99,Complete
