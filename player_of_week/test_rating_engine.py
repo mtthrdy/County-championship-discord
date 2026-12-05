@@ -29,6 +29,11 @@ class RatingEngineTests(unittest.TestCase):
         self.assertEqual(percentiles({"a": {"x": 5}, "b": {"x": 5}}, "x"),
                          {"a": 50.0, "b": 50.0})
 
+    def test_percentiles_sort_by_statistic_not_player_key(self):
+        result = percentiles({"z-player": {"x": 10}, "a-player": {"x": 90}}, "x")
+        self.assertEqual(result["z-player"], 0.0)
+        self.assertEqual(result["a-player"], 100.0)
+
     def test_single_observation_receives_neutral_percentile(self):
         self.assertEqual(percentiles({"a": {"x": 5}}, "x"), {"a": 50.0})
 
