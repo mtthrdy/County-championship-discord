@@ -6,7 +6,7 @@ Matches included: 4
 
 ## Awards
 - **Batter of the Week:** James Sales (Northamptonshire) — 95.97/100; 164 runs, average 164.00, strike rate 61.89.
-- **Bowler of the Week:** George Balderson (Lancashire) — 93.98/100; 9 wickets, average 12.11, economy 2.44.
+- **Bowler of the Week:** James Anderson (Lancashire) — 93.56/100; 7 wickets, average 9.00, economy 1.91.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 4
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | George Balderson | Lancashire | 9 | 12.11 | 2.44 | 93.98 |
-| 2 | James Anderson | Lancashire | 7 | 9.00 | 1.91 | 93.29 |
-| 3 | Lewis Gregory | Somerset | 8 | 10.88 | 3.11 | 89.81 |
-| 4 | KHD Barker | Warwickshire | 6 | 11.00 | 1.94 | 87.68 |
-| 5 | Sam Cook | Essex | 7 | 13.71 | 2.84 | 86.41 |
-| 6 | MD Taylor | Gloucestershire | 7 | 15.00 | 3.15 | 85.80 |
-| 7 | S Snater | Essex | 5 | 9.80 | 2.28 | 84.29 |
-| 8 | Sonny Baker | Hampshire | 6 | 19.00 | 3.26 | 79.09 |
-| 9 | JA Porter | Essex | 5 | 18.00 | 2.73 | 78.43 |
-| 10 | Ben Sanderson | Northamptonshire | 5 | 21.40 | 2.97 | 77.97 |
+| 1 | James Anderson | Lancashire | 7 | 9.00 | 1.91 | 93.56 |
+| 2 | George Balderson | Lancashire | 9 | 12.11 | 2.44 | 93.42 |
+| 3 | Lewis Gregory | Somerset | 8 | 10.88 | 3.11 | 91.04 |
+| 4 | KHD Barker | Warwickshire | 6 | 11.00 | 1.94 | 87.53 |
+| 5 | Sam Cook | Essex | 7 | 13.71 | 2.84 | 86.58 |
+| 6 | MD Taylor | Gloucestershire | 7 | 15.00 | 3.15 | 86.40 |
+| 7 | S Snater | Essex | 5 | 9.80 | 2.28 | 85.14 |
+| 8 | Sonny Baker | Hampshire | 6 | 19.00 | 3.26 | 79.20 |
+| 9 | JA Porter | Essex | 5 | 18.00 | 2.73 | 77.81 |
+| 10 | Ben Sanderson | Northamptonshire | 5 | 21.40 | 2.97 | 77.27 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

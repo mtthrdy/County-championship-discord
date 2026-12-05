@@ -6,7 +6,7 @@ Matches included: 9
 
 ## Awards
 - **Batter of the Week:** Daaryoush Ahmed (Gloucestershire) — 97.22/100; 132 runs, average 132.00, strike rate 81.48.
-- **Bowler of the Week:** Ian Holland (Leicestershire) — 96.96/100; 9 wickets, average 8.33, economy 2.09.
+- **Bowler of the Week:** Ian Holland (Leicestershire) — 97.16/100; 9 wickets, average 8.33, economy 2.09.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Ian Holland | Leicestershire | 9 | 8.33 | 2.09 | 96.96 |
-| 2 | ER Bamber | Warwickshire | 7 | 7.43 | 2.08 | 94.30 |
-| 3 | BM Cliff | Yorkshire | 11 | 9.55 | 3.32 | 91.26 |
-| 4 | Matt Milnes | Kent | 7 | 12.86 | 2.61 | 90.13 |
-| 5 | Khaled Ahmed | Kent | 8 | 11.75 | 3.05 | 90.10 |
-| 6 | A Karvelas | Sussex | 6 | 11.83 | 1.87 | 89.77 |
-| 7 | Ben Stokes | Durham | 6 | 15.83 | 2.97 | 86.22 |
-| 8 | RF Higgins | Middlesex | 6 | 12.50 | 2.88 | 86.02 |
-| 9 | BO Coad | Yorkshire | 5 | 11.40 | 1.68 | 85.31 |
-| 10 | BG Randell | Derbyshire | 6 | 17.00 | 2.91 | 84.88 |
+| 1 | Ian Holland | Leicestershire | 9 | 8.33 | 2.09 | 97.16 |
+| 2 | ER Bamber | Warwickshire | 7 | 7.43 | 2.08 | 94.75 |
+| 3 | BM Cliff | Yorkshire | 11 | 9.55 | 3.32 | 93.09 |
+| 4 | Khaled Ahmed | Kent | 8 | 11.75 | 3.05 | 91.37 |
+| 5 | Matt Milnes | Kent | 7 | 12.86 | 2.61 | 90.16 |
+| 6 | A Karvelas | Sussex | 6 | 11.83 | 1.87 | 89.31 |
+| 7 | RF Higgins | Middlesex | 6 | 12.50 | 2.88 | 86.94 |
+| 8 | Ben Stokes | Durham | 6 | 15.83 | 2.97 | 86.61 |
+| 9 | BO Coad | Yorkshire | 5 | 11.40 | 1.68 | 85.51 |
+| 10 | BG Randell | Derbyshire | 6 | 17.00 | 2.91 | 84.97 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

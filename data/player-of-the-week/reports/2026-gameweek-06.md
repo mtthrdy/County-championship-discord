@@ -6,7 +6,7 @@ Matches included: 9
 
 ## Awards
 - **Batter of the Week:** Ben Duckett (Nottinghamshire) — 96.37/100; 245 runs, average 245.00, strike rate 66.22.
-- **Bowler of the Week:** James Taylor (Kent) — 95.98/100; 10 wickets, average 10.60, economy 2.45.
+- **Bowler of the Week:** James Taylor (Kent) — 96.45/100; 10 wickets, average 10.60, economy 2.45.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | James Taylor | Kent | 10 | 10.60 | 2.45 | 95.98 |
-| 2 | OJ Hannon-Dalby | Warwickshire | 7 | 10.14 | 2.22 | 93.63 |
-| 3 | RF Higgins | Middlesex | 7 | 10.71 | 2.08 | 93.55 |
-| 4 | Kyle Abbott | Hampshire | 6 | 13.33 | 2.11 | 91.94 |
-| 5 | Daniel Worrall | Surrey | 7 | 16.14 | 2.51 | 91.32 |
-| 6 | CF Parkinson | Durham | 6 | 8.50 | 1.82 | 90.78 |
-| 7 | WSA Williams | Gloucestershire | 7 | 16.43 | 2.52 | 90.13 |
-| 8 | Ben Raine | Durham | 6 | 13.50 | 1.98 | 88.42 |
-| 9 | Migael Pretorius | Somerset | 7 | 17.71 | 2.70 | 88.18 |
-| 10 | ER Bamber | Warwickshire | 6 | 16.00 | 3.00 | 82.59 |
+| 1 | James Taylor | Kent | 10 | 10.60 | 2.45 | 96.45 |
+| 2 | OJ Hannon-Dalby | Warwickshire | 7 | 10.14 | 2.22 | 93.99 |
+| 3 | RF Higgins | Middlesex | 7 | 10.71 | 2.08 | 93.53 |
+| 4 | Kyle Abbott | Hampshire | 6 | 13.33 | 2.11 | 91.89 |
+| 5 | CF Parkinson | Durham | 6 | 8.50 | 1.82 | 91.36 |
+| 6 | Daniel Worrall | Surrey | 7 | 16.14 | 2.51 | 90.60 |
+| 7 | WSA Williams | Gloucestershire | 7 | 16.43 | 2.52 | 89.33 |
+| 8 | Ben Raine | Durham | 6 | 13.50 | 1.98 | 88.16 |
+| 9 | Migael Pretorius | Somerset | 7 | 17.71 | 2.70 | 87.41 |
+| 10 | George Balderson | Lancashire | 5 | 8.40 | 3.41 | 85.27 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

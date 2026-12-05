@@ -6,7 +6,7 @@ Matches included: 9
 
 ## Awards
 - **Batter of the Week:** Martin Andersson (Derbyshire) — 98.94/100; 228 runs, average 228.00, strike rate 84.13.
-- **Bowler of the Week:** Matt Critchley (Essex) — 92.93/100; 6 wickets, average 1.50, economy 1.80.
+- **Bowler of the Week:** Henry Crocombe (Sussex) — 93.75/100; 9 wickets, average 7.67, economy 3.26.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Matt Critchley | Essex | 6 | 1.50 | 1.80 | 92.93 |
-| 2 | Dom Bess | Yorkshire | 7 | 18.43 | 2.37 | 92.21 |
-| 3 | Henry Crocombe | Sussex | 9 | 7.67 | 3.26 | 91.67 |
-| 4 | Toby Roland-Jones | Middlesex | 6 | 13.83 | 1.89 | 91.21 |
-| 5 | James Anderson | Lancashire | 8 | 13.88 | 3.26 | 89.42 |
-| 6 | Tom Bailey | Lancashire | 6 | 15.67 | 2.71 | 87.57 |
-| 7 | Dillon Pennington | Nottinghamshire | 6 | 18.67 | 2.68 | 87.19 |
-| 8 | Matthew Potts | Durham | 5 | 17.40 | 2.49 | 86.37 |
-| 9 | Mason Crane | Glamorgan | 8 | 19.25 | 3.82 | 84.81 |
-| 10 | Ryan Hadley | Glamorgan | 6 | 16.17 | 3.27 | 84.54 |
+| 1 | Henry Crocombe | Sussex | 9 | 7.67 | 3.26 | 93.75 |
+| 2 | Matt Critchley | Essex | 6 | 1.50 | 1.80 | 93.42 |
+| 3 | Dom Bess | Yorkshire | 7 | 18.43 | 2.37 | 91.10 |
+| 4 | James Anderson | Lancashire | 8 | 13.88 | 3.26 | 91.09 |
+| 5 | Toby Roland-Jones | Middlesex | 6 | 13.83 | 1.89 | 91.06 |
+| 6 | Tom Bailey | Lancashire | 6 | 15.67 | 2.71 | 88.21 |
+| 7 | Dillon Pennington | Nottinghamshire | 6 | 18.67 | 2.68 | 86.97 |
+| 8 | Matthew Potts | Durham | 5 | 17.40 | 2.49 | 86.27 |
+| 9 | Ryan Hadley | Glamorgan | 6 | 16.17 | 3.27 | 86.05 |
+| 10 | Mason Crane | Glamorgan | 8 | 19.25 | 3.82 | 85.69 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

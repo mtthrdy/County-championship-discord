@@ -10,7 +10,7 @@ Matches included: 8
 
 ## Awards
 - **Batter of the Week:** David Bedingham (Durham) — 97.40/100; 122 runs, average 122.00, strike rate 96.83.
-- **Bowler of the Week:** Kyle Abbott (Hampshire) — 94.81/100; 5 wickets, average 8.00, economy 1.67.
+- **Bowler of the Week:** Kasey Aldridge (Durham) — 95.01/100; 9 wickets, average 7.00, economy 3.15.
 
 ## Top batters
 
@@ -31,16 +31,16 @@ Matches included: 8
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Kyle Abbott | Hampshire | 5 | 8.00 | 1.67 | 94.81 |
-| 2 | Kasey Aldridge | Durham | 9 | 7.00 | 3.15 | 93.32 |
-| 3 | Rahul Chahar | Surrey | 6 | 13.33 | 3.64 | 87.87 |
-| 4 | Sean Hunt | Sussex | 5 | 15.80 | 2.55 | 86.85 |
-| 5 | Sam Cook | Essex | 5 | 18.80 | 2.24 | 86.82 |
-| 6 | Sonny Baker | Hampshire | 4 | 9.25 | 2.67 | 86.47 |
-| 7 | Olly Stone | Nottinghamshire | 5 | 9.80 | 3.77 | 86.14 |
-| 8 | Eddie Jack | Hampshire | 4 | 10.25 | 2.56 | 86.11 |
-| 9 | Henry Crocombe | Sussex | 6 | 18.17 | 3.52 | 83.91 |
-| 10 | Beyers Swanepoel | Worcestershire | 4 | 9.25 | 3.58 | 83.04 |
+| 1 | Kasey Aldridge | Durham | 9 | 7.00 | 3.15 | 95.01 |
+| 2 | Kyle Abbott | Hampshire | 5 | 8.00 | 1.67 | 94.91 |
+| 3 | Rahul Chahar | Surrey | 6 | 13.33 | 3.64 | 89.24 |
+| 4 | Olly Stone | Nottinghamshire | 5 | 9.80 | 3.77 | 88.30 |
+| 5 | Sonny Baker | Hampshire | 4 | 9.25 | 2.67 | 87.25 |
+| 6 | Eddie Jack | Hampshire | 4 | 10.25 | 2.56 | 86.44 |
+| 7 | Sean Hunt | Sussex | 5 | 15.80 | 2.55 | 86.17 |
+| 8 | Beyers Swanepoel | Worcestershire | 4 | 9.25 | 3.58 | 85.53 |
+| 9 | Sam Cook | Essex | 5 | 18.80 | 2.24 | 84.86 |
+| 10 | Henry Crocombe | Sussex | 6 | 18.17 | 3.52 | 84.16 |
 
 ---
 PROVISIONAL: Ratings are relative only to players in the complete matches available; missing or incomplete fixtures are excluded. Awards may change if the missing data becomes available.

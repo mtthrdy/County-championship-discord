@@ -6,7 +6,7 @@ Matches included: 9
 
 ## Awards
 - **Batter of the Week:** Ben McKinney (Durham) — 98.64/100; 244 runs, average 244.00, strike rate 89.71.
-- **Bowler of the Week:** Kyle Abbott (Hampshire) — 98.38/100; 10 wickets, average 7.00, economy 1.89.
+- **Bowler of the Week:** Kyle Abbott (Hampshire) — 98.20/100; 10 wickets, average 7.00, economy 1.89.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Kyle Abbott | Hampshire | 10 | 7.00 | 1.89 | 98.38 |
-| 2 | Harry Conway | Northamptonshire | 7 | 13.57 | 2.88 | 92.02 |
-| 3 | FJ Hudson-Prentice | Sussex | 6 | 11.67 | 2.15 | 91.88 |
-| 4 | James Anderson | Lancashire | 6 | 13.33 | 2.44 | 91.60 |
-| 5 | RF Higgins | Middlesex | 7 | 15.29 | 2.83 | 91.01 |
-| 6 | T van der Gugten | Glamorgan | 6 | 14.83 | 2.62 | 90.55 |
-| 7 | OJ Hannon-Dalby | Worcestershire | 6 | 16.50 | 2.61 | 89.51 |
-| 8 | BA Hutton | Nottinghamshire | 6 | 16.00 | 2.59 | 88.53 |
-| 9 | BW Aitchison | Derbyshire | 6 | 15.83 | 2.94 | 86.49 |
-| 10 | P Coughlin | Lancashire | 6 | 15.33 | 3.47 | 84.75 |
+| 1 | Kyle Abbott | Hampshire | 10 | 7.00 | 1.89 | 98.20 |
+| 2 | Harry Conway | Northamptonshire | 7 | 13.57 | 2.88 | 92.48 |
+| 3 | FJ Hudson-Prentice | Sussex | 6 | 11.67 | 2.15 | 91.86 |
+| 4 | James Anderson | Lancashire | 6 | 13.33 | 2.44 | 91.40 |
+| 5 | RF Higgins | Middlesex | 7 | 15.29 | 2.83 | 91.11 |
+| 6 | T van der Gugten | Glamorgan | 6 | 14.83 | 2.62 | 90.45 |
+| 7 | OJ Hannon-Dalby | Worcestershire | 6 | 16.50 | 2.61 | 88.79 |
+| 8 | BA Hutton | Nottinghamshire | 6 | 16.00 | 2.59 | 87.88 |
+| 9 | BW Aitchison | Derbyshire | 6 | 15.83 | 2.94 | 86.71 |
+| 10 | P Coughlin | Lancashire | 6 | 15.33 | 3.47 | 86.05 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

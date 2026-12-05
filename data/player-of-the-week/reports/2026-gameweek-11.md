@@ -6,7 +6,7 @@ Matches included: 9
 
 ## Awards
 - **Batter of the Week:** DH Lategan (Worcestershire) — 97.79/100; 159 runs, average 79.50, strike rate 81.54.
-- **Bowler of the Week:** Ian Holland (Leicestershire) — 98.14/100; 9 wickets, average 5.44, economy 1.32.
+- **Bowler of the Week:** Ian Holland (Leicestershire) — 98.25/100; 9 wickets, average 5.44, economy 1.32.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Ian Holland | Leicestershire | 9 | 5.44 | 1.32 | 98.14 |
-| 2 | Jack Leach | Somerset | 9 | 13.11 | 1.73 | 94.10 |
-| 3 | Olly Stone | Nottinghamshire | 10 | 9.40 | 2.65 | 93.74 |
-| 4 | Matthew Potts | Durham | 8 | 8.50 | 2.46 | 93.73 |
-| 5 | Ben Stokes | Durham | 7 | 4.43 | 2.70 | 91.38 |
-| 6 | GCH Hill | Yorkshire | 6 | 9.67 | 1.57 | 89.12 |
-| 7 | Sean Hunt | Sussex | 9 | 10.56 | 3.39 | 88.13 |
-| 8 | Ben Sanderson | Northamptonshire | 6 | 11.83 | 2.37 | 87.08 |
-| 9 | Daniel Worrall | Surrey | 6 | 13.33 | 2.00 | 86.03 |
-| 10 | Ben Allison | Worcestershire | 6 | 14.83 | 2.42 | 85.77 |
+| 1 | Ian Holland | Leicestershire | 9 | 5.44 | 1.32 | 98.25 |
+| 2 | Olly Stone | Nottinghamshire | 10 | 9.40 | 2.65 | 94.66 |
+| 3 | Matthew Potts | Durham | 8 | 8.50 | 2.46 | 94.66 |
+| 4 | Ben Stokes | Durham | 7 | 4.43 | 2.70 | 93.42 |
+| 5 | Jack Leach | Somerset | 9 | 13.11 | 1.73 | 92.84 |
+| 6 | Sean Hunt | Sussex | 9 | 10.56 | 3.39 | 90.11 |
+| 7 | GCH Hill | Yorkshire | 6 | 9.67 | 1.57 | 89.14 |
+| 8 | Ben Sanderson | Northamptonshire | 6 | 11.83 | 2.37 | 87.13 |
+| 9 | Daniel Worrall | Surrey | 6 | 13.33 | 2.00 | 84.95 |
+| 10 | Ben Allison | Worcestershire | 6 | 14.83 | 2.42 | 84.87 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

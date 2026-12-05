@@ -6,7 +6,7 @@ Matches included: 8
 
 ## Awards
 - **Batter of the Week:** James Coles (Sussex) — 98.76/100; 224 runs, average —, strike rate 99.12.
-- **Bowler of the Week:** Craig Overton (Somerset) — 94.88/100; 7 wickets, average 9.14, economy 2.12.
+- **Bowler of the Week:** Matthew Potts (Durham) — 95.18/100; 10 wickets, average 9.30, economy 2.78.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 8
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Craig Overton | Somerset | 7 | 9.14 | 2.12 | 94.88 |
-| 2 | Zafar Gohar | Middlesex | 7 | 10.43 | 2.04 | 94.83 |
-| 3 | Matthew Potts | Durham | 10 | 9.30 | 2.78 | 93.98 |
-| 4 | TJ Haines | Sussex | 5 | 3.40 | 1.13 | 89.63 |
-| 5 | Kasey Aldridge | Durham | 6 | 8.83 | 2.69 | 88.93 |
-| 6 | Keith Dudgeon | Kent | 6 | 8.83 | 2.79 | 88.61 |
-| 7 | James Anderson | Lancashire | 5 | 11.60 | 1.87 | 86.80 |
-| 8 | Fergus O'Neill | Nottinghamshire | 7 | 18.71 | 3.20 | 85.56 |
-| 9 | Toby Roland-Jones | Middlesex | 5 | 12.40 | 2.21 | 85.36 |
-| 10 | BW Aitchison | Derbyshire | 5 | 14.80 | 2.85 | 84.85 |
+| 1 | Matthew Potts | Durham | 10 | 9.30 | 2.78 | 95.18 |
+| 2 | Craig Overton | Somerset | 7 | 9.14 | 2.12 | 95.16 |
+| 3 | Zafar Gohar | Middlesex | 7 | 10.43 | 2.04 | 94.83 |
+| 4 | Kasey Aldridge | Durham | 6 | 8.83 | 2.69 | 90.59 |
+| 5 | Keith Dudgeon | Kent | 6 | 8.83 | 2.79 | 90.59 |
+| 6 | TJ Haines | Sussex | 5 | 3.40 | 1.13 | 90.37 |
+| 7 | Hasan Mahmud | Kent | 9 | 11.22 | 4.59 | 88.11 |
+| 8 | James Anderson | Lancashire | 5 | 11.60 | 1.87 | 86.58 |
+| 9 | BW Aitchison | Derbyshire | 5 | 14.80 | 2.85 | 85.76 |
+| 10 | Fergus O'Neill | Nottinghamshire | 7 | 18.71 | 3.20 | 85.73 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

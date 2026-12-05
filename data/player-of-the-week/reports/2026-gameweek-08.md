@@ -6,7 +6,7 @@ Matches included: 1
 
 ## Awards
 - **Batter of the Week:** Dan Lawrence (Surrey) — 98.57/100; 319 runs, average 159.50, strike rate 125.59.
-- **Bowler of the Week:** Jordan Clark (Surrey) — 93.18/100; 4 wickets, average 18.75, economy 2.78.
+- **Bowler of the Week:** Jordan Clark (Surrey) — 94.55/100; 4 wickets, average 18.75, economy 2.78.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 1
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Jordan Clark | Surrey | 4 | 18.75 | 2.78 | 93.18 |
-| 2 | RJW Topley | Surrey | 3 | 22.33 | 2.39 | 78.41 |
-| 3 | Kyle Abbott | Hampshire | 4 | 26.75 | 3.71 | 76.36 |
-| 4 | Delano Potgieter | Hampshire | 4 | 30.00 | 6.32 | 68.41 |
-| 5 | Matthew Fisher | Surrey | 3 | 30.33 | 3.03 | 66.82 |
-| 6 | Sonny Baker | Hampshire | 3 | 45.00 | 3.97 | 52.50 |
-| 7 | JK Fuller | Hampshire | 2 | 67.00 | 5.58 | 35.68 |
-| 8 | FS Organ | Hampshire | 2 | 68.50 | 5.96 | 31.82 |
-| 9 | Will Jacks | Surrey | 1 | 69.00 | 3.51 | 25.91 |
-| 10 | James Taylor | Surrey | 0 | — | 2.50 | 24.43 |
+| 1 | Jordan Clark | Surrey | 4 | 18.75 | 2.78 | 94.55 |
+| 2 | RJW Topley | Surrey | 3 | 22.33 | 2.39 | 78.98 |
+| 3 | Kyle Abbott | Hampshire | 4 | 26.75 | 3.71 | 77.05 |
+| 4 | Delano Potgieter | Hampshire | 4 | 30.00 | 6.32 | 69.66 |
+| 5 | Matthew Fisher | Surrey | 3 | 30.33 | 3.03 | 65.00 |
+| 6 | Sonny Baker | Hampshire | 3 | 45.00 | 3.97 | 51.25 |
+| 7 | JK Fuller | Hampshire | 2 | 67.00 | 5.58 | 34.77 |
+| 8 | FS Organ | Hampshire | 2 | 68.50 | 5.96 | 30.11 |
+| 9 | Will Jacks | Surrey | 1 | 69.00 | 3.51 | 21.82 |
+| 10 | James Taylor | Surrey | 0 | — | 2.50 | 20.78 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

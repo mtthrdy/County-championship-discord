@@ -6,7 +6,7 @@ Matches included: 9
 
 ## Awards
 - **Batter of the Week:** Max Holden (Middlesex) — 97.18/100; 191 runs, average 95.50, strike rate 73.18.
-- **Bowler of the Week:** Kyle Abbott (Hampshire) — 98.51/100; 9 wickets, average 6.11, economy 1.78.
+- **Bowler of the Week:** Kyle Abbott (Hampshire) — 98.54/100; 9 wickets, average 6.11, economy 1.78.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Kyle Abbott | Hampshire | 9 | 6.11 | 1.78 | 98.51 |
-| 2 | LA Patterson-White | Nottinghamshire | 9 | 12.11 | 2.07 | 96.74 |
-| 3 | van Buuren | Gloucestershire | 8 | 16.50 | 2.14 | 93.81 |
-| 4 | BW Aitchison | Derbyshire | 7 | 11.29 | 2.55 | 90.19 |
-| 5 | Beyers Swanepoel | Worcestershire | 7 | 14.57 | 2.48 | 89.06 |
-| 6 | TJ Price | Sussex | 6 | 11.33 | 2.34 | 87.39 |
-| 7 | Matt Milnes | Kent | 7 | 15.57 | 2.87 | 86.84 |
-| 8 | Fergus O'Neill | Nottinghamshire | 6 | 13.67 | 2.75 | 85.36 |
-| 9 | MJ Suthar | Warwickshire | 7 | 21.43 | 2.31 | 84.70 |
-| 10 | TG Helm | Middlesex | 8 | 19.38 | 3.32 | 84.36 |
+| 1 | Kyle Abbott | Hampshire | 9 | 6.11 | 1.78 | 98.54 |
+| 2 | LA Patterson-White | Nottinghamshire | 9 | 12.11 | 2.07 | 96.65 |
+| 3 | van Buuren | Gloucestershire | 8 | 16.50 | 2.14 | 92.69 |
+| 4 | BW Aitchison | Derbyshire | 7 | 11.29 | 2.55 | 91.44 |
+| 5 | Beyers Swanepoel | Worcestershire | 7 | 14.57 | 2.48 | 89.55 |
+| 6 | TJ Price | Sussex | 6 | 11.33 | 2.34 | 88.45 |
+| 7 | Matt Milnes | Kent | 7 | 15.57 | 2.87 | 87.49 |
+| 8 | Fergus O'Neill | Nottinghamshire | 6 | 13.67 | 2.75 | 86.47 |
+| 9 | JJ Carson | Sussex | 5 | 12.80 | 2.33 | 84.26 |
+| 10 | TG Helm | Middlesex | 8 | 19.38 | 3.32 | 84.20 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

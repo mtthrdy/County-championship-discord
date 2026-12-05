@@ -6,7 +6,7 @@ Matches included: 9
 
 ## Awards
 - **Batter of the Week:** Ben McKinney (Durham) — 97.90/100; 210 runs, average 105.00, strike rate 72.16.
-- **Bowler of the Week:** Ed Barnard (Warwickshire) — 95.75/100; 8 wickets, average 2.25, economy 1.61.
+- **Bowler of the Week:** Ed Barnard (Warwickshire) — 96.15/100; 8 wickets, average 2.25, economy 1.61.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Ed Barnard | Warwickshire | 8 | 2.25 | 1.61 | 95.75 |
-| 2 | George Balderson | Lancashire | 8 | 9.38 | 1.97 | 93.92 |
-| 3 | Hasan Mahmud | Kent | 7 | 8.86 | 1.95 | 92.34 |
-| 4 | BW Aitchison | Derbyshire | 9 | 11.33 | 2.49 | 91.64 |
-| 5 | Olly Stone | Nottinghamshire | 9 | 10.56 | 2.66 | 91.43 |
-| 6 | WSA Williams | Gloucestershire | 7 | 7.43 | 2.09 | 91.26 |
-| 7 | Craig Overton | Somerset | 7 | 8.00 | 2.33 | 89.92 |
-| 8 | Kuldeep Yadav | Yorkshire | 10 | 12.00 | 3.08 | 89.65 |
-| 9 | GCH Hill | Yorkshire | 5 | 2.80 | 0.89 | 85.09 |
-| 10 | BG Randell | Derbyshire | 6 | 12.50 | 2.38 | 83.11 |
+| 1 | Ed Barnard | Warwickshire | 8 | 2.25 | 1.61 | 96.15 |
+| 2 | George Balderson | Lancashire | 8 | 9.38 | 1.97 | 93.62 |
+| 3 | Hasan Mahmud | Kent | 7 | 8.86 | 1.95 | 92.42 |
+| 4 | WSA Williams | Gloucestershire | 7 | 7.43 | 2.09 | 91.86 |
+| 5 | Olly Stone | Nottinghamshire | 9 | 10.56 | 2.66 | 91.71 |
+| 6 | BW Aitchison | Derbyshire | 9 | 11.33 | 2.49 | 91.45 |
+| 7 | Craig Overton | Somerset | 7 | 8.00 | 2.33 | 90.76 |
+| 8 | Kuldeep Yadav | Yorkshire | 10 | 12.00 | 3.08 | 90.26 |
+| 9 | GCH Hill | Yorkshire | 5 | 2.80 | 0.89 | 85.88 |
+| 10 | BG Randell | Derbyshire | 6 | 12.50 | 2.38 | 82.85 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

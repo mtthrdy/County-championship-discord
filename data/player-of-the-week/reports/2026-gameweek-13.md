@@ -6,7 +6,7 @@ Matches included: 9
 
 ## Awards
 - **Batter of the Week:** Jack Haynes (Nottinghamshire) — 98.51/100; 159 runs, average 159.00, strike rate 86.89.
-- **Bowler of the Week:** Matthew Fisher (Surrey) — 92.53/100; 8 wickets, average 9.50, economy 2.71.
+- **Bowler of the Week:** Matthew Fisher (Surrey) — 93.79/100; 8 wickets, average 9.50, economy 2.71.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Matthew Fisher | Surrey | 8 | 9.50 | 2.71 | 92.53 |
-| 2 | TG Helm | Middlesex | 8 | 9.50 | 2.71 | 92.53 |
-| 3 | CF Parkinson | Durham | 8 | 11.50 | 2.63 | 91.76 |
-| 4 | R Sai Kishore | Gloucestershire | 7 | 11.29 | 1.93 | 90.86 |
-| 5 | Yuzvendra Chahal | Northamptonshire | 9 | 13.33 | 2.85 | 90.01 |
-| 6 | OJ Price | Gloucestershire | 9 | 11.56 | 3.01 | 89.55 |
-| 7 | TE Lawes | Surrey | 6 | 8.17 | 2.16 | 87.02 |
-| 8 | Dillon Pennington | Nottinghamshire | 5 | 9.80 | 2.13 | 86.73 |
-| 9 | Matthew Potts | Durham | 6 | 10.33 | 2.21 | 86.66 |
-| 10 | MJ Suthar | Warwickshire | 7 | 13.43 | 2.38 | 86.35 |
+| 1 | Matthew Fisher | Surrey | 8 | 9.50 | 2.71 | 93.79 |
+| 2 | TG Helm | Middlesex | 8 | 9.50 | 2.71 | 93.79 |
+| 3 | CF Parkinson | Durham | 8 | 11.50 | 2.63 | 91.93 |
+| 4 | R Sai Kishore | Gloucestershire | 7 | 11.29 | 1.93 | 90.60 |
+| 5 | OJ Price | Gloucestershire | 9 | 11.56 | 3.01 | 90.36 |
+| 6 | Yuzvendra Chahal | Northamptonshire | 9 | 13.33 | 2.85 | 89.75 |
+| 7 | TE Lawes | Surrey | 6 | 8.17 | 2.16 | 88.36 |
+| 8 | Dillon Pennington | Nottinghamshire | 5 | 9.80 | 2.13 | 88.05 |
+| 9 | Matthew Potts | Durham | 6 | 10.33 | 2.21 | 87.58 |
+| 10 | MJ Suthar | Warwickshire | 7 | 13.43 | 2.38 | 85.49 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

@@ -6,7 +6,7 @@ Matches included: 7
 
 ## Awards
 - **Batter of the Week:** Kiran Carlson (Glamorgan) — 98.54/100; 209 runs, average 209.00, strike rate 90.09.
-- **Bowler of the Week:** Ben Raine (Durham) — 97.12/100; 8 wickets, average 10.12, economy 1.84.
+- **Bowler of the Week:** Ben Raine (Durham) — 97.31/100; 8 wickets, average 10.12, economy 1.84.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 7
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Ben Raine | Durham | 8 | 10.12 | 1.84 | 97.12 |
-| 2 | Ben Sanderson | Northamptonshire | 11 | 9.91 | 2.95 | 95.51 |
-| 3 | Matt Milnes | Kent | 9 | 11.00 | 2.83 | 94.29 |
-| 4 | Olly Stone | Nottinghamshire | 8 | 13.62 | 2.92 | 90.29 |
-| 5 | Mason Crane | Glamorgan | 6 | 13.17 | 2.03 | 89.17 |
-| 6 | Jordan Clark | Surrey | 8 | 13.50 | 3.34 | 89.01 |
-| 7 | ROL Haydon | Derbyshire | 10 | 16.30 | 3.47 | 88.93 |
-| 8 | T van der Gugten | Glamorgan | 7 | 16.86 | 2.89 | 87.05 |
-| 9 | LA Patterson-White | Nottinghamshire | 6 | 17.50 | 1.81 | 86.67 |
-| 10 | Lewis Gregory | Somerset | 7 | 17.43 | 3.13 | 85.91 |
+| 1 | Ben Raine | Durham | 8 | 10.12 | 1.84 | 97.31 |
+| 2 | Ben Sanderson | Northamptonshire | 11 | 9.91 | 2.95 | 96.85 |
+| 3 | Matt Milnes | Kent | 9 | 11.00 | 2.83 | 95.17 |
+| 4 | Olly Stone | Nottinghamshire | 8 | 13.62 | 2.92 | 90.91 |
+| 5 | Jordan Clark | Surrey | 8 | 13.50 | 3.34 | 90.46 |
+| 6 | ROL Haydon | Derbyshire | 10 | 16.30 | 3.47 | 89.79 |
+| 7 | Mason Crane | Glamorgan | 6 | 13.17 | 2.03 | 89.33 |
+| 8 | T van der Gugten | Glamorgan | 7 | 16.86 | 2.89 | 86.98 |
+| 9 | Lewis Gregory | Somerset | 7 | 17.43 | 3.13 | 85.98 |
+| 10 | Joe Root | Yorkshire | 4 | 12.25 | 3.06 | 85.96 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

@@ -6,7 +6,7 @@ Matches included: 9
 
 ## Awards
 - **Batter of the Week:** Wayne Madsen (Derbyshire) — 97.17/100; 150 runs, average 150.00, strike rate 75.38.
-- **Bowler of the Week:** Fergus O'Neill (Nottinghamshire) — 94.82/100; 8 wickets, average 10.75, economy 2.05.
+- **Bowler of the Week:** Fergus O'Neill (Nottinghamshire) — 94.17/100; 8 wickets, average 10.75, economy 2.05.
 
 ## Top batters
 
@@ -27,16 +27,16 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Fergus O'Neill | Nottinghamshire | 8 | 10.75 | 2.05 | 94.82 |
-| 2 | BW Aitchison | Derbyshire | 8 | 14.25 | 2.43 | 92.65 |
-| 3 | Ben Sanderson | Northamptonshire | 8 | 12.12 | 2.55 | 92.24 |
-| 4 | MD Taylor | Gloucestershire | 7 | 11.71 | 2.44 | 91.33 |
-| 5 | S Snater | Essex | 7 | 10.14 | 2.60 | 90.88 |
-| 6 | Craig Overton | Somerset | 5 | 7.40 | 1.48 | 90.59 |
-| 7 | ER Bamber | Warwickshire | 8 | 15.00 | 2.79 | 89.67 |
-| 8 | Kyle Abbott | Hampshire | 4 | 10.00 | 1.90 | 88.63 |
-| 9 | Sonny Baker | Hampshire | 5 | 9.00 | 2.97 | 87.79 |
-| 10 | Matthew Potts | Durham | 6 | 15.33 | 3.19 | 85.71 |
+| 1 | Fergus O'Neill | Nottinghamshire | 8 | 10.75 | 2.05 | 94.17 |
+| 2 | BW Aitchison | Derbyshire | 8 | 14.25 | 2.43 | 91.95 |
+| 3 | Ben Sanderson | Northamptonshire | 8 | 12.12 | 2.55 | 91.87 |
+| 4 | S Snater | Essex | 7 | 10.14 | 2.60 | 91.13 |
+| 5 | MD Taylor | Gloucestershire | 7 | 11.71 | 2.44 | 91.03 |
+| 6 | Craig Overton | Somerset | 5 | 7.40 | 1.48 | 90.65 |
+| 7 | Sonny Baker | Hampshire | 5 | 9.00 | 2.97 | 89.54 |
+| 8 | ER Bamber | Warwickshire | 8 | 15.00 | 2.79 | 89.39 |
+| 9 | Kyle Abbott | Hampshire | 4 | 10.00 | 1.90 | 88.85 |
+| 10 | Matthew Potts | Durham | 6 | 15.33 | 3.19 | 86.42 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.
