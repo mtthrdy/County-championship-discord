@@ -1,0 +1,61 @@
+import unittest
+from rating_engine import collect_stats, match_round, percentiles
+
+
+class RatingEngineTests(unittest.TestCase):
+    def setUp(self):
+        info = {
+            "teams": ["Somerset", "Surrey"],
+            "registry": {"people": {"A": "a-id", "B": "b-id", "X": "x-id", "C": "c-id", "Y": "y-id"}},
+            "outcome": {"result": "draw"},
+            "dates": ["2026-04-03"],
+        }
+        self.match = {
+            "info": info,
+            "innings": [
+                {"team": "Somerset", "overs": [{"over": 0, "deliveries": [
+                    {"batter": "A", "bowler": "X", "non_striker": "B", "runs": {"batter": 4, "extras": 0, "total": 4}},
+                    {"batter": "A", "bowler": "X", "non_striker": "B", "runs": {"batter": 0, "extras": 0, "total": 0}, "wickets": [{"kind": "caught", "player_out": "A"}]},
+                    {"batter": "B", "bowler": "X", "non_striker": "C", "runs": {"batter": 3, "extras": 0, "total": 3}},
+                ]}]},
+                {"team": "Surrey", "overs": [{"over": 0, "deliveries": [
+                    {"batter": "X", "bowler": "A", "non_striker": "Y", "runs": {"batter": 2, "extras": 0, "total": 2}},
+                    {"batter": "X", "bowler": "A", "non_striker": "Y", "runs": {"batter": 1, "extras": 0, "total": 1}},
+                ]}]},
+            ],
+        }
+
+    def test_equal_values_receive_neutral_percentile(self):
+        self.assertEqual(percentiles({"a": {"x": 5}, "b": {"x": 5}}, "x"),
+                         {"a": 50.0, "b": 50.0})
+
+    def test_single_observation_receives_neutral_percentile(self):
+        self.assertEqual(percentiles({"a": {"x": 5}}, "x"), {"a": 50.0})
+
+    def test_lower_is_better_reverses_score(self):
+        result = percentiles({"a": {"x": 2}, "b": {"x": 4}}, "x", False)
+        self.assertEqual(result["a"], 100.0)
+        self.assertEqual(result["b"], 0.0)
+
+    def test_batting_and_bowling_figures(self):
+        batting, bowling = collect_stats([{
+            "obj": self.match, "match_id": "test-match", "division": "Division One"
+        }])
+        self.assertEqual(batting[("a-id", "Somerset")]["runs"], 4)
+        self.assertEqual(batting[("a-id", "Somerset")]["outs"], 1)
+        self.assertEqual(batting[("b-id", "Somerset")]["runs"], 3)
+        self.assertEqual(batting[("b-id", "Somerset")]["outs"], 0)
+        self.assertEqual(bowling[("x-id", "Surrey")]["wickets"], 1)
+        self.assertEqual(bowling[("x-id", "Surrey")]["runs_conceded"], 7)
+        self.assertEqual(bowling[("x-id", "Surrey")]["legal_balls"], 3)
+
+    def test_missing_fixture_blocks_entire_round(self):
+        round_data = ("2026-04-03", "2026-04-06",
+                      [("Division One", [("Somerset", "Surrey")])])
+        matches, errors = match_round(1, round_data, [])
+        self.assertEqual(matches, [])
+        self.assertTrue(errors)
+
+
+if __name__ == "__main__":
+    unittest.main()
