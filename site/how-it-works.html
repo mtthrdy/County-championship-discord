@@ -23,6 +23,40 @@
       <h3>Bowler of the Week</h3>
       <div class="table-wrap"><table><thead><tr><th>Measure</th><th class="numeric">Weight</th></tr></thead><tbody><tr><td>Wickets</td><td class="numeric">40%</td></tr><tr><td>Bowling average</td><td class="numeric">30%</td></tr><tr><td>Share of team's wickets</td><td class="numeric">20%</td></tr><tr><td>Economy rate</td><td class="numeric">10%</td></tr></tbody></table></div>
       <p>To qualify for a weekly award, a batter must score at least <strong>50 runs</strong> in the gameweek. A bowler must take at least <strong>3 wickets</strong>. The highest-rated eligible player wins the relevant award.</p>
+
+      <h3>Worked example: Batter of the Week</h3>
+      <p>Imagine a batter scores 150 runs during a gameweek, with a batting average of 75, a strike rate of 60 and 30% of their team's runs. These figures are illustrative, not a real player's scorecard.</p>
+      <p>The engine compares this batter with all other batters in the gameweek for each measure. For example, if five players have valid values, the percentile scores run from 0 for the lowest value to 100 for the highest, in steps of 25. Higher is better for all four batting measures.</p>
+      <div class="table-wrap"><table><thead><tr><th>Measure</th><th class="numeric">Weight</th><th class="numeric">Example percentile</th><th class="numeric">Weighted score</th></tr></thead><tbody>
+        <tr><td>Runs</td><td class="numeric">40%</td><td class="numeric">100</td><td class="numeric">40.00</td></tr>
+        <tr><td>Batting average</td><td class="numeric">25%</td><td class="numeric">75</td><td class="numeric">18.75</td></tr>
+        <tr><td>Strike rate</td><td class="numeric">15%</td><td class="numeric">50</td><td class="numeric">7.50</td></tr>
+        <tr><td>Share of team's runs</td><td class="numeric">20%</td><td class="numeric">75</td><td class="numeric">15.00</td></tr>
+      </tbody><tfoot><tr><th colspan="3">Final batting rating</th><th class="numeric">81.25 / 100</th></tr></tfoot></table></div>
+      <p>The calculation is 100 × 40%, plus 75 × 25%, plus 50 × 15%, plus 75 × 20%: a final rating of <strong>81.25</strong>.</p>
+
+      <h3>Worked example: Bowler of the Week</h3>
+      <p>Now imagine a bowler takes five wickets, with a bowling average of 12, an economy rate of 2 and 50% of the opposition's bowler-credited wickets in the innings in which they bowled. Again, these figures are illustrative.</p>
+      <p>For wickets and team-wicket share, higher is better. For bowling average and economy, lower is better, so the percentile comparison is reversed: the best (lowest) figure receives the highest score.</p>
+      <div class="table-wrap"><table><thead><tr><th>Measure</th><th class="numeric">Weight</th><th class="numeric">Example percentile</th><th class="numeric">Weighted score</th></tr></thead><tbody>
+        <tr><td>Wickets</td><td class="numeric">40%</td><td class="numeric">75</td><td class="numeric">30.00</td></tr>
+        <tr><td>Bowling average</td><td class="numeric">30%</td><td class="numeric">100</td><td class="numeric">30.00</td></tr>
+        <tr><td>Share of team's wickets</td><td class="numeric">20%</td><td class="numeric">100</td><td class="numeric">20.00</td></tr>
+        <tr><td>Economy rate</td><td class="numeric">10%</td><td class="numeric">50</td><td class="numeric">5.00</td></tr>
+      </tbody><tfoot><tr><th colspan="3">Final bowling rating</th><th class="numeric">85.00 / 100</th></tr></tfoot></table></div>
+      <p>The calculation is 75 × 40%, plus 100 × 30%, plus 100 × 20%, plus 50 × 10%: a final rating of <strong>85.00</strong>.</p>
+
+      <h3>How the winner is selected</h3>
+      <ul>
+        <li>All players with a recorded batting or bowling contribution are rated, including players who do not meet the award threshold.</li>
+        <li>Only batters with at least <strong>50 runs</strong> are eligible for Batter of the Week.</li>
+        <li>Only bowlers with at least <strong>3 wickets</strong> are eligible for Bowler of the Week.</li>
+        <li>The highest-rated eligible player wins. If nobody meets the threshold, no award is made.</li>
+      </ul>
+      <p>If ratings are tied, batting awards are decided by runs, then batting average, then strike rate. Bowling awards are decided by wickets, then bowling average, then economy.</p>
+      <p>If a measure cannot be calculated for a player, it is omitted and the remaining weights are scaled proportionally. Players tied on a measure receive the same percentile score. If only one player has a valid value for a measure, they receive a neutral score of 50 for that measure.</p>
+      <p>Weekly ratings compare players within a gameweek, across both divisions and across all complete matches available for that gameweek. They are not season-long or absolute grades. No subjective match-result bonus, fourth-innings bonus or opposition-strength multiplier is applied.</p>
+
       <h2>Player of the Season</h2>
       <p>The season leaderboard uses the same measures and weights as the weekly ratings, but applies them to each player's cumulative season-to-date figures. Players are compared across the season, not only with players from one gameweek.</p>
       <h3>The 75% appearance rule</h3>
