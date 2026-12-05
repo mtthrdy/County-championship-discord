@@ -76,17 +76,21 @@ def match_round(number, round_data, archive):
         info = obj.get("info", {})
         innings = obj.get("innings", [])
         innings_teams = {norm(i.get("team", "")) for i in innings if i.get("team")}
+        fixture_errors = []
         if not info.get("outcome"):
-            errors.append(f"{home} v {away}: no final match outcome in archive ({match_id})")
+            fixture_errors.append(f"{home} v {away}: no final match outcome in archive ({match_id})")
         if len(innings) < 2 or innings_teams != pair:
-            errors.append(f"{home} v {away}: innings data does not cover both teams ({match_id})")
+            fixture_errors.append(f"{home} v {away}: innings data does not cover both teams ({match_id})")
         if any(not any(o.get("deliveries") for o in i.get("overs", [])) for i in innings):
-            errors.append(f"{home} v {away}: an innings has no delivery data ({match_id})")
+            fixture_errors.append(f"{home} v {away}: an innings has no delivery data ({match_id})")
+        if fixture_errors:
+            errors.extend(fixture_errors)
+            continue
         found.append({"match_id": match_id, "obj": obj, "division": division})
 
-    if errors or len(found) != len(expected):
-        return [], errors or [f"Gameweek {number}: fixture count mismatch."]
-    return found, []
+    if len(found) != len(expected) and not errors:
+        errors.append(f"Gameweek {number}: fixture count mismatch.")
+    return found, errors
 
 
 def player_id(info, name):
@@ -231,9 +235,10 @@ def rate_players(rows, weights, directions):
 
 def build_week(number, round_data, archive, season):
     fixtures, errors = match_round(number, round_data, archive)
-    if errors:
-        return None, errors
+    if not fixtures:
+        return None, errors or [f"Gameweek {number}: no complete matches available."]
 
+    data_status = "Provisional" if errors else "Complete"
     batting, bowling = collect_stats(fixtures)
     batters = rate_players(batting, BAT_WEIGHTS, {
         "runs": True, "average": True, "strike_rate": True, "team_run_share": True
@@ -242,9 +247,9 @@ def build_week(number, round_data, archive, season):
         "wickets": True, "average": False, "economy": False, "team_wicket_share": True
     })
     for row in batters:
-        row.update(season=season, gameweek=number, role="batter")
+        row.update(season=season, gameweek=number, role="batter", data_status=data_status)
     for row in bowlers:
-        row.update(season=season, gameweek=number, role="bowler")
+        row.update(season=season, gameweek=number, role="bowler", data_status=data_status)
 
     eligible_bat = [r for r in batters if r["runs"] >= 50]
     eligible_bowl = [r for r in bowlers if r["wickets"] >= 3]
@@ -267,16 +272,17 @@ def build_week(number, round_data, archive, season):
                 "player": winner["player"], "team": winner["team"], "rating": winner["rating"],
                 "runs": winner.get("runs"), "wickets": winner.get("wickets"),
                 "average": winner.get("average"), "strike_rate": winner.get("strike_rate"),
-                "economy": winner.get("economy"), "status": "Awarded",
+                "economy": winner.get("economy"), "status": "Awarded", "data_status": data_status,
             })
         else:
             awards.append({
                 "season": season, "gameweek": number, "award": award,
                 "player": "", "team": "", "rating": None, "runs": None, "wickets": None,
                 "average": None, "strike_rate": None, "economy": None,
-                "status": "No qualifying performance",
+                "status": "No qualifying performance", "data_status": data_status,
             })
-    return {"fixtures": fixtures, "batters": batters, "bowlers": bowlers, "awards": awards}, []
+    return {"fixtures": fixtures, "batters": batters, "bowlers": bowlers, "awards": awards,
+            "data_status": data_status, "incomplete_fixtures": errors}, []
 
 
 def upsert_csv(path, rows, key_fields, columns):
@@ -302,8 +308,15 @@ def fmt(value):
 
 
 def write_report(path, result, season, number):
-    lines = [f"# County Championship Player Ratings — {season}, Gameweek {number}", "",
-             f"Matches included: {len(result['fixtures'])}", "", "## Awards"]
+    lines = [f"# County Championship Player Ratings — {season}, Gameweek {number}", ""]
+    if result["data_status"] == "Provisional":
+        lines += ["> **PROVISIONAL — INCOMPLETE MATCH DATA.** These rankings use only the complete matches available. They are not a definitive comparison across the full gameweek and may change if missing data becomes available.", "",
+                  "### Missing or incomplete fixtures", ""]
+        lines.extend(f"- {error}" for error in result["incomplete_fixtures"])
+        lines += ["", f"Matches included: {len(result['fixtures'])}", "", "## Awards"]
+    else:
+        lines += [f"Data status: {result['data_status']}", "",
+                  f"Matches included: {len(result['fixtures'])}", "", "## Awards"]
     for award in result["awards"]:
         if award["status"] != "Awarded":
             lines.append(f"- **{award['award']}:** No qualifying performance.")
@@ -328,7 +341,9 @@ def write_report(path, result, season, number):
         lines.append(f"| {i} | {r['player']} | {r['team']} | {r['wickets']} | "
                      f"{fmt(r['average'])} | {fmt(r['economy'])} | {r['rating']:.2f} |")
     lines += ["", "---",
-              "Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.",
+              ("PROVISIONAL: Ratings are relative only to players in the complete matches available; missing or incomplete fixtures are excluded. Awards may change if the missing data becomes available."
+               if result["data_status"] == "Provisional" else
+               "Ratings are relative to players in all scheduled matches in this gameweek."),
               "Data: Cricsheet County Championship JSON archive, ODC-BY 1.0."]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -363,17 +378,19 @@ def main():
 
         ratings.extend(result["batters"] + result["bowlers"])
         awards.extend(result["awards"])
+        if errors:
+            print(f"PROVISIONAL — Gameweek {number}: " + "; ".join(errors))
         write_report(base / "reports" / f"{season}-gameweek-{number:02d}.md", result, season, number)
         print(f"Processed {season} Gameweek {number}: {len(result['fixtures'])} matches.")
 
     if ratings:
         columns = ["season", "gameweek", "role", "player", "player_id", "team", "matches",
                    "runs", "balls_faced", "outs", "average", "strike_rate", "team_run_share",
-                   "runs_conceded", "legal_balls", "wickets", "economy", "team_wicket_share", "rating"]
+                   "runs_conceded", "legal_balls", "wickets", "economy", "team_wicket_share", "rating", "data_status"]
         upsert_csv(base / "ratings.csv", ratings, ("season", "gameweek", "role", "player_id"), columns)
     if awards:
         columns = ["season", "gameweek", "award", "player", "team", "rating", "runs", "wickets",
-                   "average", "strike_rate", "economy", "status"]
+                   "average", "strike_rate", "economy", "status", "data_status"]
         upsert_csv(base / "awards.csv", awards, ("season", "gameweek", "award"), columns)
 
 
