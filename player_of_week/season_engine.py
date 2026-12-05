@@ -208,7 +208,7 @@ def build_season(root, data_dir, register_dir=None):
             snapshot_rows.append({
                 "player_id": row["player_id"], "player": row["player"],
                 "team": row["team"], "rank": row["rank"],
-                "previous_rank": prior, "movement": movement,
+                "previous_rank": row["previous_rank"], "movement": row["movement"],
                 "rating": row["rating"], "player_type": row["player_type"],
             })
         gameweek_snapshots.append({
