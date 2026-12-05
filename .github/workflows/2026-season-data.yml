@@ -89,6 +89,8 @@ jobs:
       - name: Configure GitHub Pages
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload app for deployment
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
