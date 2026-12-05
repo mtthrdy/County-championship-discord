@@ -213,6 +213,8 @@ async function loadSeason() {
     ]);
     seasonData = seasonJson;
     playerIndex = playersJson;
+    const disclaimer = document.querySelector("#season-disclaimer");
+    if (disclaimer) disclaimer.hidden = season !== "2026";
     const types = new Map((seasonData.overall || []).map(row => [`${row.player_id}|${row.team}`, row.player_type]));
     playerIndex.forEach(row => { row.player_type = types.get(`${row.player_id}|${row.team}`) || "player"; });
     renderLeaderboard(seasonData);
@@ -228,6 +230,8 @@ async function loadSeason() {
   } catch (error) {
     seasonData = null;
     playerIndex = [];
+    const disclaimer = document.querySelector("#season-disclaimer");
+    if (disclaimer) disclaimer.hidden = season !== "2026";
     renderLeaderboard(null);
     renderAwards(awards);
     setStatus(`${season} data is not published yet`, true);
