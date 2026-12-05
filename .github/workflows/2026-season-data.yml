@@ -1,0 +1,59 @@
+name: Build 2026 County Championship Season Data
+
+on:
+  push:
+    branches:
+      - 2026-county-championship-season
+    paths:
+      - 'player_of_week/season_engine.py'
+      - 'player_of_week/rating_engine.py'
+      - '.github/workflows/2026-season-data.yml'
+      - '.github/workflows/gameweek-threads.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-season:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Run rating-engine tests
+        run: python3 -m unittest discover -s player_of_week -p 'test_*.py' -v
+
+      - name: Download Cricsheet County Championship archive
+        run: |
+          curl --fail --location --retry 3 --retry-delay 5 \
+            https://cricsheet.org/downloads/cch_json.zip \
+            --output /tmp/cch_json.zip
+          mkdir -p /tmp/cch_json
+          unzip -q /tmp/cch_json.zip -d /tmp/cch_json
+
+      - name: Download Cricsheet People Register
+        run: |
+          mkdir -p /tmp/cricsheet-register
+          curl --fail --location --retry 3 --retry-delay 5 \
+            https://cricsheet.org/register/people.csv \
+            --output /tmp/cricsheet-register/people.csv
+          curl --fail --location --retry 3 --retry-delay 5 \
+            https://cricsheet.org/register/names.csv \
+            --output /tmp/cricsheet-register/names.csv
+
+      - name: Calculate cumulative season statistics
+        run: |
+          python3 player_of_week/season_engine.py \
+            --root "$GITHUB_WORKSPACE" \
+            --data-dir /tmp/cch_json \
+            --register-dir /tmp/cricsheet-register \
+            --output-dir /tmp/2026-county-championship-season
+
+      - name: Save season data for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2026-county-championship-season-data
+          path: /tmp/2026-county-championship-season/
+          if-no-files-found: error
