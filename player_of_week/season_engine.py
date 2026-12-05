@@ -99,11 +99,15 @@ def build_season(root, data_dir, register_dir=None):
     issues = []
     scheduled = 0
     gameweeks = []
+    matches_by_gameweek = {}
+    issues_by_gameweek = {}
     for number, round_data in sorted(rounds.items()):
         expected = sum(len(fixtures) for _, fixtures in round_data[2])
         scheduled += expected
         fixtures, errors = match_round(number, round_data, archive)
         complete_matches.extend(fixtures)
+        matches_by_gameweek[number] = fixtures
+        issues_by_gameweek[number] = list(errors)
         issues.extend({"gameweek": number, "issue": error} for error in errors)
         gameweeks.append({
             "gameweek": number, "scheduled": expected, "complete": len(fixtures),
@@ -148,6 +152,78 @@ def build_season(root, data_dir, register_dir=None):
                 row["rank"] = None
 
     overall = build_overall_leaderboard(batters, bowlers)
+
+    # Recalculate the combined leaderboard after each gameweek using cumulative
+    # season-to-date figures. Each snapshot compares with the immediately prior
+    # gameweek, not the last time an individual happened to appear.
+    gameweek_snapshots = []
+    cumulative_matches = []
+    previous_ranks = {}
+    cumulative_has_issues = False
+    final_movement = {}
+    for gameweek in sorted(rounds):
+        cumulative_matches.extend(matches_by_gameweek.get(gameweek, []))
+        cumulative_has_issues = cumulative_has_issues or bool(issues_by_gameweek.get(gameweek))
+        snapshot_batting, snapshot_bowling = collect_stats(cumulative_matches, names)
+        snapshot_appearances = Counter()
+        snapshot_county_matches = Counter()
+        for match in cumulative_matches:
+            info = match["obj"]["info"]
+            for county in info.get("teams", []):
+                snapshot_county_matches[county] += 1
+            for county, squad in info.get("players", {}).items():
+                for player in squad:
+                    snapshot_appearances[(player_id(info, player), county)] += 1
+
+        for rows in (snapshot_batting, snapshot_bowling):
+            for row in rows.values():
+                row["appearances"] = snapshot_appearances[(row["player_id"], row["team"])]
+                completed = snapshot_county_matches[row["team"]]
+                row["county_completed_matches"] = completed
+                row["appearance_threshold"] = appearance_threshold(completed)
+                row["eligible"] = is_eligible(row["appearances"], completed)
+
+        snapshot_batters = rate_players(snapshot_batting, BAT_WEIGHTS, {
+            "runs": True, "average": True, "strike_rate": True, "team_run_share": True,
+        })
+        snapshot_bowlers = rate_players(snapshot_bowling, BOWL_WEIGHTS, {
+            "wickets": True, "average": False, "economy": False, "team_wicket_share": True,
+        })
+        snapshot_overall = build_overall_leaderboard(snapshot_batters, snapshot_bowlers)
+        current_ranks = {}
+        snapshot_rows = []
+        for row in snapshot_overall:
+            key = (row["player_id"], row["team"])
+            prior = previous_ranks.get(key)
+            movement = ("new" if prior is None else
+                        "up" if row["rank"] < prior else
+                        "down" if row["rank"] > prior else "unchanged")
+            row["previous_rank"] = prior
+            row["movement"] = movement
+            current_ranks[key] = row["rank"]
+            snapshot_rows.append({
+                "player_id": row["player_id"], "player": row["player"],
+                "team": row["team"], "rank": row["rank"],
+                "previous_rank": prior, "movement": movement,
+                "rating": row["rating"], "player_type": row["player_type"],
+            })
+        gameweek_snapshots.append({
+            "gameweek": gameweek,
+            "status": "Provisional" if cumulative_has_issues else "Complete",
+            "matches_complete_to_date": len(cumulative_matches),
+            "overall": snapshot_rows,
+        })
+        previous_ranks = current_ranks
+        if gameweek == max(rounds):
+            final_movement = {
+                (row["player_id"], row["team"]): row
+                for row in snapshot_rows
+            }
+
+    for row in overall:
+        movement = final_movement.get((row["player_id"], row["team"]))
+        row["previous_rank"] = movement.get("previous_rank") if movement else None
+        row["movement"] = movement.get("movement", "new") if movement else "new"
 
     # Search records are keyed by player identity and county.
     search_records = {}
@@ -202,6 +278,7 @@ def build_season(root, data_dir, register_dir=None):
         "player_search": search_index,
         "all_rounder_threshold": {"runs": 300, "wickets": 15},
         "overall": overall,
+        "gameweek_snapshots": gameweek_snapshots,
     }
 
 
