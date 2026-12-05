@@ -119,7 +119,7 @@ def main():
     serialisable = dict(result)
     serialisable["batters"] = [{k: v for k, v in row.items() if k != "matches"} for row in result["batters"]]
     serialisable["bowlers"] = [{k: v for k, v in row.items() if k != "matches"} for row in result["bowlers"]]
-    (args.output_dir / "season.json").write_text(json.dumps(serialisable, indent=2) + "\\n", encoding="utf-8")
+    (args.output_dir / "season.json").write_text(json.dumps(serialisable, indent=2) + "\n", encoding="utf-8")
     write_csv(args.output_dir / "batting.csv", result["batters"])
     write_csv(args.output_dir / "bowling.csv", result["bowlers"])
     print(json.dumps({
