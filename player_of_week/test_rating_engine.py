@@ -1,7 +1,7 @@
 import unittest
 import tempfile
 from pathlib import Path
-from rating_engine import collect_stats, load_player_names, match_round, percentiles
+from rating_engine import BOWL_WEIGHTS, collect_stats, load_player_names, match_round, percentiles
 
 
 class RatingEngineTests(unittest.TestCase):
@@ -26,6 +26,11 @@ class RatingEngineTests(unittest.TestCase):
                 ]}]},
             ],
         }
+
+    def test_bowling_weights_prioritise_wickets_average_and_team_share(self):
+        self.assertEqual(BOWL_WEIGHTS, {
+            "wickets": 40, "average": 30, "team_wicket_share": 20, "economy": 10
+        })
 
     def test_equal_values_receive_neutral_percentile(self):
         self.assertEqual(percentiles({"a": {"x": 5}, "b": {"x": 5}}, "x"),
