@@ -62,7 +62,7 @@ jobs:
           if [ -n "$GAMEWEEK" ]; then
             python3 player_of_week/rating_engine.py --root "$GITHUB_WORKSPACE" --data-dir /tmp/cch_json --register-dir /tmp/cricsheet-register --gameweek "$GAMEWEEK"
           else
-            python3 player_of_week/rating_engine.py --root "$GITHUB_WORKSPACE" --data-dir /tmp/cch_json
+            python3 player_of_week/rating_engine.py --root "$GITHUB_WORKSPACE" --data-dir /tmp/cch_json --register-dir /tmp/cricsheet-register
           fi
 
       - name: Save ratings and weekly award records
