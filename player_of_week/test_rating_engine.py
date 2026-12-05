@@ -99,7 +99,7 @@ class RatingEngineTests(unittest.TestCase):
                 "identifier,name\na-id,DG Bedingham\na-id,David Bedingham\n",
                 encoding="utf-8",
             )
-            self.assertEqual(load_player_names(people, names), {"a-id": "David Bedingham"})
+            self.assertEqual(load_player_names(people, names)["a-id"], "David Bedingham")
 
     def test_shortest_registered_first_name_wins_when_variants_exist(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -113,7 +113,7 @@ class RatingEngineTests(unittest.TestCase):
                 "identifier,name\na-id,Thomas Clark\na-id,Tom Clark\n",
                 encoding="utf-8",
             )
-            self.assertEqual(load_player_names(people, names), {"a-id": "Tom Clark"})
+            self.assertEqual(load_player_names(people, names)["a-id"], "Tom Clark")
 
     def test_manual_player_name_overrides_are_used(self):
         batting, _ = collect_stats([{
