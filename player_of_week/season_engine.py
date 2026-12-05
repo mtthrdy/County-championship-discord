@@ -172,7 +172,7 @@ def main():
     serialisable["batters"] = [{k: v for k, v in row.items() if k != "matches"} for row in result["batters"]]
     serialisable["bowlers"] = [{k: v for k, v in row.items() if k != "matches"} for row in result["bowlers"]]
     (args.output_dir / "players.json").write_text(
-        json.dumps(result["player_search"], indent=2) + "\\n", encoding="utf-8"
+        json.dumps(result["player_search"], indent=2) + "\n", encoding="utf-8"
     )
     serialisable.pop("player_search", None)
     (args.output_dir / "season.json").write_text(json.dumps(serialisable, indent=2) + "\n", encoding="utf-8")
