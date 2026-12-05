@@ -187,7 +187,7 @@ async function loadSeason() {
     seasonData = seasonJson;
     playerIndex = playersJson;
     const types = new Map((seasonData.overall || []).map(row => [`${row.player_id}|${row.team}`, row.player_type]));
-    playerIndex.forEach(row => { row.player_type = types.get(`${row.player_id}|${row.team}`) || (row.batting && row.bowling ? "all-rounder" : row.batting ? "batter" : "bowler"); });
+    playerIndex.forEach(row => { row.player_type = types.get(`${row.player_id}|${row.team}`) || "player"; });
     renderLeaderboard(seasonData);
     renderAwards(awards);
     if (seasonData.status === "Provisional") {
