@@ -54,20 +54,6 @@ jobs:
             https://cricsheet.org/register/names.csv \
             --output /tmp/cricsheet-register/names.csv
 
-      - name: Test ESPN full-name sources
-        continue-on-error: true
-        run: |
-          for url in \
-            "https://hs-consumer-api.espncricinfo.com/v1/pages/player/home?playerId=1107572" \
-            "https://site.web.api.espn.com/apis/common/v3/sports/cricket/eng.1/athletes/1107572/overview" \
-            "https://www.espncricinfo.com/cricketers/player-name-1107572" \
-            "https://core.espnuk.org/v2/sports/cricket/athletes/1107572"; do
-            echo "Testing $url"
-            curl --silent --show-error --location --max-time 20 -A "Mozilla/5.0" "$url" -o /tmp/espn-response || true
-            head -c 900 /tmp/espn-response 2>/dev/null || true
-            echo
-          done
-
       - name: Calculate player ratings and awards
         env:
           GAMEWEEK: ${{ inputs.gameweek }}
