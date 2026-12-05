@@ -84,6 +84,7 @@ jobs:
             git commit -m "Publish refreshed 2026 season data"
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push
+          fi
 
       - name: Configure GitHub Pages
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -99,4 +100,3 @@ jobs:
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         id: deployment
         uses: actions/deploy-pages@v4
-          fi
