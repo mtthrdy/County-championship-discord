@@ -5,21 +5,21 @@ Data status: Complete
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** BS McKinney (Durham) — 98.64/100; 244 runs, average 244.00, strike rate 89.71.
+- **Batter of the Week:** Ben McKinney (Durham) — 98.64/100; 244 runs, average 244.00, strike rate 89.71.
 - **Bowler of the Week:** Kyle Abbott (Hampshire) — 98.38/100; 10 wickets, average 7.00, economy 1.89.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | BS McKinney | Durham | 244 | 244.00 | 89.71 | 98.64 |
+| 1 | Ben McKinney | Durham | 244 | 244.00 | 89.71 | 98.64 |
 | 2 | Ollie Pope | Surrey | 186 | 186.00 | 78.15 | 96.02 |
-| 3 | LA Procter | Northamptonshire | 261 | — | 73.11 | 95.85 |
+| 3 | Luke Procter | Northamptonshire | 261 | — | 73.11 | 95.85 |
 | 4 | JL Smith | Surrey | 255 | 127.50 | 73.07 | 95.21 |
 | 5 | C Overton | Somerset | 141 | 141.00 | 78.33 | 95.20 |
 | 6 | CG Harrison | Northamptonshire | 153 | 153.00 | 79.27 | 94.31 |
 | 7 | OB Cox | Leicestershire | 162 | 162.00 | 69.83 | 92.97 |
-| 8 | JS Lehmann | Hampshire | 168 | 84.00 | 75.34 | 92.66 |
+| 8 | Jake Lehmann | Hampshire | 168 | 84.00 | 75.34 | 92.66 |
 | 9 | Joe Clarke | Nottinghamshire | 169 | 84.50 | 70.42 | 92.25 |
 | 10 | BC Brown | Hampshire | 118 | 118.00 | 92.91 | 92.20 |
 

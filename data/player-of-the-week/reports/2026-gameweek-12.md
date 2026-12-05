@@ -19,13 +19,13 @@ Matches included: 8
 | 1 | David Bedingham | Durham | 122 | 122.00 | 96.83 | 97.40 |
 | 2 | Joe Clarke | Nottinghamshire | 150 | 150.00 | 67.87 | 95.79 |
 | 3 | TGR Clark | Sussex | 100 | 100.00 | 95.24 | 95.04 |
-| 4 | R Vasconcelos | Northamptonshire | 119 | 119.00 | 72.56 | 94.09 |
+| 4 | Ricardo Vasconcelos | Northamptonshire | 119 | 119.00 | 72.56 | 94.09 |
 | 5 | Nathan McSweeney | Northamptonshire | 109 | 109.00 | 72.67 | 92.58 |
 | 6 | Dean Elgar | Essex | 113 | 113.00 | 59.16 | 91.87 |
 | 7 | Zak Crawley | Kent | 89 | 89.00 | 74.17 | 91.79 |
 | 8 | Ben Foakes | Surrey | 120 | 120.00 | 52.40 | 90.75 |
 | 9 | Beyers Swanepoel | Worcestershire | 63 | — | 114.55 | 89.60 |
-| 10 | JS Lehmann | Hampshire | 87 | 87.00 | 72.50 | 89.35 |
+| 10 | Jake Lehmann | Hampshire | 87 | 87.00 | 72.50 | 89.35 |
 
 ## Top bowlers
 
@@ -33,13 +33,13 @@ Matches included: 8
 |---:|---|---|---:|---:|---:|---:|
 | 1 | Kyle Abbott | Hampshire | 5 | 8.00 | 1.67 | 94.81 |
 | 2 | Kasey Aldridge | Durham | 9 | 7.00 | 3.15 | 93.32 |
-| 3 | RD Chahar | Surrey | 6 | 13.33 | 3.64 | 87.87 |
-| 4 | SF Hunt | Sussex | 5 | 15.80 | 2.55 | 86.85 |
+| 3 | Rahul Chahar | Surrey | 6 | 13.33 | 3.64 | 87.87 |
+| 4 | Sean Hunt | Sussex | 5 | 15.80 | 2.55 | 86.85 |
 | 5 | Jimmy Cook | Essex | 5 | 18.80 | 2.24 | 86.82 |
-| 6 | S Baker | Hampshire | 4 | 9.25 | 2.67 | 86.47 |
+| 6 | Sonny Baker | Hampshire | 4 | 9.25 | 2.67 | 86.47 |
 | 7 | Olly Stone | Nottinghamshire | 5 | 9.80 | 3.77 | 86.14 |
-| 8 | EV Jack | Hampshire | 4 | 10.25 | 2.56 | 86.11 |
-| 9 | HT Crocombe | Sussex | 6 | 18.17 | 3.52 | 83.91 |
+| 8 | Eddie Jack | Hampshire | 4 | 10.25 | 2.56 | 86.11 |
+| 9 | Henry Crocombe | Sussex | 6 | 18.17 | 3.52 | 83.91 |
 | 10 | Beyers Swanepoel | Worcestershire | 4 | 9.25 | 3.58 | 83.04 |
 
 ---

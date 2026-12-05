@@ -5,19 +5,19 @@ Data status: Complete
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** WL Madsen (Derbyshire) — 97.17/100; 150 runs, average 150.00, strike rate 75.38.
-- **Bowler of the Week:** F O'Neill (Nottinghamshire) — 94.82/100; 8 wickets, average 10.75, economy 2.05.
+- **Batter of the Week:** Wayne Madsen (Derbyshire) — 97.17/100; 150 runs, average 150.00, strike rate 75.38.
+- **Bowler of the Week:** Fergus O'Neill (Nottinghamshire) — 94.82/100; 8 wickets, average 10.75, economy 2.05.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | WL Madsen | Derbyshire | 150 | 150.00 | 75.38 | 97.17 |
+| 1 | Wayne Madsen | Derbyshire | 150 | 150.00 | 75.38 | 97.17 |
 | 2 | SA Northeast | Kent | 141 | 141.00 | 68.78 | 95.23 |
 | 3 | BW Aitchison | Derbyshire | 112 | 112.00 | 71.34 | 94.51 |
 | 4 | C Overton | Somerset | 111 | 111.00 | 81.02 | 93.15 |
 | 5 | BJ Dawkins | Kent | 180 | 90.00 | 58.25 | 92.85 |
-| 6 | BA Raine | Durham | 106 | 106.00 | 79.10 | 92.57 |
+| 6 | Ben Raine | Durham | 106 | 106.00 | 79.10 | 92.57 |
 | 7 | CWJ Allison | Essex | 106 | 106.00 | 70.20 | 92.47 |
 | 8 | Daniel Hughes | Sussex | 128 | 64.00 | 64.00 | 92.42 |
 | 9 | MJ Waite | Worcestershire | 124 | 124.00 | 58.77 | 92.37 |
@@ -27,16 +27,16 @@ Matches included: 9
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | F O'Neill | Nottinghamshire | 8 | 10.75 | 2.05 | 94.82 |
+| 1 | Fergus O'Neill | Nottinghamshire | 8 | 10.75 | 2.05 | 94.82 |
 | 2 | BW Aitchison | Derbyshire | 8 | 14.25 | 2.43 | 92.65 |
-| 3 | BW Sanderson | Northamptonshire | 8 | 12.12 | 2.55 | 92.24 |
+| 3 | Ben Sanderson | Northamptonshire | 8 | 12.12 | 2.55 | 92.24 |
 | 4 | MD Taylor | Gloucestershire | 7 | 11.71 | 2.44 | 91.33 |
 | 5 | S Snater | Essex | 7 | 10.14 | 2.60 | 90.88 |
 | 6 | C Overton | Somerset | 5 | 7.40 | 1.48 | 90.59 |
 | 7 | ER Bamber | Warwickshire | 8 | 15.00 | 2.79 | 89.67 |
 | 8 | Kyle Abbott | Hampshire | 4 | 10.00 | 1.90 | 88.63 |
-| 9 | S Baker | Hampshire | 5 | 9.00 | 2.97 | 87.79 |
-| 10 | MJ Potts | Durham | 6 | 15.33 | 3.19 | 85.71 |
+| 9 | Sonny Baker | Hampshire | 5 | 9.00 | 2.97 | 87.79 |
+| 10 | Matthew Potts | Durham | 6 | 15.33 | 3.19 | 85.71 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

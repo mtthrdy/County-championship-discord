@@ -5,15 +5,15 @@ Data status: Complete
 Matches included: 9
 
 ## Awards
-- **Batter of the Week:** BS McKinney (Durham) — 97.90/100; 210 runs, average 105.00, strike rate 72.16.
-- **Bowler of the Week:** EG Barnard (Warwickshire) — 95.75/100; 8 wickets, average 2.25, economy 1.61.
+- **Batter of the Week:** Ben McKinney (Durham) — 97.90/100; 210 runs, average 105.00, strike rate 72.16.
+- **Bowler of the Week:** Ed Barnard (Warwickshire) — 95.75/100; 8 wickets, average 2.25, economy 1.61.
 
 ## Top batters
 
 | Rank | Player | County | Runs | Average | Strike rate | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | BS McKinney | Durham | 210 | 105.00 | 72.16 | 97.90 |
-| 2 | MK Andersson | Derbyshire | 179 | 179.00 | 70.75 | 97.46 |
+| 1 | Ben McKinney | Durham | 210 | 105.00 | 72.16 | 97.90 |
+| 2 | Martin Andersson | Derbyshire | 179 | 179.00 | 70.75 | 97.46 |
 | 3 | HG Duke | Middlesex | 138 | — | 85.71 | 96.45 |
 | 4 | SA Zaib | Northamptonshire | 134 | 67.00 | 75.28 | 95.53 |
 | 5 | Henry Nicholls | Somerset | 126 | 126.00 | 85.71 | 95.14 |
@@ -21,14 +21,14 @@ Matches included: 9
 | 7 | TA Lammonby | Somerset | 143 | 71.50 | 66.20 | 93.97 |
 | 8 | Joe Clarke | Nottinghamshire | 142 | 71.00 | 61.47 | 93.66 |
 | 9 | GJ Bell | Essex | 92 | 92.00 | 58.23 | 92.22 |
-| 10 | JS Lehmann | Hampshire | 135 | 135.00 | 51.14 | 92.10 |
+| 10 | Jake Lehmann | Hampshire | 135 | 135.00 | 51.14 | 92.10 |
 
 ## Top bowlers
 
 | Rank | Player | County | Wickets | Average | Economy | Rating |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | EG Barnard | Warwickshire | 8 | 2.25 | 1.61 | 95.75 |
-| 2 | GP Balderson | Lancashire | 8 | 9.38 | 1.97 | 93.92 |
+| 1 | Ed Barnard | Warwickshire | 8 | 2.25 | 1.61 | 95.75 |
+| 2 | George Balderson | Lancashire | 8 | 9.38 | 1.97 | 93.92 |
 | 3 | Hasan Mahmud | Kent | 7 | 8.86 | 1.95 | 92.34 |
 | 4 | BW Aitchison | Derbyshire | 9 | 11.33 | 2.49 | 91.64 |
 | 5 | Olly Stone | Nottinghamshire | 9 | 10.56 | 2.66 | 91.43 |
