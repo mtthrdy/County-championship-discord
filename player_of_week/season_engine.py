@@ -23,7 +23,7 @@ def is_eligible(appearances, completed_matches):
 
 
 
-def build_overall_leaderboard(batters, bowlers):
+def build_overall_leaderboard(batters, bowlers, include_ineligible=False):
     """Combine eligible specialists and qualifying all-rounders."""
     records = {}
     for discipline, rows in (("batting", batters), ("bowling", bowlers)):
@@ -50,9 +50,9 @@ def build_overall_leaderboard(batters, bowlers):
             score = (batting["rating"] + bowling["rating"]) / 2
         else:
             candidates = []
-            if bat_eligible:
+            if batting and (bat_eligible or include_ineligible):
                 candidates.append(("batter", batting["rating"]))
-            if bowl_eligible:
+            if bowling and (bowl_eligible or include_ineligible):
                 candidates.append(("bowler", bowling["rating"]))
             if not candidates:
                 continue
@@ -61,6 +61,7 @@ def build_overall_leaderboard(batters, bowlers):
         entry = {
             "player_id": record["player_id"], "player": record["player"],
             "team": record["team"], "player_type": player_type,
+            "eligible": bat_eligible or bowl_eligible,
             "rating": round(score, 2),
         }
         if batting:
@@ -164,6 +165,7 @@ def build_season(root, data_dir, register_dir=None):
                 row["rank"] = None
 
     overall = build_overall_leaderboard(batters, bowlers)
+    overall_all = build_overall_leaderboard(batters, bowlers, include_ineligible=True)
 
     # Recalculate the combined leaderboard after each gameweek using cumulative
     # season-to-date figures. Each snapshot compares with the immediately prior
@@ -171,8 +173,10 @@ def build_season(root, data_dir, register_dir=None):
     gameweek_snapshots = []
     cumulative_matches = []
     previous_ranks = {}
+    previous_ranks_all = {}
     cumulative_has_issues = False
     final_movement = {}
+    final_movement_all = {}
     for gameweek in sorted(rounds):
         cumulative_matches.extend(matches_by_gameweek.get(gameweek, []))
         cumulative_has_issues = cumulative_has_issues or bool(issues_by_gameweek.get(gameweek))
@@ -202,7 +206,9 @@ def build_season(root, data_dir, register_dir=None):
             "wickets": True, "average": False, "economy": False, "team_wicket_share": True,
         })
         snapshot_overall = build_overall_leaderboard(snapshot_batters, snapshot_bowlers)
+        snapshot_overall_all = build_overall_leaderboard(snapshot_batters, snapshot_bowlers, include_ineligible=True)
         current_ranks = add_leaderboard_movement(snapshot_overall, previous_ranks)
+        current_ranks_all = add_leaderboard_movement(snapshot_overall_all, previous_ranks_all)
         snapshot_rows = []
         for row in snapshot_overall:
             snapshot_rows.append({
@@ -211,21 +217,32 @@ def build_season(root, data_dir, register_dir=None):
                 "previous_rank": row["previous_rank"], "movement": row["movement"],
                 "rating": row["rating"], "player_type": row["player_type"],
             })
+        snapshot_rows_all = [{
+            "player_id": row["player_id"], "player": row["player"],
+            "team": row["team"], "rank": row["rank"],
+            "previous_rank": row["previous_rank"], "movement": row["movement"],
+            "rating": row["rating"], "player_type": row["player_type"],
+            "eligible": row["eligible"],
+        } for row in snapshot_overall_all]
         gameweek_snapshots.append({
             "gameweek": gameweek,
             "status": "Provisional" if cumulative_has_issues else "Complete",
             "matches_complete_to_date": len(cumulative_matches),
             "overall": snapshot_rows,
+            "overall_all": snapshot_rows_all,
         })
         previous_ranks = current_ranks
+        previous_ranks_all = current_ranks_all
         if gameweek == max(rounds):
-            final_movement = {
-                (row["player_id"], row["team"]): row
-                for row in snapshot_rows
-            }
+            final_movement = {(row["player_id"], row["team"]): row for row in snapshot_rows}
+            final_movement_all = {(row["player_id"], row["team"]): row for row in snapshot_rows_all}
 
     for row in overall:
         movement = final_movement.get((row["player_id"], row["team"]))
+        row["previous_rank"] = movement.get("previous_rank") if movement else None
+        row["movement"] = movement.get("movement", "new") if movement else "new"
+    for row in overall_all:
+        movement = final_movement_all.get((row["player_id"], row["team"]))
         row["previous_rank"] = movement.get("previous_rank") if movement else None
         row["movement"] = movement.get("movement", "new") if movement else "new"
 
@@ -282,6 +299,7 @@ def build_season(root, data_dir, register_dir=None):
         "player_search": search_index,
         "all_rounder_threshold": {"runs": 300, "wickets": 15},
         "overall": overall,
+        "overall_all": overall_all,
         "gameweek_snapshots": gameweek_snapshots,
     }
 
