@@ -1,0 +1,381 @@
+#!/usr/bin/env python3
+"""County Championship weekly player ratings from the Cricsheet JSON archive."""
+import argparse
+import ast
+import csv
+import json
+import math
+import re
+from datetime import date
+from pathlib import Path
+
+BAT_WEIGHTS = {"runs": 40, "average": 25, "strike_rate": 15, "team_run_share": 20}
+BOWL_WEIGHTS = {"wickets": 45, "average": 20, "economy": 15, "team_wicket_share": 20}
+BOWLER_WICKETS = {"bowled", "caught", "caught and bowled", "lbw", "stumped", "hit wicket"}
+NON_DISMISSALS = {"retired hurt", "retired not out"}
+
+
+def norm(value):
+    return re.sub(r"[^a-z0-9]", "", value.casefold())
+
+
+def load_rounds(path):
+    source = path.read_text(encoding="utf-8")
+    found = re.search(r"ROUNDS\s*=\s*(\{.*?\n\s{10}\})\s*\n\s{10}# Venue information", source, re.S)
+    if not found:
+        raise ValueError("Could not read the gameweek fixture schedule; no ratings calculated.")
+    rounds = ast.literal_eval(found.group(1))
+    if not isinstance(rounds, dict) or not rounds:
+        raise ValueError("The gameweek fixture schedule is empty or invalid.")
+    return {int(k): v for k, v in rounds.items()}
+
+
+def load_matches(folder):
+    result = []
+    for path in sorted(folder.rglob("*.json")):
+        try:
+            obj = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise ValueError(f"Unreadable Cricsheet file {path.name}: {exc}") from exc
+        if "info" in obj and "innings" in obj:
+            result.append((path.stem, obj))
+    return result
+
+
+def match_round(number, round_data, archive):
+    start_s, end_s, divisions = round_data
+    start, end = date.fromisoformat(start_s), date.fromisoformat(end_s)
+    expected = [(division, home, away) for division, fixtures in divisions
+                for home, away in fixtures]
+    found, errors, used = [], [], set()
+
+    for division, home, away in expected:
+        pair = {norm(home), norm(away)}
+        candidates = []
+        for match_id, obj in archive:
+            info = obj.get("info", {})
+            teams, dates = {norm(t) for t in info.get("teams", [])}, info.get("dates", [])
+            if len(teams) != 2 or teams != pair or not dates:
+                continue
+            try:
+                match_date = date.fromisoformat(str(dates[0]))
+            except ValueError:
+                continue
+            if start <= match_date <= end:
+                candidates.append((match_id, obj))
+
+        if len(candidates) != 1:
+            errors.append(f"{home} v {away}: expected one archive match in {start}–{end}; found {len(candidates)}")
+            continue
+
+        match_id, obj = candidates[0]
+        if match_id in used:
+            errors.append(f"{home} v {away}: duplicate match-file match ({match_id})")
+            continue
+        used.add(match_id)
+        info = obj.get("info", {})
+        innings = obj.get("innings", [])
+        innings_teams = {norm(i.get("team", "")) for i in innings if i.get("team")}
+        if not info.get("outcome"):
+            errors.append(f"{home} v {away}: no final match outcome in archive ({match_id})")
+        if len(innings) < 2 or innings_teams != pair:
+            errors.append(f"{home} v {away}: innings data does not cover both teams ({match_id})")
+        if any(not any(o.get("deliveries") for o in i.get("overs", [])) for i in innings):
+            errors.append(f"{home} v {away}: an innings has no delivery data ({match_id})")
+        found.append({"match_id": match_id, "obj": obj, "division": division})
+
+    if errors or len(found) != len(expected):
+        return [], errors or [f"Gameweek {number}: fixture count mismatch."]
+    return found, []
+
+
+def player_id(info, name):
+    return info.get("registry", {}).get("people", {}).get(name) or norm(name)
+
+
+def collect_stats(matches):
+    batting, bowling = {}, {}
+
+    def row_for(store, key, name, team):
+        if key not in store:
+            store[key] = {"player_id": key[0], "player": name, "team": team, "matches": set()}
+        return store[key]
+
+    for match in matches:
+        obj, match_id = match["obj"], match["match_id"]
+        info = obj["info"]
+        teams = info["teams"]
+
+        for innings_no, innings in enumerate(obj["innings"], 1):
+            batting_team = innings["team"]
+            bowling_team = next(t for t in teams if t != batting_team)
+            total_runs, credited_wickets = 0, 0
+            batters, bowlers, deliveries = set(), set(), []
+
+            for over in innings.get("overs", []):
+                for ball in over.get("deliveries", []):
+                    batter, bowler = ball.get("batter"), ball.get("bowler")
+                    if not batter or not bowler:
+                        raise ValueError(f"{match_id}: innings {innings_no} has a delivery without batter/bowler.")
+                    runs, extras = ball.get("runs", {}), ball.get("extras", {})
+                    batter_runs = int(runs.get("batter", 0))
+                    total = int(runs.get("total", batter_runs))
+                    total_runs += total
+
+                    bid, wid = player_id(info, batter), player_id(info, bowler)
+                    batters.add((bid, batter))
+                    non_striker = ball.get("non_striker")
+                    if non_striker:
+                        batters.add((player_id(info, non_striker), non_striker))
+                    bowlers.add((wid, bowler))
+
+                    wides = int(extras.get("wides", 0))
+                    no_balls = int(extras.get("noballs", extras.get("no_balls", 0)))
+                    byes = int(extras.get("byes", 0))
+                    legbyes = int(extras.get("legbyes", extras.get("leg_byes", 0)))
+                    penalty = int(extras.get("penalty", 0))
+                    legal = wides == 0 and no_balls == 0
+                    conceded = total - byes - legbyes - penalty
+                    wickets = ball.get("wickets", [])
+                    credited_wickets += sum(
+                        str(w.get("kind", "")).casefold() in BOWLER_WICKETS for w in wickets
+                    )
+                    deliveries.append((bid, batter, wid, bowler, batter_runs,
+                                       0 if wides else 1, int(legal), conceded, wickets))
+
+            if not deliveries:
+                raise ValueError(f"{match_id}: innings {innings_no} contains no deliveries.")
+
+            for pid, name in batters:
+                row = row_for(batting, (pid, batting_team), name, batting_team)
+                row["matches"].add(match_id)
+                row["team_runs_denominator"] = row.get("team_runs_denominator", 0) + total_runs
+                row.setdefault("outs", 0)
+                row.setdefault("runs", 0)
+                row.setdefault("balls_faced", 0)
+
+            for pid, name in bowlers:
+                row = row_for(bowling, (pid, bowling_team), name, bowling_team)
+                row["matches"].add(match_id)
+                row["team_wickets_denominator"] = row.get("team_wickets_denominator", 0) + credited_wickets
+                row.setdefault("wickets", 0)
+                row.setdefault("runs_conceded", 0)
+                row.setdefault("legal_balls", 0)
+
+            for bid, batter, wid, bowler, batter_runs, faced, legal, conceded, wickets in deliveries:
+                batting[(bid, batting_team)]["runs"] += batter_runs
+                batting[(bid, batting_team)]["balls_faced"] += faced
+
+                for wicket in wickets:
+                    dismissed = wicket.get("player_out")
+                    kind = str(wicket.get("kind", "")).casefold()
+                    if dismissed and kind not in NON_DISMISSALS:
+                        dismissed_key = (player_id(info, dismissed), batting_team)
+                        if dismissed_key in batting:
+                            batting[dismissed_key]["outs"] += 1
+                    if kind in BOWLER_WICKETS:
+                        bowling[(wid, bowling_team)]["wickets"] += 1
+
+                bowling[(wid, bowling_team)]["runs_conceded"] += conceded
+                bowling[(wid, bowling_team)]["legal_balls"] += legal
+
+    for r in batting.values():
+        r["average"] = r["runs"] / r["outs"] if r["outs"] else None
+        r["strike_rate"] = r["runs"] * 100 / r["balls_faced"] if r["balls_faced"] else None
+        r["team_run_share"] = r["runs"] / r["team_runs_denominator"] if r["team_runs_denominator"] else None
+    for r in bowling.values():
+        r["average"] = r["runs_conceded"] / r["wickets"] if r["wickets"] else None
+        r["economy"] = r["runs_conceded"] * 6 / r["legal_balls"] if r["legal_balls"] else None
+        r["team_wicket_share"] = (
+            r["wickets"] / r["team_wickets_denominator"]
+            if r["team_wickets_denominator"] else None
+        )
+    return batting, bowling
+
+
+def percentiles(rows, field, higher_is_better=True):
+    values = sorted((key, row[field]) for key, row in rows.items() if row.get(field) is not None)
+    n, result, i = len(values), {}, 0
+    while i < n:
+        j = i
+        while j + 1 < n and values[j + 1][1] == values[i][1]:
+            j += 1
+        if n == 1 or (i == 0 and j == n - 1):
+            score = 50.0
+        else:
+            rank = ((i + 1) + (j + 1)) / 2
+            score = 100 * (rank - 1) / (n - 1)
+        if not higher_is_better:
+            score = 100 - score
+        for k in range(i, j + 1):
+            result[values[k][0]] = score
+        i = j + 1
+    return result
+
+
+def rate_players(rows, weights, directions):
+    scores = {field: percentiles(rows, field, directions[field]) for field in weights}
+    result = []
+    for key, row in rows.items():
+        parts = [(weight, scores[field][key]) for field, weight in weights.items()
+                 if key in scores[field]]
+        if not parts:
+            continue
+        total_weight = sum(weight for weight, _ in parts)
+        item = dict(row)
+        item["rating"] = round(sum(w * s for w, s in parts) / total_weight, 2)
+        item["matches"] = len(row["matches"])
+        result.append(item)
+    return result
+
+
+def build_week(number, round_data, archive, season):
+    fixtures, errors = match_round(number, round_data, archive)
+    if errors:
+        return None, errors
+
+    batting, bowling = collect_stats(fixtures)
+    batters = rate_players(batting, BAT_WEIGHTS, {
+        "runs": True, "average": True, "strike_rate": True, "team_run_share": True
+    })
+    bowlers = rate_players(bowling, BOWL_WEIGHTS, {
+        "wickets": True, "average": False, "economy": False, "team_wicket_share": True
+    })
+    for row in batters:
+        row.update(season=season, gameweek=number, role="batter")
+    for row in bowlers:
+        row.update(season=season, gameweek=number, role="bowler")
+
+    eligible_bat = [r for r in batters if r["runs"] >= 50]
+    eligible_bowl = [r for r in bowlers if r["wickets"] >= 3]
+    eligible_bat.sort(key=lambda r: (r["rating"], r["runs"], r.get("average") or -1,
+                                     r.get("strike_rate") or -1), reverse=True)
+    eligible_bowl.sort(key=lambda r: (r["rating"], r["wickets"],
+                                      -(r["average"] if r.get("average") is not None else math.inf),
+                                      -(r["economy"] if r.get("economy") is not None else math.inf)),
+                       reverse=True)
+
+    awards = []
+    for award, eligible, role in (
+        ("Batter of the Week", eligible_bat, "batter"),
+        ("Bowler of the Week", eligible_bowl, "bowler"),
+    ):
+        if eligible:
+            winner = eligible[0]
+            awards.append({
+                "season": season, "gameweek": number, "award": award,
+                "player": winner["player"], "team": winner["team"], "rating": winner["rating"],
+                "runs": winner.get("runs"), "wickets": winner.get("wickets"),
+                "average": winner.get("average"), "strike_rate": winner.get("strike_rate"),
+                "economy": winner.get("economy"), "status": "Awarded",
+            })
+        else:
+            awards.append({
+                "season": season, "gameweek": number, "award": award,
+                "player": "", "team": "", "rating": None, "runs": None, "wickets": None,
+                "average": None, "strike_rate": None, "economy": None,
+                "status": "No qualifying performance",
+            })
+    return {"fixtures": fixtures, "batters": batters, "bowlers": bowlers, "awards": awards}, []
+
+
+def upsert_csv(path, rows, key_fields, columns):
+    existing = []
+    if path.exists():
+        with path.open(newline="", encoding="utf-8") as f:
+            existing = list(csv.DictReader(f))
+    new_keys = {tuple(str(r.get(k, "")) for k in key_fields) for r in rows}
+    kept = [r for r in existing if tuple(str(r.get(k, "")) for k in key_fields) not in new_keys]
+    merged = kept + rows
+    merged.sort(key=lambda r: (int(r.get("season", 0)), int(r.get("gameweek", 0)),
+                               str(r.get("role", r.get("award", ""))), str(r.get("player", ""))))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=columns, extrasaction="ignore")
+        writer.writeheader()
+        for row in merged:
+            writer.writerow({k: ("" if v is None or isinstance(v, set) else v) for k, v in row.items()})
+
+
+def fmt(value):
+    return "—" if value is None else f"{value:.2f}"
+
+
+def write_report(path, result, season, number):
+    lines = [f"# County Championship Player Ratings — {season}, Gameweek {number}", "",
+             f"Matches included: {len(result['fixtures'])}", "", "## Awards"]
+    for award in result["awards"]:
+        if award["status"] != "Awarded":
+            lines.append(f"- **{award['award']}:** No qualifying performance.")
+        elif award["award"] == "Batter of the Week":
+            lines.append(f"- **Batter of the Week:** {award['player']} ({award['team']}) — "
+                         f"{award['rating']:.2f}/100; {award['runs']} runs, average "
+                         f"{fmt(award['average'])}, strike rate {fmt(award['strike_rate'])}.")
+        else:
+            lines.append(f"- **Bowler of the Week:** {award['player']} ({award['team']}) — "
+                         f"{award['rating']:.2f}/100; {award['wickets']} wickets, average "
+                         f"{fmt(award['average'])}, economy {fmt(award['economy'])}.")
+    lines += ["", "## Top batters", "",
+              "| Rank | Player | County | Runs | Average | Strike rate | Rating |",
+              "|---:|---|---|---:|---:|---:|---:|"]
+    for i, r in enumerate(sorted(result["batters"], key=lambda x: x["rating"], reverse=True)[:10], 1):
+        lines.append(f"| {i} | {r['player']} | {r['team']} | {r['runs']} | "
+                     f"{fmt(r['average'])} | {fmt(r['strike_rate'])} | {r['rating']:.2f} |")
+    lines += ["", "## Top bowlers", "",
+              "| Rank | Player | County | Wickets | Average | Economy | Rating |",
+              "|---:|---|---|---:|---:|---:|---:|"]
+    for i, r in enumerate(sorted(result["bowlers"], key=lambda x: x["rating"], reverse=True)[:10], 1):
+        lines.append(f"| {i} | {r['player']} | {r['team']} | {r['wickets']} | "
+                     f"{fmt(r['average'])} | {fmt(r['economy'])} | {r['rating']:.2f} |")
+    lines += ["", "---",
+              "Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.",
+              "Data: Cricsheet County Championship JSON archive, ODC-BY 1.0."]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--data-dir", required=True, type=Path)
+    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--gameweek", type=int)
+    parser.add_argument("--today", default=date.today().isoformat())
+    args = parser.parse_args()
+
+    rounds = load_rounds(args.root / ".github/workflows/gameweek-threads.yml")
+    archive = load_matches(args.data_dir)
+    today = date.fromisoformat(args.today)
+    base = args.root / "data/player-of-the-week"
+    ratings, awards = [], []
+
+    for number, round_data in sorted(rounds.items()):
+        start_s, end_s, _ = round_data
+        if args.gameweek is not None and number != args.gameweek:
+            continue
+        if args.gameweek is None and date.fromisoformat(end_s) >= today:
+            continue
+
+        season = int(start_s[:4])
+        result, errors = build_week(number, round_data, archive, season)
+        if errors:
+            print(f"INCOMPLETE — Gameweek {number}: " + "; ".join(errors))
+            continue
+
+        ratings.extend(result["batters"] + result["bowlers"])
+        awards.extend(result["awards"])
+        write_report(base / "reports" / f"{season}-gameweek-{number:02d}.md", result, season, number)
+        print(f"Processed {season} Gameweek {number}: {len(result['fixtures'])} matches.")
+
+    if ratings:
+        columns = ["season", "gameweek", "role", "player", "player_id", "team", "matches",
+                   "runs", "balls_faced", "outs", "average", "strike_rate", "team_run_share",
+                   "runs_conceded", "legal_balls", "wickets", "economy", "team_wicket_share", "rating"]
+        upsert_csv(base / "ratings.csv", ratings, ("season", "gameweek", "role", "player_id"), columns)
+    if awards:
+        columns = ["season", "gameweek", "award", "player", "team", "rating", "runs", "wickets",
+                   "average", "strike_rate", "economy", "status"]
+        upsert_csv(base / "awards.csv", awards, ("season", "gameweek", "award"), columns)
+
+
+if __name__ == "__main__":
+    main()
