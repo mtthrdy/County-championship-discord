@@ -10,7 +10,7 @@ from datetime import date
 from pathlib import Path
 
 BAT_WEIGHTS = {"runs": 40, "average": 25, "strike_rate": 15, "team_run_share": 20}
-BOWL_WEIGHTS = {"wickets": 45, "average": 20, "economy": 15, "team_wicket_share": 20}
+BOWL_WEIGHTS = {"wickets": 40, "average": 30, "team_wicket_share": 20, "economy": 10}
 BOWLER_WICKETS = {"bowled", "caught", "caught and bowled", "lbw", "stumped", "hit wicket"}
 NON_DISMISSALS = {"retired hurt", "retired not out"}
 
