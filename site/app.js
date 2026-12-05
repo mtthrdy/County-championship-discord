@@ -2,6 +2,7 @@ const DATA_ROOT = "data";
 let seasonData = null;
 let playerIndex = [];
 let awards = [];
+let showIneligible = false;
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -126,13 +127,15 @@ function seasonFigures(row) {
 function renderLeaderboard(data) {
   const body = document.querySelector("#leaderboard-body");
   body.replaceChildren();
-  const rows = (data?.overall || []).slice(0, 10);
+  const sourceRows = showIneligible ? (data?.overall_all || data?.overall || []) : (data?.overall || []);
+  const rows = sourceRows.slice(0, 10);
   if (!rows.length) {
     const tr = el("tr"), td = el("td", "empty-cell", "No eligible season rankings are available yet.");
     td.colSpan = 7; tr.append(td); body.append(tr); return;
   }
   for (const row of rows) {
     const tr = document.createElement("tr");
+    if (row.eligible === false) tr.classList.add("ineligible-row");
     const cells = [
       el("td", "position", String(row.rank ?? "—")),
       movementCell(row),
@@ -247,7 +250,19 @@ async function init() {
     console.error(error);
   }
   await loadSeason();
-  document.querySelector("#season-select").addEventListener("change", loadSeason);
+  document.querySelector("#season-select").addEventListener("change", () => {
+    showIneligible = false;
+    const toggle = document.querySelector("#toggle-ineligible");
+    if (toggle) { toggle.textContent = "Show players below 75%"; toggle.setAttribute("aria-pressed", "false"); }
+    loadSeason();
+  });
+  const toggle = document.querySelector("#toggle-ineligible");
+  if (toggle) toggle.addEventListener("click", () => {
+    showIneligible = !showIneligible;
+    toggle.textContent = showIneligible ? "Hide players below 75%" : "Show players below 75%";
+    toggle.setAttribute("aria-pressed", String(showIneligible));
+    renderLeaderboard(seasonData);
+  });
   document.querySelector("#player-query").addEventListener("input", event => renderSearch(event.target.value));
   document.querySelector("#clear-search").addEventListener("click", () => {
     const input = document.querySelector("#player-query");
