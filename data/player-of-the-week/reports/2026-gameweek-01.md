@@ -1,5 +1,7 @@
 # County Championship Player Ratings — 2026, Gameweek 1
 
+Data status: Complete
+
 Matches included: 9
 
 ## Awards
@@ -37,5 +39,5 @@ Matches included: 9
 | 10 | R Hadley | Glamorgan | 6 | 16.17 | 3.27 | 84.54 |
 
 ---
-Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.
+Ratings are relative to players in all scheduled matches in this gameweek.
 Data: Cricsheet County Championship JSON archive, ODC-BY 1.0.

@@ -1,5 +1,7 @@
 # County Championship Player Ratings — 2026, Gameweek 3
 
+Data status: Complete
+
 Matches included: 4
 
 ## Awards
@@ -37,5 +39,5 @@ Matches included: 4
 | 10 | BW Sanderson | Northamptonshire | 5 | 21.40 | 2.97 | 77.97 |
 
 ---
-Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.
+Ratings are relative to players in all scheduled matches in this gameweek.
 Data: Cricsheet County Championship JSON archive, ODC-BY 1.0.

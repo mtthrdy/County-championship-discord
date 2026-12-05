@@ -1,5 +1,7 @@
 # County Championship Player Ratings — 2026, Gameweek 11
 
+Data status: Complete
+
 Matches included: 9
 
 ## Awards
@@ -37,5 +39,5 @@ Matches included: 9
 | 10 | BMJ Allison | Worcestershire | 6 | 14.83 | 2.42 | 85.77 |
 
 ---
-Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.
+Ratings are relative to players in all scheduled matches in this gameweek.
 Data: Cricsheet County Championship JSON archive, ODC-BY 1.0.

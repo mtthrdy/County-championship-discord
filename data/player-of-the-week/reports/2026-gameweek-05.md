@@ -1,5 +1,7 @@
 # County Championship Player Ratings — 2026, Gameweek 5
 
+Data status: Complete
+
 Matches included: 7
 
 ## Awards
@@ -37,5 +39,5 @@ Matches included: 7
 | 10 | L Gregory | Somerset | 7 | 17.43 | 3.13 | 85.91 |
 
 ---
-Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.
+Ratings are relative to players in all scheduled matches in this gameweek.
 Data: Cricsheet County Championship JSON archive, ODC-BY 1.0.

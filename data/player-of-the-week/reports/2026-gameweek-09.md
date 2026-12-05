@@ -1,5 +1,7 @@
 # County Championship Player Ratings — 2026, Gameweek 9
 
+Data status: Complete
+
 Matches included: 8
 
 ## Awards
@@ -37,5 +39,5 @@ Matches included: 8
 | 10 | BW Aitchison | Derbyshire | 5 | 14.80 | 2.85 | 84.85 |
 
 ---
-Ratings are relative to players in this gameweek. A missing fixture or incomplete match blocks the entire gameweek.
+Ratings are relative to players in all scheduled matches in this gameweek.
 Data: Cricsheet County Championship JSON archive, ODC-BY 1.0.
