@@ -96,6 +96,51 @@ def match_round(number, round_data, archive):
 def player_id(info, name):
     return info.get("registry", {}).get("people", {}).get(name) or norm(name)
 
+MANUAL_PLAYER_NAMES = {
+    "d26e0405": "Martin Andersson",
+    "c5cc48bc": "Matt Critchley",
+    "1db6e336": "Ben McKinney",
+    "a63dfe8a": "James Sales",
+    "23dee937": "George Balderson",
+    "a510bdd3": "Ed Barnard",
+    "4c0f3806": "Ben Raine",
+    "9e707e02": "Kiran Carlson",
+    "5c86c3c2": "James Taylor",
+    "86e0f3f0": "Wayne Madsen",
+    "39d608d4": "Fergus O'Neill",
+    "c672e80e": "Jordan Clark",
+    "9c643d7b": "James Coles",
+    "d34a2268": "Max Holden",
+    "4167f30b": "Ian Holland",
+    "fe4ebca0": "Jack Haynes",
+    "d74ce089": "Daaryoush Ahmed",
+    "ba9258a7": "Tom Abell",
+    "39e2c0fd": "Ben Allison",
+    "876dbe2d": "Dan Mousley",
+    "10b79140": "Tawanda Muyeye",
+    "aa710a58": "Emilio Gay",
+    "521595e7": "James Rew",
+    "b9877635": "Tom Bailey",
+    "219cc59e": "Dillon Pennington",
+    "894b2d25": "Matthew Potts",
+    "efe3fcc5": "Ricardo Vasconcelos",
+    "2ed569a0": "Rahul Chahar",
+    "7f7f658b": "Sean Hunt",
+    "c96a215f": "Jake Lehmann",
+    "52912da9": "Eddie Jack",
+    "27fc5808": "Henry Crocombe",
+    "78c12883": "Sonny Baker",
+    "a77472dc": "Grant Stewart",
+    "8f938a32": "Daniel Bell-Drummond",
+    "52d884b9": "Ben Compton",
+    "e871a7a1": "Ben Sanderson",
+    "b03303ca": "Liam Guthrie",
+    "07c8a2f4": "Luke Procter",
+    "19708692": "Matt Parkinson",
+    "3dcd1e8d": "Matt Milnes",
+}
+
+
 def load_player_names(people_path, names_path):
     """Map Cricsheet person IDs to readable first-name/surname display names."""
     with people_path.open(newline="", encoding="utf-8") as f:
@@ -128,6 +173,7 @@ def load_player_names(people_path, names_path):
             # Prefer the shortest registered first-name form (e.g. "Tom" over "Thomas").
             first, last = sorted(full_names, key=lambda pair: (len(pair[0]), pair[0].casefold()))[0]
             result[identifier] = f"{first} {last}"
+    result.update(MANUAL_PLAYER_NAMES)
     return result
 
 
