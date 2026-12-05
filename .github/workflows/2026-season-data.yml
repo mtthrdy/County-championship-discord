@@ -75,5 +75,6 @@ jobs:
             echo "Season data is already up to date."
           else
             git commit -m "Publish refreshed 2026 season data"
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push
           fi
