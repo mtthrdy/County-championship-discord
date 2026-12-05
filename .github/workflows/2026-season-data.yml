@@ -10,6 +10,7 @@ on:
     paths:
       - 'player_of_week/season_engine.py'
       - 'player_of_week/rating_engine.py'
+      - 'player_of_week/test_*.py'
       - '.github/workflows/2026-season-data.yml'
       - '.github/workflows/gameweek-threads.yml'
       - 'site/**'
