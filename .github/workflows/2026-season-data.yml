@@ -1,6 +1,9 @@
 name: Build 2026 County Championship Season Data
 
 on:
+  pull_request:
+    branches:
+      - main
   push:
     branches:
       - 2026-county-championship-season
