@@ -14,6 +14,7 @@ def main():
     p.add_argument("--players", type=Path, required=True)
     p.add_argument("--awards", type=Path, required=True)
     p.add_argument("--output", type=Path, required=True)
+    p.add_argument("--season", type=int, default=2026)
     a = p.parse_args()
     players = json.loads(a.players.read_text(encoding="utf-8"))
     by_id = {}
@@ -35,6 +36,8 @@ def main():
         try: obj = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError): continue
         info = obj.get("info", {})
+        dates = info.get("dates", [])
+        if not dates or not str(dates[0]).startswith(str(a.season) + "-"): continue
         registry = info.get("registry", {}).get("people", {})
         match_wickets = defaultdict(int)
         match_bowler_teams = {}
