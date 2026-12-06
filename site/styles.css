@@ -33,3 +33,6 @@
 .history-award-card .award-player{padding-left:0;display:block;min-height:0}
 
 /* Historic cards intentionally keep zero left offset for player names. */
+
+/* Force historic award names back to the original left alignment. */
+#award-history-list .history-award-card .award-player{padding-left:0!important;margin-left:0!important;transform:none!important}
