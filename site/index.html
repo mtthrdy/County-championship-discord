@@ -16,23 +16,27 @@
       <img class="brand-mark logo-county" src="assets/gowell-logo-county.svg" alt="Go Well"><img class="brand-mark logo-t20" src="assets/gowell-logo-t20.svg" alt="Go Well"><img class="brand-mark logo-one-day" src="assets/gowell-logo-one-day.svg" alt="Go Well">
       <span class="brand-descriptor">THE COUNTY CRICKET STATS PLATFORM</span>
     </a>
-    <nav class="competition-switch" aria-label="Choose competition">
-      <a data-competition="county-championship" href="?competition=county-championship">County Championship</a>
-      <a data-competition="t20-blast" href="?competition=t20-blast">T20 Blast</a>
-      <a data-competition="one-day-cup" href="?competition=one-day-cup">One Day Cup</a>
-    </nav>
-    <nav class="site-links" aria-label="Site navigation">
-      <a href="#overview">Overview</a>
-      <a href="#season">Player of the Season</a>
-      <a href="#search">Statistics</a>
-      <a id="methodology-link" href="how-it-works.html">How it works</a>
-    </nav>
-    <label class="season-picker">SEASON
-      <select id="season-select" aria-label="Select season">
-        <option value="2026" selected>2026</option>
-        <option value="2027">2027</option>
-      </select>
-    </label>
+    <div class="header-controls">
+      <nav class="competition-switch" aria-label="Choose competition">
+        <a data-competition="county-championship" href="?competition=county-championship">County Championship</a>
+        <a data-competition="t20-blast" href="?competition=t20-blast">T20 Blast</a>
+        <a data-competition="one-day-cup" href="?competition=one-day-cup">One Day Cup</a>
+      </nav>
+      <div class="header-lower">
+        <nav class="site-links" aria-label="Site navigation">
+          <a href="#overview">Overview</a>
+          <a href="#season">Player of the Season</a>
+          <a href="#search">Statistics</a>
+          <a id="methodology-link" href="how-it-works.html">How it works</a>
+        </nav>
+        <label class="season-picker">SEASON
+          <select id="season-select" aria-label="Select season">
+            <option value="2026" selected>2026</option>
+            <option value="2027">2027</option>
+          </select>
+        </label>
+      </div>
+    </div>
   </header>
 
   <main>
