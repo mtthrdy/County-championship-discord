@@ -1,0 +1,49 @@
+{
+  "dataset": "county_first_class_historical_record_source_snapshots",
+  "competition_scope": "first-class",
+  "retrieved_at": "2026-12-06T20:01:27+00:00",
+  "verification_status": "unverified",
+  "results": [
+    {
+      "county": "Derbyshire",
+      "tables": 6,
+      "revision": 1331350852
+    },
+    {
+      "county": "Durham",
+      "tables": 6,
+      "revision": 1354851193
+    },
+    {
+      "county": "Essex",
+      "tables": 7,
+      "revision": 1331458943
+    },
+    {
+      "county": "Glamorgan",
+      "tables": 6,
+      "revision": 1169137613
+    },
+    {
+      "county": "Hampshire",
+      "tables": 6,
+      "revision": 1377002240
+    },
+    {
+      "county": "Kent",
+      "tables": 16,
+      "revision": 1387737974
+    },
+    {
+      "county": "Somerset",
+      "tables": 18,
+      "revision": 1377719064
+    },
+    {
+      "county": "Surrey",
+      "tables": 32,
+      "revision": 1361865917
+    }
+  ],
+  "failures": []
+}

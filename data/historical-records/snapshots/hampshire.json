@@ -1,0 +1,359 @@
+{
+  "county": "Hampshire",
+  "competition_scope": "first-class",
+  "source_page_title": "List of Hampshire County Cricket Club first-class cricket records",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_Hampshire_County_Cricket_Club_first-class_cricket_records",
+  "page_revision_id": 1377002240,
+  "display_title": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">List of Hampshire County Cricket Club first-class cricket records</span></span>",
+  "retrieved_at": "2026-12-06T20:01:27+00:00",
+  "verification_status": "unverified",
+  "table_count": 6,
+  "tables": [
+    {
+      "section": "Most first-class runs for Hampshire",
+      "table_class": [
+        "wikitable"
+      ],
+      "rows": [
+        [
+          "Player",
+          "Nationality",
+          "Runs"
+        ],
+        [
+          "Phil Mead",
+          "England",
+          "48,892"
+        ],
+        [
+          "Roy Marshall",
+          "Barbados",
+          "30,303"
+        ],
+        [
+          "George Brown",
+          "England",
+          "22,962"
+        ],
+        [
+          "Jimmy Gray",
+          "England",
+          "22,450"
+        ],
+        [
+          "John Arnold",
+          "England",
+          "21,596"
+        ],
+        [
+          "Henry Horton",
+          "England",
+          "21,536"
+        ],
+        [
+          "Gordon Greenidge",
+          "Barbados",
+          "19,840"
+        ],
+        [
+          "Peter Sainsbury",
+          "England",
+          "19,576"
+        ]
+      ]
+    },
+    {
+      "section": "Highest Partnership for each wicket",
+      "table_class": [
+        "wikitable"
+      ],
+      "rows": [
+        [
+          "Wkt",
+          "Runs",
+          "Partnership",
+          "Opponent",
+          "Ground",
+          "Season"
+        ],
+        [
+          "1st",
+          "347",
+          "Paul Terry & Chris Smith",
+          "Warwickshire",
+          "Edgbaston, Birmingham",
+          "1987"
+        ],
+        [
+          "2nd",
+          "373",
+          "James Adams & Michael Carberry",
+          "Somerset",
+          "County Ground, Taunton",
+          "2011"
+        ],
+        [
+          "3rd",
+          "523",
+          "Michael Carberry & Neil McKenzie",
+          "Yorkshire",
+          "Rose Bowl, Southampton",
+          "2011"
+        ],
+        [
+          "4th",
+          "367",
+          "James Adams & Sean Ervine",
+          "Warwickshire",
+          "Rose Bowl, Southampton",
+          "2017"
+        ],
+        [
+          "5th",
+          "273",
+          "Liam Dawson & Ben Brown",
+          "Kent",
+          "St Lawrence Ground, Canterbury",
+          "2022"
+        ],
+        [
+          "6th",
+          "411",
+          "Robert Poore & Teddy Wynyard",
+          "Somerset",
+          "County Ground, Taunton",
+          "1899"
+        ],
+        [
+          "7th",
+          "325",
+          "George Brown & Cecil Abercrombie",
+          "Essex",
+          "County Ground, Leyton",
+          "1913"
+        ],
+        [
+          "8th",
+          "257",
+          "Nic Pothas & Andy Bichel",
+          "Gloucestershire",
+          "College Ground, Cheltenham",
+          "2005"
+        ],
+        [
+          "9th",
+          "230",
+          "Danny Livingstone & Alan Castell",
+          "Surrey",
+          "County Ground, Southampton",
+          "1962"
+        ],
+        [
+          "10th",
+          "192",
+          "Alex Bowell & Walter Livsey",
+          "Worcestershire",
+          "Dean Park, Bournemouth",
+          "1921"
+        ],
+        [
+          "11th",
+          "13",
+          "Henry Harris & Frederick Jellicoe",
+          "Marylebone Cricket Club",
+          "Days (Antelope) Ground, Southampton",
+          "1880"
+        ]
+      ]
+    },
+    {
+      "section": "Most first-class wickets for Hampshire",
+      "table_class": [
+        "wikitable"
+      ],
+      "rows": [
+        [
+          "Player",
+          "Nationality",
+          "Wickets"
+        ],
+        [
+          "Derek Shackleton",
+          "England",
+          "2,669"
+        ],
+        [
+          "Alex Kennedy",
+          "England",
+          "2,549"
+        ],
+        [
+          "Jack Newman",
+          "England",
+          "1,946"
+        ],
+        [
+          "Stuart Boyes",
+          "England",
+          "1,415"
+        ],
+        [
+          "Peter Sainsbury",
+          "England",
+          "1,245"
+        ],
+        [
+          "Butch White",
+          "England",
+          "1,097"
+        ],
+        [
+          "Lofty Herman",
+          "England",
+          "1,041"
+        ]
+      ]
+    },
+    {
+      "section": "Most victims for Hampshire",
+      "table_class": [
+        "wikitable"
+      ],
+      "rows": [
+        [
+          "Player",
+          "Nationality",
+          "Catches",
+          "Stumpings",
+          "Total"
+        ],
+        [
+          "Bobby Parks",
+          "England",
+          "630",
+          "70",
+          "700"
+        ],
+        [
+          "Neil McCorkell",
+          "England",
+          "500",
+          "177",
+          "677"
+        ],
+        [
+          "Bob Stephenson",
+          "England",
+          "570",
+          "75",
+          "645"
+        ],
+        [
+          "Walter Livsey",
+          "England",
+          "371",
+          "255",
+          "626"
+        ],
+        [
+          "Leo Harrison",
+          "England",
+          "511",
+          "95",
+          "606"
+        ],
+        [
+          "Adrian Aymes",
+          "England",
+          "515",
+          "44",
+          "559"
+        ],
+        [
+          "Jimmy Stone",
+          "England",
+          "355",
+          "114",
+          "469"
+        ],
+        [
+          "Brian Timms",
+          "England",
+          "402",
+          "60",
+          "462"
+        ],
+        [
+          "Nic Pothas",
+          "South Africa",
+          "375",
+          "23",
+          "398"
+        ]
+      ]
+    },
+    {
+      "section": "See also",
+      "table_class": [
+        "nowraplinks",
+        "hlist",
+        "mw-collapsible",
+        "autocollapse",
+        "navbox-inner"
+      ],
+      "rows": [
+        [
+          "v t e Hampshire County Cricket Club"
+        ],
+        [
+          "Hampshire County Cricket Club Hampshire Women"
+        ],
+        [
+          "Players",
+          "Current squad First-class players List A players Twenty20 players International players Category:Hampshire cricketers"
+        ],
+        [
+          "Grounds",
+          "Current grounds Rose Bowl, Southampton Newclose County Cricket Ground, Newport Previous grounds Antelope Ground, Southampton Green Jackets Ground, Winchester Winchester College Ground, Winchester United Services Recreation Ground, Portsmouth County Ground, Southampton Dean Park Cricket Ground, Bournemouth Municipal Ground, Alton Officers Club Services Ground, Aldershot May's Bounty, Basingstoke Victoria Recreation Ground, Newport J Samuel White's Ground, Cowes ( Full list of grounds )"
+        ],
+        [
+          "Current grounds",
+          "Rose Bowl, Southampton Newclose County Cricket Ground, Newport"
+        ],
+        [
+          "Previous grounds",
+          "Antelope Ground, Southampton Green Jackets Ground, Winchester Winchester College Ground, Winchester United Services Recreation Ground, Portsmouth County Ground, Southampton Dean Park Cricket Ground, Bournemouth Municipal Ground, Alton Officers Club Services Ground, Aldershot May's Bounty, Basingstoke Victoria Recreation Ground, Newport J Samuel White's Ground, Cowes ( Full list of grounds )"
+        ],
+        [
+          "Captains",
+          "List of captains"
+        ],
+        [
+          "Records",
+          "Hampshire first-class cricket records Hampshire List A cricket records Hampshire Twenty20 cricket records By opponent"
+        ],
+        [
+          "Seasons",
+          "1864 1961 1973 2017"
+        ]
+      ]
+    },
+    {
+      "section": "See also",
+      "table_class": [
+        "nowraplinks",
+        "navbox-subgroup"
+      ],
+      "rows": [
+        [
+          "Current grounds",
+          "Rose Bowl, Southampton Newclose County Cricket Ground, Newport"
+        ],
+        [
+          "Previous grounds",
+          "Antelope Ground, Southampton Green Jackets Ground, Winchester Winchester College Ground, Winchester United Services Recreation Ground, Portsmouth County Ground, Southampton Dean Park Cricket Ground, Bournemouth Municipal Ground, Alton Officers Club Services Ground, Aldershot May's Bounty, Basingstoke Victoria Recreation Ground, Newport J Samuel White's Ground, Cowes ( Full list of grounds )"
+        ]
+      ]
+    }
+  ]
+}
