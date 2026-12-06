@@ -36,3 +36,8 @@
 
 /* Force historic award names back to the original left alignment. */
 #award-history-list .history-award-card .award-player{padding-left:0!important;margin-left:0!important;transform:none!important}
+
+/* Compact expand/collapse control for the historic weekly awards */
+.history-toggle{white-space:nowrap}
+#award-history-content[hidden]{display:none!important}
+@media(max-width:520px){.history-toggle{padding:8px 10px}}
