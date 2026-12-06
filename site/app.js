@@ -162,6 +162,7 @@ function openAwardDetails(award, role) {
       content.append(card);
     }
   }
+  content.append(el("p", "scorecard-source", "Source: Cricsheet County Championship ball-by-ball data · ODC-BY 1.0."));
   if (typeof dialog.showModal === "function") dialog.showModal();
 }
 
