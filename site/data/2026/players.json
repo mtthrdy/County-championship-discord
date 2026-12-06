@@ -3,6 +3,7 @@
     "player_id": "70d57519",
     "player": "AAP Atkinson",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -32,6 +33,7 @@
     "player_id": "c57f5c4c",
     "player": "AA Rao",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -61,6 +63,7 @@
     "player_id": "70b8fd28",
     "player": "Adam Lyth",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": 82,
       "eligible": true,
@@ -90,6 +93,7 @@
     "player_id": "1ab18b25",
     "player": "AGH Orr",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -107,6 +111,7 @@
     "player_id": "693af62a",
     "player": "AH Miller",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -136,6 +141,7 @@
     "player_id": "72918338",
     "player": "AHT Donald",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -153,6 +159,7 @@
     "player_id": "fbd4f01f",
     "player": "Ajaz Patel",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -182,6 +189,7 @@
     "player_id": "104e88a4",
     "player": "AJ Hose",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 65,
       "eligible": true,
@@ -199,6 +207,7 @@
     "player_id": "d70473e8",
     "player": "AJ Neal",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -228,6 +237,7 @@
     "player_id": "a5735bd3",
     "player": "A Karvelas",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -257,6 +267,7 @@
     "player_id": "29ede60b",
     "player": "AL Davies",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -274,6 +285,7 @@
     "player_id": "bf659c0f",
     "player": "AM Foreman",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -303,6 +315,7 @@
     "player_id": "bf26cd81",
     "player": "AM Green",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -332,6 +345,7 @@
     "player_id": "86f84b37",
     "player": "AM Tribe",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": 24,
       "eligible": true,
@@ -361,6 +375,7 @@
     "player_id": "33a6488e",
     "player": "AM Vaughan",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": 92,
       "eligible": true,
@@ -390,6 +405,7 @@
     "player_id": "e142c599",
     "player": "Anuj Dal",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -419,6 +435,7 @@
     "player_id": "d0bec581",
     "player": "Arav Shetty",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -448,6 +465,7 @@
     "player_id": "12963b14",
     "player": "ARG Thomas",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -477,6 +495,7 @@
     "player_id": "88211932",
     "player": "ARJ Ogborne",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -506,6 +525,7 @@
     "player_id": "9c0f6688",
     "player": "AS Basra",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -535,6 +555,7 @@
     "player_id": "27e60d6e",
     "player": "AS Dale",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -564,6 +585,7 @@
     "player_id": "7c3c0337",
     "player": "Auqib Nabi",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -593,6 +615,7 @@
     "player_id": "fc63d916",
     "player": "AW Finch",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -622,6 +645,7 @@
     "player_id": "7d7233a9",
     "player": "AW Gorvin",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -651,6 +675,7 @@
     "player_id": "c9c0fe50",
     "player": "AZ Lees",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": 72,
       "eligible": true,
@@ -668,6 +693,7 @@
     "player_id": "cad40f5e",
     "player": "BA Carse",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -697,6 +723,7 @@
     "player_id": "b3544c5d",
     "player": "BA Hutton",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -726,6 +753,7 @@
     "player_id": "f1541912",
     "player": "BA Mayes",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -755,6 +783,7 @@
     "player_id": "305c31f2",
     "player": "BBA Geddes",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": 53,
       "eligible": true,
@@ -772,6 +801,7 @@
     "player_id": "8af86756",
     "player": "BC Brown",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": 35,
       "eligible": true,
@@ -789,6 +819,7 @@
     "player_id": "8159d5fc",
     "player": "BD Guest",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": 87,
       "eligible": true,
@@ -806,6 +837,7 @@
     "player_id": "56b93d46",
     "player": "Beau Webster",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -835,6 +867,7 @@
     "player_id": "39e2c0fd",
     "player": "Ben Allison",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -864,6 +897,7 @@
     "player_id": "52d884b9",
     "player": "Ben Compton",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -881,6 +915,7 @@
     "player_id": "5f26f677",
     "player": "Ben Duckett",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -898,6 +933,7 @@
     "player_id": "fd770945",
     "player": "Ben Foakes",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -927,6 +963,7 @@
     "player_id": "c41043e6",
     "player": "Ben McDermott",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -944,6 +981,7 @@
     "player_id": "1db6e336",
     "player": "Ben McKinney",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": 2,
       "eligible": true,
@@ -973,6 +1011,7 @@
     "player_id": "4c0f3806",
     "player": "Ben Raine",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1002,6 +1041,7 @@
     "player_id": "e871a7a1",
     "player": "Ben Sanderson",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": 116,
       "eligible": true,
@@ -1031,6 +1071,7 @@
     "player_id": "e087956b",
     "player": "Ben Stokes",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1060,6 +1101,7 @@
     "player_id": "6e0a2209",
     "player": "Beyers Swanepoel",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1089,6 +1131,7 @@
     "player_id": "ffdba4e2",
     "player": "BG Charlesworth",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1118,6 +1161,7 @@
     "player_id": "34b37279",
     "player": "BGF Green",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1147,6 +1191,7 @@
     "player_id": "dbeb6733",
     "player": "BG Randell",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1176,6 +1221,7 @@
     "player_id": "eafe8a94",
     "player": "BI Kellaway",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": 51,
       "eligible": true,
@@ -1205,6 +1251,7 @@
     "player_id": "3644da6d",
     "player": "BJ Dawkins",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1234,6 +1281,7 @@
     "player_id": "0126ff20",
     "player": "BJ Gibbon",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1263,6 +1311,7 @@
     "player_id": "a81cac82",
     "player": "BJR Martindale",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1292,6 +1341,7 @@
     "player_id": "9679838c",
     "player": "BL D'Oliveira",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 36,
       "eligible": true,
@@ -1321,6 +1371,7 @@
     "player_id": "c47a8b5c",
     "player": "BL Walkden",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1350,6 +1401,7 @@
     "player_id": "3ebb940f",
     "player": "BM Cliff",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1379,6 +1431,7 @@
     "player_id": "a37b5c0a",
     "player": "BO Coad",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1408,6 +1461,7 @@
     "player_id": "3f61a062",
     "player": "BTJ Wheal",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1437,6 +1491,7 @@
     "player_id": "c5f1d2a1",
     "player": "BT Slater",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": 50,
       "eligible": true,
@@ -1466,6 +1521,7 @@
     "player_id": "3a3e7d82",
     "player": "BW Aitchison",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": 68,
       "eligible": true,
@@ -1495,6 +1551,7 @@
     "player_id": "ed12fcd7",
     "player": "BWM Mike",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1524,6 +1581,7 @@
     "player_id": "806c4e58",
     "player": "Caleb Jewell",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1541,6 +1599,7 @@
     "player_id": "399b0b94",
     "player": "Cameron Bancroft",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 69,
       "eligible": true,
@@ -1558,6 +1617,7 @@
     "player_id": "6755cd5c",
     "player": "CB Cooke",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": 100,
       "eligible": true,
@@ -1575,6 +1635,7 @@
     "player_id": "0e36faa1",
     "player": "CB Simmons",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1604,6 +1665,7 @@
     "player_id": "2d69f222",
     "player": "CE Bennett",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1633,6 +1695,7 @@
     "player_id": "aa1210d8",
     "player": "CF Parkinson",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": 108,
       "eligible": true,
@@ -1662,6 +1725,7 @@
     "player_id": "95a15317",
     "player": "CG Benjamin",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": 13,
       "eligible": true,
@@ -1679,6 +1743,7 @@
     "player_id": "f655d740",
     "player": "CG Harrison",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": 62,
       "eligible": true,
@@ -1708,6 +1773,7 @@
     "player_id": "19b9f399",
     "player": "Chris Green",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1737,6 +1803,7 @@
     "player_id": "4c5d73db",
     "player": "Chris Woakes",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1766,6 +1833,7 @@
     "player_id": "5a74e559",
     "player": "CJ White",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": 120,
       "eligible": true,
@@ -1795,6 +1863,7 @@
     "player_id": "413aa65b",
     "player": "CM Falconer",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1812,6 +1881,7 @@
     "player_id": "e734d090",
     "player": "CN Ackermann",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1841,6 +1911,7 @@
     "player_id": "5fed6272",
     "player": "CN Miles",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1870,6 +1941,7 @@
     "player_id": "f2397e48",
     "player": "Codi Yusuf",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1899,6 +1971,7 @@
     "player_id": "c995d726",
     "player": "Colin Ingram",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": 48,
       "eligible": true,
@@ -1916,6 +1989,7 @@
     "player_id": "fc218d8d",
     "player": "CPH O'Riordan",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1945,6 +2019,7 @@
     "player_id": "e9987a94",
     "player": "Craig Overton",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": 31,
       "eligible": true,
@@ -1974,6 +2049,7 @@
     "player_id": "7ffe4817",
     "player": "C Tear",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -1991,6 +2067,7 @@
     "player_id": "42ee1d76",
     "player": "CWJ Allison",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": 23,
       "eligible": true,
@@ -2008,6 +2085,7 @@
     "player_id": "d74ce089",
     "player": "Daaryoush Ahmed",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2037,6 +2115,7 @@
     "player_id": "03df7a25",
     "player": "DA Douthwaite",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2066,6 +2145,7 @@
     "player_id": "8f938a32",
     "player": "Daniel Bell-Drummond",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": 38,
       "eligible": true,
@@ -2083,6 +2163,7 @@
     "player_id": "f3982af9",
     "player": "Daniel Hughes",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": 18,
       "eligible": true,
@@ -2100,6 +2181,7 @@
     "player_id": "208f22ea",
     "player": "Daniel Worrall",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2129,6 +2211,7 @@
     "player_id": "4b685e2d",
     "player": "Dan Lawrence",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2158,6 +2241,7 @@
     "player_id": "876dbe2d",
     "player": "Dan Mousley",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": 45,
       "eligible": true,
@@ -2187,6 +2271,7 @@
     "player_id": "a1b69936",
     "player": "David Bedingham",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": 1,
       "eligible": true,
@@ -2216,6 +2301,7 @@
     "player_id": "dbb15645",
     "player": "DC Goodman",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2245,6 +2331,7 @@
     "player_id": "33085ffb",
     "player": "Dean Elgar",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": 49,
       "eligible": true,
@@ -2274,6 +2361,7 @@
     "player_id": "60fbf53a",
     "player": "Delano Potgieter",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2303,6 +2391,7 @@
     "player_id": "b8e5ed34",
     "player": "DH Lategan",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 33,
       "eligible": true,
@@ -2320,6 +2409,7 @@
     "player_id": "457cab44",
     "player": "D Ibrahim",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2349,6 +2439,7 @@
     "player_id": "219cc59e",
     "player": "Dillon Pennington",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2378,6 +2469,7 @@
     "player_id": "f28c7456",
     "player": "DK Ferns",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2407,6 +2499,7 @@
     "player_id": "6ea2710f",
     "player": "D Moriarty",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2436,6 +2529,7 @@
     "player_id": "ad46c747",
     "player": "Dom Bess",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": 59,
       "eligible": true,
@@ -2465,6 +2559,7 @@
     "player_id": "97e434a6",
     "player": "DP Sibley",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": 46,
       "eligible": true,
@@ -2494,6 +2589,7 @@
     "player_id": "a8e56914",
     "player": "Duanne Olivier",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2523,6 +2619,7 @@
     "player_id": "6ce9f3eb",
     "player": "EA Brookes",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2552,6 +2649,7 @@
     "player_id": "28d6c44d",
     "player": "Eathan Bosch",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2581,6 +2679,7 @@
     "player_id": "a510bdd3",
     "player": "Ed Barnard",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": 30,
       "eligible": true,
@@ -2610,6 +2709,7 @@
     "player_id": "52912da9",
     "player": "Eddie Jack",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2639,6 +2739,7 @@
     "player_id": "9e1b7792",
     "player": "EJ Byrom",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2656,6 +2757,7 @@
     "player_id": "82585454",
     "player": "Ekansh Singh",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2685,6 +2787,7 @@
     "player_id": "aa710a58",
     "player": "Emilio Gay",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2702,6 +2805,7 @@
     "player_id": "948beb1f",
     "player": "ER Bamber",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": 110,
       "eligible": true,
@@ -2731,6 +2835,7 @@
     "player_id": "adaf51be",
     "player": "EWO Middleton",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2760,6 +2865,7 @@
     "player_id": "39d608d4",
     "player": "Fergus O'Neill",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2789,6 +2895,7 @@
     "player_id": "1e0d4dcb",
     "player": "FJ Bean",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2806,6 +2913,7 @@
     "player_id": "932d3cc9",
     "player": "FJ Hudson-Prentice",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2835,6 +2943,7 @@
     "player_id": "1d48795b",
     "player": "F Singh",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2864,6 +2973,7 @@
     "player_id": "8492a4de",
     "player": "FS Middleton",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2881,6 +2991,7 @@
     "player_id": "819ae1ad",
     "player": "FS Organ",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2910,6 +3021,7 @@
     "player_id": "353de846",
     "player": "FW McCann",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2939,6 +3051,7 @@
     "player_id": "56d471f2",
     "player": "FW Sheat",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -2968,6 +3081,7 @@
     "player_id": "e2caec46",
     "player": "GA Bartlett",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": 61,
       "eligible": true,
@@ -2985,6 +3099,7 @@
     "player_id": "214f6461",
     "player": "GCH Hill",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": 34,
       "eligible": true,
@@ -3014,6 +3129,7 @@
     "player_id": "4fd09cfc",
     "player": "G Clark",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": 93,
       "eligible": true,
@@ -3043,6 +3159,7 @@
     "player_id": "23dee937",
     "player": "George Balderson",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": 112,
       "eligible": true,
@@ -3072,6 +3189,7 @@
     "player_id": "bb7ee274",
     "player": "GHL O'Connor",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3101,6 +3219,7 @@
     "player_id": "7081848a",
     "player": "GH Roderick",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3118,6 +3237,7 @@
     "player_id": "3e7534f7",
     "player": "GJ Bell",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3135,6 +3255,7 @@
     "player_id": "3e7534f7",
     "player": "GJ Bell",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3164,6 +3285,7 @@
     "player_id": "d4d37c31",
     "player": "Glenton Stuurman",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3193,6 +3315,7 @@
     "player_id": "95a06106",
     "player": "GLS Scrimshaw",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3222,6 +3345,7 @@
     "player_id": "a77472dc",
     "player": "Grant Stewart",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3251,6 +3375,7 @@
     "player_id": "9a089b15",
     "player": "GS Drissell",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3280,6 +3405,7 @@
     "player_id": "770ae773",
     "player": "GT Bell",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3309,6 +3435,7 @@
     "player_id": "f2e28b0c",
     "player": "GW Thomas",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3326,6 +3453,7 @@
     "player_id": "1917d713",
     "player": "Hamza Shaikh",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3355,6 +3483,7 @@
     "player_id": "272fc5ad",
     "player": "Harry Conway",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": 121,
       "eligible": true,
@@ -3384,6 +3513,7 @@
     "player_id": "fdd5ba1e",
     "player": "Harry Singh",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3413,6 +3543,7 @@
     "player_id": "2911de16",
     "player": "Hasan Ali",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3442,6 +3573,7 @@
     "player_id": "80ad39ac",
     "player": "Hasan Mahmud",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3471,6 +3603,7 @@
     "player_id": "fe0c5457",
     "player": "Haseeb Hameed",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": 64,
       "eligible": true,
@@ -3488,6 +3621,7 @@
     "player_id": "4ae1755b",
     "player": "HC Brook",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3517,6 +3651,7 @@
     "player_id": "aae2eb6c",
     "player": "HC Darley",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3546,6 +3681,7 @@
     "player_id": "27fc5808",
     "player": "Henry Crocombe",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3575,6 +3711,7 @@
     "player_id": "03521fd3",
     "player": "Henry Nicholls",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3592,6 +3729,7 @@
     "player_id": "443b47a6",
     "player": "HG Duke",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3609,6 +3747,7 @@
     "player_id": "443b47a6",
     "player": "HG Duke",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3626,6 +3765,7 @@
     "player_id": "e17d56d1",
     "player": "HJ Cullen",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3643,6 +3783,7 @@
     "player_id": "2085e1fa",
     "player": "HJH Brookes",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3672,6 +3813,7 @@
     "player_id": "0a7c6649",
     "player": "HRC Came",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": 79,
       "eligible": true,
@@ -3689,6 +3831,7 @@
     "player_id": "6b16f8ba",
     "player": "HZ Finch",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3706,6 +3849,7 @@
     "player_id": "4167f30b",
     "player": "Ian Holland",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": 109,
       "eligible": true,
@@ -3735,6 +3879,7 @@
     "player_id": "58be5e46",
     "player": "JA Chohan",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3764,6 +3909,7 @@
     "player_id": "fe4ebca0",
     "player": "Jack Haynes",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": 6,
       "eligible": true,
@@ -3793,6 +3939,7 @@
     "player_id": "3987e390",
     "player": "Jack Leach",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": 117,
       "eligible": true,
@@ -3822,6 +3969,7 @@
     "player_id": "3d0ed2f9",
     "player": "Jacob Ball",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3851,6 +3999,7 @@
     "player_id": "504f34ae",
     "player": "JAG Auld",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3880,6 +4029,7 @@
     "player_id": "c96a215f",
     "player": "Jake Lehmann",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": 12,
       "eligible": true,
@@ -3897,6 +4047,7 @@
     "player_id": "edc7ddb6",
     "player": "Jake Weatherald",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -3914,6 +4065,7 @@
     "player_id": "f2ab7a69",
     "player": "JA Leaning",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": 83,
       "eligible": true,
@@ -3943,6 +4095,7 @@
     "player_id": "d12143bf",
     "player": "James Anderson",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": 125,
       "eligible": true,
@@ -3972,6 +4125,7 @@
     "player_id": "5bfdc77a",
     "player": "James Bracey",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 5,
       "eligible": true,
@@ -3989,6 +4143,7 @@
     "player_id": "9c643d7b",
     "player": "James Coles",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": 41,
       "eligible": true,
@@ -4018,6 +4173,7 @@
     "player_id": "521595e7",
     "player": "James Rew",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": 21,
       "eligible": true,
@@ -4047,6 +4203,7 @@
     "player_id": "a63dfe8a",
     "player": "James Sales",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": 19,
       "eligible": true,
@@ -4076,6 +4233,7 @@
     "player_id": "5c86c3c2",
     "player": "James Taylor",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4105,6 +4263,7 @@
     "player_id": "5c86c3c2",
     "player": "James Taylor",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4134,6 +4293,7 @@
     "player_id": "5b6d248a",
     "player": "JA Porter",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": 122,
       "eligible": true,
@@ -4163,6 +4323,7 @@
     "player_id": "f05fe9b1",
     "player": "JA Simpson",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": 76,
       "eligible": true,
@@ -4180,6 +4341,7 @@
     "player_id": "ec178b04",
     "player": "Jaskaran Singh",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4209,6 +4371,7 @@
     "player_id": "793977d8",
     "player": "JA Tattersall",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4226,6 +4389,7 @@
     "player_id": "1d2f290a",
     "player": "JA Thompson",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4255,6 +4419,7 @@
     "player_id": "1e66c162",
     "player": "Jaydev Unadkat",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4284,6 +4449,7 @@
     "player_id": "dd6e32da",
     "player": "JB Cracknell",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4301,6 +4467,7 @@
     "player_id": "3385b875",
     "player": "J Blake",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4318,6 +4485,7 @@
     "player_id": "ec5160d7",
     "player": "J Broad",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4335,6 +4503,7 @@
     "player_id": "1f1b4c89",
     "player": "JC Tongue",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4364,6 +4533,7 @@
     "player_id": "0d61d8f0",
     "player": "JD Libby",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 56,
       "eligible": true,
@@ -4393,6 +4563,7 @@
     "player_id": "00cada13",
     "player": "JDM Evison",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4422,6 +4593,7 @@
     "player_id": "00cada13",
     "player": "JDM Evison",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4451,6 +4623,7 @@
     "player_id": "00cada13",
     "player": "JDM Evison",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4480,6 +4653,7 @@
     "player_id": "86781001",
     "player": "JE Home",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4509,6 +4683,7 @@
     "player_id": "bdd4bc21",
     "player": "JF Thomas",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": 28,
       "eligible": true,
@@ -4538,6 +4713,7 @@
     "player_id": "d3868bd0",
     "player": "JH Davey",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4567,6 +4743,7 @@
     "player_id": "1cc0a83d",
     "player": "J Hull",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4596,6 +4773,7 @@
     "player_id": "42a5c1c7",
     "player": "JH Wharton",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": 89,
       "eligible": true,
@@ -4613,6 +4791,7 @@
     "player_id": "1ee08e9a",
     "player": "Jhye Richardson",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4642,6 +4821,7 @@
     "player_id": "473b7fff",
     "player": "JI Hope-Bell",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4659,6 +4839,7 @@
     "player_id": "fd96de7c",
     "player": "JJ Bohannon",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": 75,
       "eligible": true,
@@ -4688,6 +4869,7 @@
     "player_id": "344c6d55",
     "player": "JJ Carson",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": 66,
       "eligible": true,
@@ -4717,6 +4899,7 @@
     "player_id": "a05d0552",
     "player": "JJ Weatherley",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4734,6 +4917,7 @@
     "player_id": "a6581d15",
     "player": "JK Denly",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4763,6 +4947,7 @@
     "player_id": "dda5aae5",
     "player": "JK Fuller",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4792,6 +4977,7 @@
     "player_id": "c834c290",
     "player": "JL Smith",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4809,6 +4995,7 @@
     "player_id": "ff154ecd",
     "player": "JM Cox",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4826,6 +5013,7 @@
     "player_id": "8cbcff3b",
     "player": "JM De Caires",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4855,6 +5043,7 @@
     "player_id": "fe1e8fe9",
     "player": "J Minto",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4884,6 +5073,7 @@
     "player_id": "e24cf4d5",
     "player": "J Moores",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4901,6 +5091,7 @@
     "player_id": "aed5be04",
     "player": "JMR Taylor",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4930,6 +5121,7 @@
     "player_id": "2eca67f5",
     "player": "Joe Clarke",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": 4,
       "eligible": true,
@@ -4959,6 +5151,7 @@
     "player_id": "a343262c",
     "player": "Joe Root",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -4988,6 +5181,7 @@
     "player_id": "abb83e27",
     "player": "Jonny Bairstow",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": 55,
       "eligible": true,
@@ -5005,6 +5199,7 @@
     "player_id": "c672e80e",
     "player": "Jordan Clark",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5034,6 +5229,7 @@
     "player_id": "e87aeca2",
     "player": "Jordan Hermann",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5063,6 +5259,7 @@
     "player_id": "b8529e99",
     "player": "JPH Hayes",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5092,6 +5289,7 @@
     "player_id": "b8529e99",
     "player": "JPH Hayes",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "bowling": {
       "rank": null,
       "eligible": false,
@@ -5109,6 +5307,7 @@
     "player_id": "80e44dc5",
     "player": "JP McIlroy",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5138,6 +5337,7 @@
     "player_id": "7a8a0237",
     "player": "JP Morley",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5167,6 +5367,7 @@
     "player_id": "0df43caf",
     "player": "JP Phillips",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5184,6 +5385,7 @@
     "player_id": "b82e3032",
     "player": "J Shaw",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5213,6 +5415,7 @@
     "player_id": "78795cbc",
     "player": "JT Langridge",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5242,6 +5445,7 @@
     "player_id": "ee6ebf47",
     "player": "Kai Smith",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5259,6 +5463,7 @@
     "player_id": "31b01074",
     "player": "Kasey Aldridge",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": 95,
       "eligible": true,
@@ -5288,6 +5493,7 @@
     "player_id": "f3b26fe4",
     "player": "Kashif Ali",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5305,6 +5511,7 @@
     "player_id": "1e1a8922",
     "player": "KDC Clarke",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5334,6 +5541,7 @@
     "player_id": "8479a24a",
     "player": "Keaton Jennings",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": 58,
       "eligible": true,
@@ -5351,6 +5559,7 @@
     "player_id": "b8828a1b",
     "player": "Keith Dudgeon",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": 103,
       "eligible": true,
@@ -5380,6 +5589,7 @@
     "player_id": "78eb4223",
     "player": "Kemar Roach",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5409,6 +5619,7 @@
     "player_id": "5dbdecf1",
     "player": "Khaled Ahmed",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5438,6 +5649,7 @@
     "player_id": "2223b920",
     "player": "KHD Barker",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5467,6 +5679,7 @@
     "player_id": "9e707e02",
     "player": "Kiran Carlson",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": 16,
       "eligible": true,
@@ -5496,6 +5709,7 @@
     "player_id": "869b2e17",
     "player": "KS Dhariwal",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5513,6 +5727,7 @@
     "player_id": "8d2c70ad",
     "player": "Kuldeep Yadav",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5542,6 +5757,7 @@
     "player_id": "a9da7784",
     "player": "Kyle Abbott",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": 114,
       "eligible": true,
@@ -5571,6 +5787,7 @@
     "player_id": "bf814547",
     "player": "Kyle Verreynne",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5588,6 +5805,7 @@
     "player_id": "cfbce62e",
     "player": "LA Charlesworth",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5617,6 +5835,7 @@
     "player_id": "d48c0f40",
     "player": "LA Patterson-White",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": 80,
       "eligible": true,
@@ -5646,6 +5865,7 @@
     "player_id": "bdc0670a",
     "player": "LBK Hollman",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5675,6 +5895,7 @@
     "player_id": "6feb46a4",
     "player": "LD McManus",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": 67,
       "eligible": true,
@@ -5692,6 +5913,7 @@
     "player_id": "6e6fb538",
     "player": "Leus du Plooy",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": 7,
       "eligible": true,
@@ -5721,6 +5943,7 @@
     "player_id": "06c2de82",
     "player": "Lewis Gregory",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": 96,
       "eligible": true,
@@ -5750,6 +5973,7 @@
     "player_id": "4a461c24",
     "player": "Liam Dawson",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5779,6 +6003,7 @@
     "player_id": "b03303ca",
     "player": "Liam Guthrie",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5808,6 +6033,7 @@
     "player_id": "50c6bc2b",
     "player": "Liam Livingstone",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5837,6 +6063,7 @@
     "player_id": "35f9a295",
     "player": "LJ Hill",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5854,6 +6081,7 @@
     "player_id": "c2e5539b",
     "player": "LM Benkenstein",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5871,6 +6099,7 @@
     "player_id": "9789e56e",
     "player": "LM Reece",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": 37,
       "eligible": true,
@@ -5900,6 +6129,7 @@
     "player_id": "ed47cb25",
     "player": "LP Goldsworthy",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5929,6 +6159,7 @@
     "player_id": "9f812582",
     "player": "LPJ Kimber",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5958,6 +6189,7 @@
     "player_id": "32ccd79b",
     "player": "LS Robinson",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -5987,6 +6219,7 @@
     "player_id": "07c8a2f4",
     "player": "Luke Procter",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": 54,
       "eligible": true,
@@ -6016,6 +6249,7 @@
     "player_id": "782fb776",
     "player": "LV van Beek",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6045,6 +6279,7 @@
     "player_id": "2baad3bd",
     "player": "LW James",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6074,6 +6309,7 @@
     "player_id": "1957c6b7",
     "player": "LWP Wells",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6103,6 +6339,7 @@
     "player_id": "fc6f22e9",
     "player": "MA Cohen",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6132,6 +6369,7 @@
     "player_id": "05f96194",
     "player": "MA Jones",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6149,6 +6387,7 @@
     "player_id": "9e85455c",
     "player": "Marcus Harris",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": 44,
       "eligible": true,
@@ -6166,6 +6405,7 @@
     "player_id": "d26e0405",
     "player": "Martin Andersson",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": 11,
       "eligible": true,
@@ -6195,6 +6435,7 @@
     "player_id": "f0a0204e",
     "player": "Mason Crane",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": 63,
       "eligible": true,
@@ -6224,6 +6465,7 @@
     "player_id": "c5cc48bc",
     "player": "Matt Critchley",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": 10,
       "eligible": true,
@@ -6253,6 +6495,7 @@
     "player_id": "8f2dfebf",
     "player": "Matthew Fisher",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": 118,
       "eligible": true,
@@ -6282,6 +6525,7 @@
     "player_id": "894b2d25",
     "player": "Matthew Potts",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": 97,
       "eligible": true,
@@ -6311,6 +6555,7 @@
     "player_id": "3dcd1e8d",
     "player": "Matt Milnes",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": 106,
       "eligible": true,
@@ -6340,6 +6585,7 @@
     "player_id": "19708692",
     "player": "Matt Parkinson",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6369,6 +6615,7 @@
     "player_id": "d34a2268",
     "player": "Max Holden",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": 32,
       "eligible": true,
@@ -6386,6 +6633,7 @@
     "player_id": "00ea847a",
     "player": "Mayank Agarwal",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6403,6 +6651,7 @@
     "player_id": "01a95383",
     "player": "MD Taylor",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6432,6 +6681,7 @@
     "player_id": "40e4cf47",
     "player": "MF Hurst",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": 98,
       "eligible": true,
@@ -6449,6 +6699,7 @@
     "player_id": "92205bc7",
     "player": "MG Booth",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6478,6 +6729,7 @@
     "player_id": "54c2b697",
     "player": "Migael Pretorius",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": 105,
       "eligible": true,
@@ -6507,6 +6759,7 @@
     "player_id": "c88bc84a",
     "player": "Miles Hammond",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 39,
       "eligible": true,
@@ -6536,6 +6789,7 @@
     "player_id": "cb1a782a",
     "player": "Mir Hamza",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6565,6 +6819,7 @@
     "player_id": "732f711b",
     "player": "MJ Hay",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6582,6 +6837,7 @@
     "player_id": "01f857ae",
     "player": "MJ Killeen",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6611,6 +6867,7 @@
     "player_id": "01f857ae",
     "player": "MJ Killeen",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6640,6 +6897,7 @@
     "player_id": "025c4400",
     "player": "MJ Suthar",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6669,6 +6927,7 @@
     "player_id": "a4b810d0",
     "player": "MJ Waite",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 52,
       "eligible": true,
@@ -6698,6 +6957,7 @@
     "player_id": "da934ee8",
     "player": "MK Lomror",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6727,6 +6987,7 @@
     "player_id": "28217d89",
     "player": "ML Revis",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": 91,
       "eligible": true,
@@ -6756,6 +7017,7 @@
     "player_id": "af24d8de",
     "player": "M Lumsden",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6785,6 +7047,7 @@
     "player_id": "7671203a",
     "player": "M Montgomery",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": 85,
       "eligible": true,
@@ -6814,6 +7077,7 @@
     "player_id": "a089f93f",
     "player": "Mohammad Abbas",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6843,6 +7107,7 @@
     "player_id": "a86a37ab",
     "player": "Mohammad Ali",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6872,6 +7137,7 @@
     "player_id": "b082d112",
     "player": "MR Quinn",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6901,6 +7167,7 @@
     "player_id": "270e4c23",
     "player": "MS Pepper",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": 113,
       "eligible": true,
@@ -6918,6 +7185,7 @@
     "player_id": "faa8cfba",
     "player": "MT Stanley",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6947,6 +7215,7 @@
     "player_id": "2cffab74",
     "player": "Mukesh Kumar",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6976,6 +7245,7 @@
     "player_id": "3370303b",
     "player": "MYB Naeem",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -6993,6 +7263,7 @@
     "player_id": "01561e94",
     "player": "Nathan Fernandes",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7010,6 +7281,7 @@
     "player_id": "e94d2d50",
     "player": "Nathan McSweeney",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": 20,
       "eligible": true,
@@ -7039,6 +7311,7 @@
     "player_id": "54c58a5e",
     "player": "Nauman Ali",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7068,6 +7341,7 @@
     "player_id": "8f08313a",
     "player": "NB Cornwell",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7097,6 +7371,7 @@
     "player_id": "97f437ed",
     "player": "NF Kelly",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7114,6 +7389,7 @@
     "player_id": "93cad673",
     "player": "NN Gilchrist",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7143,6 +7419,7 @@
     "player_id": "93cad673",
     "player": "NN Gilchrist",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7172,6 +7449,7 @@
     "player_id": "37b12633",
     "player": "N Potts",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7201,6 +7479,7 @@
     "player_id": "f8a63b6f",
     "player": "NRM Thain",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7230,6 +7509,7 @@
     "player_id": "c1a89821",
     "player": "NRT Gubbins",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": 40,
       "eligible": true,
@@ -7259,6 +7539,7 @@
     "player_id": "764f35d8",
     "player": "N Sharma",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7288,6 +7569,7 @@
     "player_id": "72bce4c1",
     "player": "NV Gorantla",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7305,6 +7587,7 @@
     "player_id": "324a6ee1",
     "player": "OB Cox",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": 22,
       "eligible": true,
@@ -7322,6 +7605,7 @@
     "player_id": "60f4c586",
     "player": "OG Robinson",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": 70,
       "eligible": true,
@@ -7339,6 +7623,7 @@
     "player_id": "e0ac7144",
     "player": "OJ Hannon-Dalby",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7368,6 +7653,7 @@
     "player_id": "e0ac7144",
     "player": "OJ Hannon-Dalby",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7397,6 +7683,7 @@
     "player_id": "dfc3f02d",
     "player": "OJ Price",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 84,
       "eligible": true,
@@ -7426,6 +7713,7 @@
     "player_id": "26db69e6",
     "player": "Oliver Carter",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7443,6 +7731,7 @@
     "player_id": "e94bc520",
     "player": "Ollie Pope",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": 17,
       "eligible": true,
@@ -7472,6 +7761,7 @@
     "player_id": "0f3ee070",
     "player": "Ollie Robinson",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7501,6 +7791,7 @@
     "player_id": "3f659464",
     "player": "Olly Stone",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": 119,
       "eligible": true,
@@ -7530,6 +7821,7 @@
     "player_id": "f192b79f",
     "player": "OW Sutton",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7559,6 +7851,7 @@
     "player_id": "71440756",
     "player": "P Coughlin",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7588,6 +7881,7 @@
     "player_id": "57590dbb",
     "player": "PI Walter",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": 77,
       "eligible": true,
@@ -7617,6 +7911,7 @@
     "player_id": "2ed569a0",
     "player": "Rahul Chahar",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7646,6 +7941,7 @@
     "player_id": "acb94221",
     "player": "RA Weatherall",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7675,6 +7971,7 @@
     "player_id": "7e828e7c",
     "player": "RB Albert",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7704,6 +8001,7 @@
     "player_id": "0ecb4de6",
     "player": "Rehan Ahmed",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7733,6 +8031,7 @@
     "player_id": "ad212f96",
     "player": "RF Higgins",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": 60,
       "eligible": true,
@@ -7762,6 +8061,7 @@
     "player_id": "4fad64fd",
     "player": "R Flintoff",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7779,6 +8079,7 @@
     "player_id": "efe3fcc5",
     "player": "Ricardo Vasconcelos",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": 8,
       "eligible": true,
@@ -7796,6 +8097,7 @@
     "player_id": "8db7f47f",
     "player": "RJW Topley",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7825,6 +8127,7 @@
     "player_id": "4531f249",
     "player": "RK Patel",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": 29,
       "eligible": true,
@@ -7854,6 +8157,7 @@
     "player_id": "c1f62b71",
     "player": "R Lord",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7883,6 +8187,7 @@
     "player_id": "2fef3b0c",
     "player": "RL Toole",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7912,6 +8217,7 @@
     "player_id": "766a651d",
     "player": "RM Edavalath",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7929,6 +8235,7 @@
     "player_id": "3581a798",
     "player": "RM Yates",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": 43,
       "eligible": true,
@@ -7958,6 +8265,7 @@
     "player_id": "252ed750",
     "player": "ROL Haydon",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -7987,6 +8295,7 @@
     "player_id": "29e8a62e",
     "player": "Rory Burns",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": 88,
       "eligible": true,
@@ -8016,6 +8325,7 @@
     "player_id": "c7a995d3",
     "player": "R Sai Kishore",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8045,6 +8355,7 @@
     "player_id": "97905e64",
     "player": "RS Patel",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8074,6 +8385,7 @@
     "player_id": "15b39832",
     "player": "Ryan Hadley",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8103,6 +8415,7 @@
     "player_id": "679cd31e",
     "player": "Sam Cook",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": 123,
       "eligible": true,
@@ -8132,6 +8445,7 @@
     "player_id": "e94915e6",
     "player": "Sam Curran",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8161,6 +8475,7 @@
     "player_id": "76cb1a7f",
     "player": "Sam Robson",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": 71,
       "eligible": true,
@@ -8190,6 +8505,7 @@
     "player_id": "f4427cc6",
     "player": "Sam Whiteman",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": 94,
       "eligible": true,
@@ -8207,6 +8523,7 @@
     "player_id": "7e4c8ba3",
     "player": "SA Northeast",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": 27,
       "eligible": true,
@@ -8224,6 +8541,7 @@
     "player_id": "ab01e323",
     "player": "SA Zaib",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": 9,
       "eligible": true,
@@ -8253,6 +8571,7 @@
     "player_id": "c2d9b9cd",
     "player": "SB Wood",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8282,6 +8601,7 @@
     "player_id": "067bda18",
     "player": "S Conners",
     "team": "Durham",
+    "division": "Division Two",
     "bowling": {
       "rank": null,
       "eligible": false,
@@ -8299,6 +8619,7 @@
     "player_id": "1a2676c5",
     "player": "Sean Abbott",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8328,6 +8649,7 @@
     "player_id": "7f7f658b",
     "player": "Sean Hunt",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8357,6 +8679,7 @@
     "player_id": "bfc60227",
     "player": "SG Budinger",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8374,6 +8697,7 @@
     "player_id": "98d7059f",
     "player": "Shafiqullah Ghafari",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8403,6 +8727,7 @@
     "player_id": "b7096165",
     "player": "SHB Morgan",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8432,6 +8757,7 @@
     "player_id": "e36e9dd3",
     "player": "Shoaib Bashir",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": 124,
       "eligible": true,
@@ -8461,6 +8787,7 @@
     "player_id": "23638956",
     "player": "Simon Harmer",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": 73,
       "eligible": true,
@@ -8490,6 +8817,7 @@
     "player_id": "598b1da0",
     "player": "SJ Seecharan",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8507,6 +8835,7 @@
     "player_id": "78c12883",
     "player": "Sonny Baker",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8536,6 +8865,7 @@
     "player_id": "2344bdd1",
     "player": "SR Dickson",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": 78,
       "eligible": true,
@@ -8553,6 +8883,7 @@
     "player_id": "67b9536c",
     "player": "SR Hain",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": 14,
       "eligible": true,
@@ -8570,6 +8901,7 @@
     "player_id": "e59077ea",
     "player": "SSE Gumbs",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8599,6 +8931,7 @@
     "player_id": "75cbed9b",
     "player": "SS Eskinazi",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8628,6 +8961,7 @@
     "player_id": "a790df98",
     "player": "S Snater",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": 107,
       "eligible": true,
@@ -8657,6 +8991,7 @@
     "player_id": "c5f40e35",
     "player": "SW Currie",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8686,6 +9021,7 @@
     "player_id": "867a45a7",
     "player": "TAI Taylor",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 86,
       "eligible": true,
@@ -8715,6 +9051,7 @@
     "player_id": "73f1f6b0",
     "player": "TA Lammonby",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": 15,
       "eligible": true,
@@ -8744,6 +9081,7 @@
     "player_id": "ac3c3cab",
     "player": "TAR Scriven",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8773,6 +9111,7 @@
     "player_id": "10b79140",
     "player": "Tawanda Muyeye",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": 25,
       "eligible": true,
@@ -8802,6 +9141,7 @@
     "player_id": "a6c17509",
     "player": "TE Albert",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": 99,
       "eligible": true,
@@ -8819,6 +9159,7 @@
     "player_id": "fe2ac1a8",
     "player": "TE Lawes",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8848,6 +9189,7 @@
     "player_id": "74a274cc",
     "player": "TG Helm",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8877,6 +9219,7 @@
     "player_id": "74a274cc",
     "player": "TG Helm",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8906,6 +9249,7 @@
     "player_id": "00b195ae",
     "player": "TH Aspinwall",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8935,6 +9279,7 @@
     "player_id": "a8ffcd4f",
     "player": "THS Rew",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -8952,6 +9297,7 @@
     "player_id": "bdadcca1",
     "player": "TJ Haines",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": 42,
       "eligible": true,
@@ -8981,6 +9327,7 @@
     "player_id": "0207ff32",
     "player": "TJ Prest",
     "team": "Hampshire",
+    "division": "Division One",
     "batting": {
       "rank": 90,
       "eligible": true,
@@ -9010,6 +9357,7 @@
     "player_id": "269ff06e",
     "player": "TJ Price",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9039,6 +9387,7 @@
     "player_id": "f836b33d",
     "player": "T Kohler-Cadmore",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9068,6 +9417,7 @@
     "player_id": "6c6aca89",
     "player": "Toby Roland-Jones",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": 102,
       "eligible": true,
@@ -9097,6 +9447,7 @@
     "player_id": "8ec4841c",
     "player": "TO Giles",
     "team": "Nottinghamshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9126,6 +9477,7 @@
     "player_id": "ba9258a7",
     "player": "Tom Abell",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": 3,
       "eligible": true,
@@ -9143,6 +9495,7 @@
     "player_id": "b9877635",
     "player": "Tom Bailey",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": 111,
       "eligible": true,
@@ -9172,6 +9525,7 @@
     "player_id": "ed8faea2",
     "player": "Tom Clark",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": 47,
       "eligible": true,
@@ -9201,6 +9555,7 @@
     "player_id": "e86754b2",
     "player": "Tom Curran",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9230,6 +9585,7 @@
     "player_id": "25a42048",
     "player": "Tom Westley",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": 81,
       "eligible": true,
@@ -9259,6 +9615,7 @@
     "player_id": "0420ab58",
     "player": "TO Norton",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9288,6 +9645,7 @@
     "player_id": "961b8ff1",
     "player": "TP Alsop",
     "team": "Sussex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9305,6 +9663,7 @@
     "player_id": "d99cc23a",
     "player": "T van der Gugten",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": 104,
       "eligible": true,
@@ -9334,6 +9693,7 @@
     "player_id": "2f979390",
     "player": "TW Boorman",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 101,
       "eligible": true,
@@ -9351,6 +9711,7 @@
     "player_id": "22b98d7c",
     "player": "TW Hartley",
     "team": "Lancashire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9380,6 +9741,7 @@
     "player_id": "6dd8b88c",
     "player": "Usama Mir",
     "team": "Worcestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9409,6 +9771,7 @@
     "player_id": "ba377b40",
     "player": "van Buuren",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9438,6 +9801,7 @@
     "player_id": "ecdd6cc9",
     "player": "VL Jani",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9455,6 +9819,7 @@
     "player_id": "86e0f3f0",
     "player": "Wayne Madsen",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": 26,
       "eligible": true,
@@ -9472,6 +9837,7 @@
     "player_id": "4e18e961",
     "player": "WCF Smeed",
     "team": "Somerset",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9489,6 +9855,7 @@
     "player_id": "c96f6ac5",
     "player": "Wiaan Mulder",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9518,6 +9885,7 @@
     "player_id": "9caf69a1",
     "player": "Will Jacks",
     "team": "Surrey",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9547,6 +9915,7 @@
     "player_id": "8afe73e2",
     "player": "Will Young",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9564,6 +9933,7 @@
     "player_id": "c15fb753",
     "player": "W Luxton",
     "team": "Yorkshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9581,6 +9951,7 @@
     "player_id": "f54dbda7",
     "player": "WMH Rhodes",
     "team": "Durham",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9610,6 +9981,7 @@
     "player_id": "861eed37",
     "player": "WSA Williams",
     "team": "Gloucestershire",
+    "division": "Division Two",
     "batting": {
       "rank": 115,
       "eligible": true,
@@ -9639,6 +10011,7 @@
     "player_id": "72898514",
     "player": "WT Root",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9656,6 +10029,7 @@
     "player_id": "91018c56",
     "player": "Yadvinder Singh",
     "team": "Leicestershire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9685,6 +10059,7 @@
     "player_id": "57ee1fde",
     "player": "Yuzvendra Chahal",
     "team": "Northamptonshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9714,6 +10089,7 @@
     "player_id": "9fd3a210",
     "player": "Zafar Gohar",
     "team": "Middlesex",
+    "division": "Division Two",
     "batting": {
       "rank": 74,
       "eligible": true,
@@ -9743,6 +10119,7 @@
     "player_id": "d12cead8",
     "player": "Zain-ul-Hassan",
     "team": "Glamorgan",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9772,6 +10149,7 @@
     "player_id": "922e1b19",
     "player": "Zak Crawley",
     "team": "Kent",
+    "division": "Division Two",
     "batting": {
       "rank": 57,
       "eligible": true,
@@ -9801,6 +10179,7 @@
     "player_id": "63e1e352",
     "player": "Zaman Akhter",
     "team": "Essex",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9830,6 +10209,7 @@
     "player_id": "fe5b4367",
     "player": "ZJ Chappell",
     "team": "Derbyshire",
+    "division": "Division Two",
     "batting": {
       "rank": null,
       "eligible": false,
@@ -9859,6 +10239,7 @@
     "player_id": "1732cd55",
     "player": "Z Malik",
     "team": "Warwickshire",
+    "division": "Division One",
     "batting": {
       "rank": null,
       "eligible": false,
