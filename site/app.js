@@ -204,55 +204,6 @@ function renderAwards(rows) {
     showAward("bowler-award", weekRows.find(row => row.award === "Bowler of the Week"), "bowler");
   }
   renderAwardHistory(seasonRows);
-  renderAwardPodium(seasonRows);
-}
-
-function renderAwardPodium(rows) {
-  const season = document.querySelector("#season-select").value;
-  const seasonLabel = document.querySelector("#podium-season-label");
-  if (seasonLabel) seasonLabel.textContent = season;
-  const renderDiscipline = (awardName, targetId) => {
-    const target = document.getElementById(targetId);
-    if (!target) return;
-    target.replaceChildren();
-    const totals = new Map();
-    rows.filter(row => row.status === "Awarded" && row.award === awardName).forEach(row => {
-      const key = [String(row.player || "").trim(), String(row.team || "").trim()].join("|");
-      if (!row.player) return;
-      const current = totals.get(key) || { player: row.player, team: row.team || "County not recorded", count: 0 };
-      current.count += 1;
-      totals.set(key, current);
-    });
-    const sorted = [...totals.values()].sort((a, b) => b.count - a.count || a.player.localeCompare(b.player));
-    if (!sorted.length) {
-      target.append(el("p", "empty-cell", "No awards recorded for this season yet."));
-      return;
-    }
-    const places = [];
-    let previousCount = null;
-    let rank = 0;
-    sorted.forEach((player, index) => {
-      if (player.count !== previousCount) rank = index + 1;
-      previousCount = player.count;
-      if (rank <= 3) places.push({ ...player, rank });
-    });
-    [1, 2, 3].forEach(place => {
-      const group = places.filter(player => player.rank === place);
-      if (!group.length) return;
-      const column = el("div", "podium-place podium-place-" + place);
-      column.append(el("span", "podium-rank", place === 1 ? "1ST" : place === 2 ? "2ND" : "3RD"));
-      const names = el("div", "podium-winners");
-      group.forEach(player => {
-        const winner = el("div", "podium-winner");
-        winner.append(el("strong", "podium-player-name", player.player), el("span", "podium-player-team", player.team), el("span", "podium-award-count", player.count + (player.count === 1 ? " AWARD" : " AWARDS")));
-        names.append(winner);
-      });
-      column.append(names);
-      target.append(column);
-    });
-  };
-  renderDiscipline("Batter of the Week", "batter-podium");
-  renderDiscipline("Bowler of the Week", "bowler-podium");
 }
 
 function makeAwardCardInteractive(card, award, role) {
