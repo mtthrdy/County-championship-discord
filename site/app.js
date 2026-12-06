@@ -134,11 +134,14 @@ function awardJustification(award, role) {
     first += ".";
     const rate = fmtStat(award.strike_rate, 1);
     const average = fmtStat(award.average, 1);
-    let second = hundred ? "A century provided a major platform" : fifty ? "An innings of 50 or more provided a major platform" : "That run-scoring volume provided the platform";
-    if (rate) second += `, while a strike rate of ${rate}${competitionKey === "county-championship" ? "" : ""}`;
-    else if (average) second += `, backed by an average of ${average}`;
-    if (scoreText) second += `, helped secure the highest eligible batting rating of ${scoreText}/100 for the period.`;
-    else second += " helped secure the Batter of the Week award.";
+    const battingDrivers = [];
+    if (hundred) battingDrivers.push("a century");
+    else if (fifty) battingDrivers.push("an innings of 50 or more");
+    if (rate) battingDrivers.push(`a strike rate of ${rate}`);
+    else if (average) battingDrivers.push(`an average of ${average}`);
+    let second = battingDrivers.length ? `The performance combined ${battingDrivers.join(" and ")}` : "The overall run-scoring return stood out";
+    if (scoreText) second += `, earning the highest eligible batting rating of ${scoreText}/100 for the period.`;
+    else second += " to secure the Batter of the Week award.";
     return first + " " + second;
   }
 
@@ -152,10 +155,12 @@ function awardJustification(award, role) {
   first += ".";
   const average = fmtStat(award.average, 1);
   const economy = fmtStat(award.economy, 2);
-  let second = average ? `A bowling average of ${average}` : "The wicket-taking return";
-  if (economy) second += ` and an economy rate of ${economy}`;
-  if (scoreText) second += ` helped deliver the highest eligible bowling rating of ${scoreText}/100 for the period.`;
-  else second += " secured the Bowler of the Week award.";
+  const bowlingDrivers = [];
+  if (average) bowlingDrivers.push(`a bowling average of ${average}`);
+  if (economy) bowlingDrivers.push(`an economy rate of ${economy}`);
+  let second = bowlingDrivers.length ? `${bowlingDrivers.join(" and ")} underlined the quality of the wicket-taking return` : "The wicket-taking return stood out";
+  if (scoreText) second += `, earning the highest eligible bowling rating of ${scoreText}/100 for the period.`;
+  else second += " to secure the Bowler of the Week award.";
   return first + " " + second;
 }
 
