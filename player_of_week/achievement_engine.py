@@ -23,6 +23,7 @@ def main():
         key = (str(row.get("player_id")), row.get("team", ""))
         by_id[key] = row
         by_name_team[(norm(row.get("player")), norm(row.get("team")))].append(key)
+    known_teams = {norm(row.get("team")) for row in players if row.get("team")}
     counts = {key: {k: 0 for k in ("potw","fifties","centuries","double_centuries","five_wicket_hauls","hat_tricks","ten_wicket_hauls")} for key in by_id}
     def ensure(pid, name, team):
         key = (str(pid), team)
@@ -38,6 +39,8 @@ def main():
         info = obj.get("info", {})
         dates = info.get("dates", [])
         if not dates or not str(dates[0]).startswith(str(a.season) + "-"): continue
+        teams_in_match = {norm(team) for team in info.get("teams", [])}
+        if len(teams_in_match) != 2 or not teams_in_match.issubset(known_teams): continue
         registry = info.get("registry", {}).get("people", {})
         match_wickets = defaultdict(int)
         match_bowler_teams = {}
