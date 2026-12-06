@@ -131,29 +131,29 @@ body[data-competition="one-day-cup"] .award-score strong,body[data-competition="
 body{background-color:var(--paper);background-image:linear-gradient(rgba(255,255,255,.16) 1px,transparent 1px);background-size:100% 34px}
 .topbar{min-height:88px;padding-left:clamp(20px,5vw,76px);padding-right:clamp(20px,5vw,76px);gap:clamp(14px,2vw,28px)}
 .brand{display:flex;align-items:center;gap:11px;flex:none}
-.brand-mark{display:grid;place-items:center;width:39px;height:39px;border:1px solid var(--green);color:var(--green);font:700 15px/1 "Barlow Condensed",sans-serif;letter-spacing:-.04em;background:var(--paper-white);box-shadow:3px 3px 0 var(--cream-highlight)}
+.brand-mark{display:grid;place-items:center;width:39px;height:39px;border:1px solid var(--green);color:var(--green);font:700 15px/1 Inter,sans-serif;letter-spacing:-.04em;background:var(--paper-white);box-shadow:3px 3px 0 var(--cream-highlight)}
 .brand-copy{display:block}.brand strong{font-size:30px;letter-spacing:-.015em}.brand small{font-size:7px;letter-spacing:.15em}
 .competition-switch{box-shadow:inset 0 1px 2px rgba(24,59,50,.035)}
-.competition-switch a{font-family:"Barlow Condensed",sans-serif;font-size:15px;font-weight:600;letter-spacing:.025em}
+.competition-switch a{font-size:15px;font-weight:600;letter-spacing:.025em}
 .site-links a{font-size:11px;letter-spacing:.035em;text-transform:uppercase}
 .intro{min-height:300px;padding:68px 0 55px;position:relative;border-bottom:1px solid var(--rule)}
 .intro:after{content:"GW / PLAYER PERFORMANCE";position:absolute;right:0;top:72px;color:var(--sage);font:10px "IBM Plex Mono",monospace;letter-spacing:.13em}
-.intro .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.17em}
+.intro .eyebrow{font-size:9px;letter-spacing:.17em}
 .intro h1{font-size:clamp(54px,7vw,88px);line-height:.91;letter-spacing:-.035em}
-.intro h1 span{font-family:"Special Elite","Courier Prime",monospace;font-size:.88em;font-weight:400}
-.intro-copy{font-family:"Courier Prime",serif;font-size:16px;max-width:480px}
-.season-status{border:1px solid var(--rule);background:rgba(252,251,247,.75);padding:10px 13px;font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.025em}
+.intro h1 span{font-size:.88em;font-weight:400}
+.intro-copy{font-size:16px;max-width:480px}
+.season-status{border:1px solid var(--rule);background:rgba(252,251,247,.75);padding:10px 13px;font-size:9px;letter-spacing:.025em}
 .section{padding-top:39px;padding-bottom:46px}.section-heading{margin-bottom:19px}.section-heading h2{font-size:34px}
-.section-heading .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:9px}.section-note{font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.035em}
+.section-heading .eyebrow{font-size:9px}.section-note{font-size:9px;letter-spacing:.035em}
 .award-grid{gap:18px}.award-card{min-height:236px;padding:25px 27px 23px;border-top:3px solid var(--green);position:relative;overflow:hidden}
 .award-card:after{content:"";position:absolute;right:-22px;bottom:-43px;width:145px;height:145px;border:1px solid rgba(24,59,50,.09);border-radius:50%;box-shadow:0 0 0 12px rgba(24,59,50,.025),0 0 0 25px rgba(24,59,50,.02);pointer-events:none}
-.award-label{font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.14em}.award-player{margin-top:22px}.award-player h3{font-size:31px}.award-player p{font-family:"Courier Prime",serif;font-size:13px}
+.award-label{font-size:9px;letter-spacing:.14em}.award-player{margin-top:22px}.award-player h3{font-size:31px}.award-player p{font-size:13px}
 .award-score{right:27px;bottom:58px;z-index:1}.award-score strong{font-size:43px}.award-stats{font-size:10px;letter-spacing:-.015em;position:relative;z-index:1}
 .table-wrap{border-top:2px solid var(--green)}th{padding:15px 17px;font-size:8px;letter-spacing:.17em}td{padding:15px 17px;font-size:12px}td.player-name{font-weight:700}td.rating{font-size:14px}
-.leaderboard-actions{gap:12px}.toggle-button{font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.015em;text-transform:uppercase}
-.search-control{border-width:1px 1px 1px 3px;border-left-color:var(--green)}.search-control input{font-family:"Courier Prime",serif}.search-control button{font-family:"IBM Plex Mono",monospace;text-transform:uppercase;font-size:9px}
+.leaderboard-actions{gap:12px}.toggle-button{font-size:9px;letter-spacing:.015em;text-transform:uppercase}
+.search-control{border-width:1px 1px 1px 3px;border-left-color:var(--green)}.search-control input{font-family:"Courier Prime",serif}.search-control button{text-transform:uppercase;font-size:9px}
 footer{background:var(--green);color:#E9E6DA;border:0;padding-top:25px;padding-bottom:25px}footer a,footer a:hover{color:#F4D9A5}footer span:first-child{font-family:"IBM Plex Mono",monospace}
-.season-disclaimer{background:var(--paper-white);border-top:1px solid var(--rule)}.methodology h2{font-family:"Barlow Condensed",sans-serif;font-size:32px}.methodology h3{font-family:"Barlow Condensed",sans-serif;font-size:21px}.methodology p,.methodology li{font-family:"Courier Prime",serif;font-size:15px}
+.season-disclaimer{background:var(--paper-white);border-top:1px solid var(--rule)}.methodology h2{font-size:32px}.methodology h3{font-size:21px}.methodology p,.methodology li{font-size:15px}
 .scorecard-shell{background:var(--paper)}.scorecard-header{border-bottom:1px solid var(--rule)}
 @media(max-width:1100px){.topbar{gap:12px}.brand strong{font-size:27px}.intro:after{top:30px;font-size:8px}}
 @media(max-width:680px){.topbar{padding:12px 18px}.brand-mark{width:34px;height:34px}.brand strong{font-size:25px}.brand small{font-size:6px;letter-spacing:.12em}.intro{min-height:0;padding:53px 0 35px}.intro:after{top:17px;font-size:7px}.intro h1{font-size:58px}.intro-copy{font-size:14px}.section-heading h2{font-size:30px}.award-card{min-height:220px;padding:22px 19px}.award-player h3{font-size:27px}.award-score{right:19px}footer{padding:22px 18px}}
