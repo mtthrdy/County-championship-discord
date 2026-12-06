@@ -1,0 +1,7530 @@
+[
+  {
+    "player_id": "f28ae037",
+    "player": "Aadi Sharma",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 58.32,
+      "runs": 125,
+      "average": 31.25,
+      "strike_rate": 86.80555555555556,
+      "team_run_share": 0.0884016973125884,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c57f5c4c",
+    "player": "AA Rao",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": 124,
+      "eligible": true,
+      "rating": 36.98,
+      "runs": 36,
+      "average": 18.0,
+      "strike_rate": 97.29729729729729,
+      "team_run_share": 0.0430622009569378,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 50,
+      "eligible": true,
+      "rating": 55.08,
+      "wickets": 7,
+      "average": 37.857142857142854,
+      "economy": 5.932835820895522,
+      "team_wicket_share": 0.14893617021276595,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "3e300c5b",
+    "player": "AB Johnson",
+    "team": "Gloucestershire",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 6.51,
+      "wickets": 0,
+      "average": null,
+      "economy": 7.428571428571429,
+      "team_wicket_share": 0.0,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "70b8fd28",
+    "player": "Adam Lyth",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": 117,
+      "eligible": true,
+      "rating": 42.5,
+      "runs": 124,
+      "average": 13.777777777777779,
+      "strike_rate": 67.3913043478261,
+      "team_run_share": 0.05896338563956253,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": 70,
+      "eligible": true,
+      "rating": 43.14,
+      "wickets": 3,
+      "average": 32.333333333333336,
+      "economy": 4.619047619047619,
+      "team_wicket_share": 0.04,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "1ab18b25",
+    "player": "AGH Orr",
+    "team": "Hampshire",
+    "batting": {
+      "rank": 76,
+      "eligible": true,
+      "rating": 61.83,
+      "runs": 221,
+      "average": 27.625,
+      "strike_rate": 79.49640287769785,
+      "team_run_share": 0.09739973556632878,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "693af62a",
+    "player": "AH Miller",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": 80,
+      "eligible": true,
+      "rating": 59.91,
+      "runs": 212,
+      "average": 26.5,
+      "strike_rate": 75.177304964539,
+      "team_run_share": 0.09769585253456221,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 82,
+      "eligible": true,
+      "rating": 23.75,
+      "wickets": 3,
+      "average": 96.66666666666667,
+      "economy": 5.958904109589041,
+      "team_wicket_share": 0.07692307692307693,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "fbd4f01f",
+    "player": "Ajaz Patel",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": 114,
+      "eligible": true,
+      "rating": 43.93,
+      "runs": 56,
+      "average": 18.666666666666668,
+      "strike_rate": 114.28571428571429,
+      "team_run_share": 0.04440919904837431,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 59,
+      "eligible": true,
+      "rating": 48.76,
+      "wickets": 8,
+      "average": 51.0,
+      "economy": 5.132075471698113,
+      "team_wicket_share": 0.11428571428571428,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "cdc3e595",
+    "player": "AJ Horton",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": 22,
+      "eligible": true,
+      "rating": 84.82,
+      "runs": 334,
+      "average": 41.75,
+      "strike_rate": 106.03174603174604,
+      "team_run_share": 0.1751442055584688,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "d70473e8",
+    "player": "AJ Neal",
+    "team": "Hampshire",
+    "batting": {
+      "rank": 29,
+      "eligible": true,
+      "rating": 82.87,
+      "runs": 276,
+      "average": 46.0,
+      "strike_rate": 139.3939393939394,
+      "team_run_share": 0.12163948876156898,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 80,
+      "eligible": true,
+      "rating": 28.3,
+      "wickets": 4,
+      "average": 102.25,
+      "economy": 5.381578947368421,
+      "team_wicket_share": 0.07017543859649122,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "29ede60b",
+    "player": "AL Davies",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": 90,
+      "eligible": true,
+      "rating": 55.95,
+      "runs": 172,
+      "average": 28.666666666666668,
+      "strike_rate": 77.47747747747748,
+      "team_run_share": 0.07744259342638452,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "bf26cd81",
+    "player": "AM Green",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": 151,
+      "eligible": true,
+      "rating": 1.59,
+      "runs": 0,
+      "average": 0.0,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 7,
+      "eligible": true,
+      "rating": 87.32,
+      "wickets": 18,
+      "average": 21.88888888888889,
+      "economy": 5.7101449275362315,
+      "team_wicket_share": 0.23684210526315788,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "33a6488e",
+    "player": "AM Vaughan",
+    "team": "Somerset",
+    "batting": {
+      "rank": 95,
+      "eligible": true,
+      "rating": 53.49,
+      "runs": 156,
+      "average": 19.5,
+      "strike_rate": 92.3076923076923,
+      "team_run_share": 0.07068418667874943,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 31,
+      "eligible": true,
+      "rating": 69.65,
+      "wickets": 10,
+      "average": 32.1,
+      "economy": 5.440677966101695,
+      "team_wicket_share": 0.1724137931034483,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "e142c599",
+    "player": "Anuj Dal",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": 121,
+      "eligible": true,
+      "rating": 39.56,
+      "runs": 69,
+      "average": 13.8,
+      "strike_rate": 93.24324324324324,
+      "team_run_share": 0.03833333333333333,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 36,
+      "eligible": true,
+      "rating": 66.68,
+      "wickets": 8,
+      "average": 31.125,
+      "economy": 4.433234421364985,
+      "team_wicket_share": 0.14035087719298245,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "d0bec581",
+    "player": "Arav Shetty",
+    "team": "Lancashire",
+    "batting": {
+      "rank": 70,
+      "eligible": true,
+      "rating": 66.92,
+      "runs": 140,
+      "average": 46.666666666666664,
+      "strike_rate": 99.29078014184397,
+      "team_run_share": 0.08318478906714201,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": 45,
+      "eligible": true,
+      "rating": 57.83,
+      "wickets": 11,
+      "average": 46.54545454545455,
+      "economy": 6.2439024390243905,
+      "team_wicket_share": 0.16417910447761194,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "12963b14",
+    "player": "ARG Thomas",
+    "team": "Surrey",
+    "batting": {
+      "rank": 27,
+      "eligible": true,
+      "rating": 83.13,
+      "runs": 350,
+      "average": 58.333333333333336,
+      "strike_rate": 83.93285371702638,
+      "team_run_share": 0.16025641025641027,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 79,
+      "eligible": true,
+      "rating": 28.91,
+      "wickets": 3,
+      "average": 55.666666666666664,
+      "economy": 5.0606060606060606,
+      "team_wicket_share": 0.06382978723404255,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "84d9c311",
+    "player": "Ashutosh Sharma",
+    "team": "Hampshire",
+    "batting": {
+      "rank": 131,
+      "eligible": true,
+      "rating": 29.33,
+      "runs": 56,
+      "average": 8.0,
+      "strike_rate": 77.77777777777777,
+      "team_run_share": 0.02857142857142857,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 6,
+      "eligible": true,
+      "rating": 90.26,
+      "wickets": 14,
+      "average": 15.928571428571429,
+      "economy": 5.575,
+      "team_wicket_share": 0.32558139534883723,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "095ceec4",
+    "player": "AS Sawant",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 52.47,
+      "runs": 84,
+      "average": 21.0,
+      "strike_rate": 110.52631578947368,
+      "team_run_share": 0.0713678844519966,
+      "appearances": 5,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "7d7233a9",
+    "player": "AW Gorvin",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": 116,
+      "eligible": true,
+      "rating": 42.82,
+      "runs": 86,
+      "average": 21.5,
+      "strike_rate": 72.26890756302521,
+      "team_run_share": 0.05439595192915876,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 76,
+      "eligible": true,
+      "rating": 32.73,
+      "wickets": 5,
+      "average": 70.8,
+      "economy": 6.051282051282051,
+      "team_wicket_share": 0.09090909090909091,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c5d1fba7",
+    "player": "A Zeb",
+    "team": "Essex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 57.48,
+      "runs": 48,
+      "average": 48.0,
+      "strike_rate": 85.71428571428571,
+      "team_run_share": 0.1188118811881188,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c9c0fe50",
+    "player": "AZ Lees",
+    "team": "Durham",
+    "batting": {
+      "rank": 52,
+      "eligible": true,
+      "rating": 74.21,
+      "runs": 311,
+      "average": 34.55555555555556,
+      "strike_rate": 87.85310734463278,
+      "team_run_share": 0.12688698490412076,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "b3544c5d",
+    "player": "BA Hutton",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": 150,
+      "eligible": true,
+      "rating": 4.22,
+      "runs": 1,
+      "average": 0.3333333333333333,
+      "strike_rate": 25.0,
+      "team_run_share": 0.001336898395721925,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 30,
+      "eligible": true,
+      "rating": 70.58,
+      "wickets": 10,
+      "average": 30.9,
+      "economy": 3.911392405063291,
+      "team_wicket_share": 0.13333333333333333,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "f1541912",
+    "player": "BA Mayes",
+    "team": "Hampshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 72.19,
+      "runs": 111,
+      "average": 55.5,
+      "strike_rate": 90.98360655737704,
+      "team_run_share": 0.16040462427745664,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "305c31f2",
+    "player": "BBA Geddes",
+    "team": "Middlesex",
+    "batting": {
+      "rank": 42,
+      "eligible": true,
+      "rating": 76.75,
+      "runs": 320,
+      "average": 35.55555555555556,
+      "strike_rate": 97.5609756097561,
+      "team_run_share": 0.12039127163280662,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "8af86756",
+    "player": "BC Brown",
+    "team": "Hampshire",
+    "batting": {
+      "rank": 94,
+      "eligible": true,
+      "rating": 53.94,
+      "runs": 141,
+      "average": 20.142857142857142,
+      "strike_rate": 94.63087248322148,
+      "team_run_share": 0.07193877551020408,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "4d748b6a",
+    "player": "BC Floros",
+    "team": "Surrey",
+    "batting": {
+      "rank": 125,
+      "eligible": true,
+      "rating": 36.16,
+      "runs": 43,
+      "average": 14.333333333333334,
+      "strike_rate": 95.55555555555556,
+      "team_run_share": 0.04068117313150426,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 34,
+      "eligible": true,
+      "rating": 68.25,
+      "wickets": 10,
+      "average": 36.3,
+      "economy": 6.6,
+      "team_wicket_share": 0.2631578947368421,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "8159d5fc",
+    "player": "BD Guest",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": 37,
+      "eligible": true,
+      "rating": 78.62,
+      "runs": 307,
+      "average": 43.857142857142854,
+      "strike_rate": 88.98550724637681,
+      "team_run_share": 0.1450165328294757,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "39e2c0fd",
+    "player": "Ben Allison",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": 72,
+      "eligible": true,
+      "rating": 64.87,
+      "runs": 92,
+      "average": 46.0,
+      "strike_rate": 148.38709677419354,
+      "team_run_share": 0.06220419202163624,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 41,
+      "eligible": true,
+      "rating": 61.91,
+      "wickets": 10,
+      "average": 39.6,
+      "economy": 6.107969151670951,
+      "team_wicket_share": 0.17543859649122806,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "1db6e336",
+    "player": "Ben McKinney",
+    "team": "Durham",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 77.54,
+      "runs": 162,
+      "average": 54.0,
+      "strike_rate": 97.0059880239521,
+      "team_run_share": 0.19828641370869032,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "e087956b",
+    "player": "Ben Stokes",
+    "team": "Durham",
+    "batting": {
+      "rank": 48,
+      "eligible": true,
+      "rating": 75.23,
+      "runs": 288,
+      "average": 41.142857142857146,
+      "strike_rate": 92.01277955271566,
+      "team_run_share": 0.1175030599755202,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 65,
+      "eligible": true,
+      "rating": 46.55,
+      "wickets": 7,
+      "average": 48.0,
+      "economy": 5.553719008264463,
+      "team_wicket_share": 0.12280701754385964,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "6e0a2209",
+    "player": "Beyers Swanepoel",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": 98,
+      "eligible": true,
+      "rating": 52.43,
+      "runs": 86,
+      "average": 21.5,
+      "strike_rate": 116.21621621621621,
+      "team_run_share": 0.05714285714285714,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 33,
+      "eligible": true,
+      "rating": 69.02,
+      "wickets": 9,
+      "average": 32.888888888888886,
+      "economy": 5.6923076923076925,
+      "team_wicket_share": 0.21428571428571427,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "34b37279",
+    "player": "BGF Green",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": 92,
+      "eligible": true,
+      "rating": 55.32,
+      "runs": 139,
+      "average": 23.166666666666668,
+      "strike_rate": 95.86206896551724,
+      "team_run_share": 0.06998992950654583,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 51,
+      "eligible": true,
+      "rating": 55.06,
+      "wickets": 8,
+      "average": 40.375,
+      "economy": 4.82089552238806,
+      "team_wicket_share": 0.10526315789473684,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "78f091ed",
+    "player": "BJ Church",
+    "team": "Somerset",
+    "batting": {
+      "rank": 111,
+      "eligible": true,
+      "rating": 45.55,
+      "runs": 105,
+      "average": 21.0,
+      "strike_rate": 82.03125,
+      "team_run_share": 0.047575894879927506,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "3644da6d",
+    "player": "BJ Dawkins",
+    "team": "Kent",
+    "batting": {
+      "rank": 130,
+      "eligible": true,
+      "rating": 29.39,
+      "runs": 67,
+      "average": 9.571428571428571,
+      "strike_rate": 46.85314685314685,
+      "team_run_share": 0.04036144578313253,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "0126ff20",
+    "player": "BJ Gibbon",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": 145,
+      "eligible": true,
+      "rating": 10.22,
+      "runs": 6,
+      "average": 3.0,
+      "strike_rate": 50.0,
+      "team_run_share": 0.007722007722007722,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 42,
+      "eligible": true,
+      "rating": 61.9,
+      "wickets": 9,
+      "average": 38.22222222222222,
+      "economy": 6.857142857142857,
+      "team_wicket_share": 0.21428571428571427,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "2a6d0fb2",
+    "player": "BJ Hatton-Lowe",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 17.16,
+      "runs": 8,
+      "average": 8.0,
+      "strike_rate": 80.0,
+      "team_run_share": 0.013888888888888888,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 28.87,
+      "wickets": 2,
+      "average": 50.0,
+      "economy": 6.122448979591836,
+      "team_wicket_share": 0.13333333333333333,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "a81cac82",
+    "player": "BJR Martindale",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": 53,
+      "eligible": true,
+      "rating": 74.21,
+      "runs": 336,
+      "average": 33.6,
+      "strike_rate": 83.16831683168317,
+      "team_run_share": 0.1282442748091603,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 85,
+      "eligible": true,
+      "rating": 16.43,
+      "wickets": 1,
+      "average": 73.0,
+      "economy": 5.918918918918919,
+      "team_wicket_share": 0.045454545454545456,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "9679838c",
+    "player": "BL D'Oliveira",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": 110,
+      "eligible": true,
+      "rating": 46.02,
+      "runs": 130,
+      "average": 18.571428571428573,
+      "strike_rate": 65.98984771573605,
+      "team_run_share": 0.06925945657964838,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 57,
+      "eligible": true,
+      "rating": 49.53,
+      "wickets": 2,
+      "average": 22.0,
+      "economy": 5.5,
+      "team_wicket_share": 0.125,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "3ebb940f",
+    "player": "BM Cliff",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": 132,
+      "eligible": true,
+      "rating": 29.15,
+      "runs": 24,
+      "average": 12.0,
+      "strike_rate": 96.0,
+      "team_run_share": 0.025423728813559324,
+      "appearances": 7,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": 4,
+      "eligible": true,
+      "rating": 92.54,
+      "wickets": 18,
+      "average": 17.055555555555557,
+      "economy": 5.4017595307917885,
+      "team_wicket_share": 0.2903225806451613,
+      "appearances": 7,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "a37b5c0a",
+    "player": "BO Coad",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": 134,
+      "eligible": true,
+      "rating": 25.84,
+      "runs": 15,
+      "average": 15.0,
+      "strike_rate": 83.33333333333333,
+      "team_run_share": 0.027624309392265192,
+      "appearances": 7,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": 1,
+      "eligible": true,
+      "rating": 95.25,
+      "wickets": 17,
+      "average": 15.352941176470589,
+      "economy": 4.078125,
+      "team_wicket_share": 0.27419354838709675,
+      "appearances": 7,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "c5f1d2a1",
+    "player": "BT Slater",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 65.84,
+      "runs": 77,
+      "average": 38.5,
+      "strike_rate": 110.0,
+      "team_run_share": 0.14206642066420663,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "3a3e7d82",
+    "player": "BW Aitchison",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": 127,
+      "eligible": true,
+      "rating": 31.52,
+      "runs": 30,
+      "average": 10.0,
+      "strike_rate": 100.0,
+      "team_run_share": 0.03260869565217391,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 13,
+      "eligible": true,
+      "rating": 81.6,
+      "wickets": 10,
+      "average": 26.0,
+      "economy": 4.7272727272727275,
+      "team_wicket_share": 0.23809523809523808,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "ed12fcd7",
+    "player": "BWM Mike",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 59.04,
+      "runs": 80,
+      "average": 40.0,
+      "strike_rate": 89.88764044943821,
+      "team_run_share": 0.10540184453227931,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 21.3,
+      "wickets": 1,
+      "average": 48.0,
+      "economy": 6.0,
+      "team_wicket_share": 0.05263157894736842,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "806c4e58",
+    "player": "Caleb Jewell",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 71.71,
+      "runs": 193,
+      "average": 48.25,
+      "strike_rate": 80.75313807531381,
+      "team_run_share": 0.13084745762711864,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "399b0b94",
+    "player": "Cameron Bancroft",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": 30,
+      "eligible": true,
+      "rating": 82.76,
+      "runs": 378,
+      "average": 54.0,
+      "strike_rate": 79.57894736842105,
+      "team_run_share": 0.17276051188299818,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "2d69f222",
+    "player": "CE Bennett",
+    "team": "Essex",
+    "batting": {
+      "rank": 139,
+      "eligible": true,
+      "rating": 21.69,
+      "runs": 30,
+      "average": 7.5,
+      "strike_rate": 62.5,
+      "team_run_share": 0.024154589371980676,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 47,
+      "eligible": true,
+      "rating": 55.46,
+      "wickets": 8,
+      "average": 40.75,
+      "economy": 6.653061224489796,
+      "team_wicket_share": 0.18181818181818182,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "aa1210d8",
+    "player": "CF Parkinson",
+    "team": "Durham",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 33.89,
+      "runs": 11,
+      "average": null,
+      "strike_rate": 110.0,
+      "team_run_share": 0.0514018691588785,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 43.1,
+      "wickets": 3,
+      "average": 38.666666666666664,
+      "economy": 4.35,
+      "team_wicket_share": 0.12,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "95a15317",
+    "player": "CG Benjamin",
+    "team": "Kent",
+    "batting": {
+      "rank": 62,
+      "eligible": true,
+      "rating": 69.98,
+      "runs": 201,
+      "average": 40.2,
+      "strike_rate": 92.62672811059907,
+      "team_run_share": 0.10457856399583768,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "5a74e559",
+    "player": "CJ White",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 1.69,
+      "runs": 0,
+      "average": null,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 5,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 69.5,
+      "wickets": 7,
+      "average": 25.857142857142858,
+      "economy": 4.193050193050193,
+      "team_wicket_share": 0.14893617021276595,
+      "appearances": 5,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "d3a625ec",
+    "player": "CM Barnard",
+    "team": "Lancashire",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 43.96,
+      "wickets": 4,
+      "average": 47.75,
+      "economy": 6.821428571428571,
+      "team_wicket_share": 0.23529411764705882,
+      "appearances": 3,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "413aa65b",
+    "player": "CM Falconer",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 50.67,
+      "runs": 31,
+      "average": 31.0,
+      "strike_rate": 96.875,
+      "team_run_share": 0.12156862745098039,
+      "appearances": 1,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "e734d090",
+    "player": "CN Ackermann",
+    "team": "Durham",
+    "batting": {
+      "rank": 45,
+      "eligible": true,
+      "rating": 76.46,
+      "runs": 296,
+      "average": 42.285714285714285,
+      "strike_rate": 91.35802469135803,
+      "team_run_share": 0.12076703386372908,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 62,
+      "eligible": true,
+      "rating": 47.72,
+      "wickets": 4,
+      "average": 35.0,
+      "economy": 4.666666666666667,
+      "team_wicket_share": 0.0975609756097561,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "c995d726",
+    "player": "Colin Ingram",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 25.56,
+      "runs": 26,
+      "average": 13.0,
+      "strike_rate": 53.06122448979592,
+      "team_run_share": 0.05394190871369295,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "fc218d8d",
+    "player": "CPH O'Riordan",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 21.05,
+      "runs": 6,
+      "average": 6.0,
+      "strike_rate": 50.0,
+      "team_run_share": 0.09090909090909091,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 19.77,
+      "wickets": 2,
+      "average": 71.5,
+      "economy": 8.845360824742269,
+      "team_wicket_share": 0.11764705882352941,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "ef65ab50",
+    "player": "CR Nicholls",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": 88,
+      "eligible": true,
+      "rating": 56.44,
+      "runs": 170,
+      "average": 24.285714285714285,
+      "strike_rate": 76.57657657657657,
+      "team_run_share": 0.10638297872340426,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "4444ed90",
+    "player": "C Taylor",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 18.45,
+      "runs": 11,
+      "average": 11.0,
+      "strike_rate": 61.111111111111114,
+      "team_run_share": 0.02546296296296296,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 20.53,
+      "wickets": 2,
+      "average": 80.0,
+      "economy": 6.114649681528663,
+      "team_wicket_share": 0.08695652173913043,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "7ffe4817",
+    "player": "C Tear",
+    "team": "Sussex",
+    "batting": {
+      "rank": 15,
+      "eligible": true,
+      "rating": 87.6,
+      "runs": 379,
+      "average": 47.375,
+      "strike_rate": 100.79787234042553,
+      "team_run_share": 0.1816003833253474,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "42ee1d76",
+    "player": "CWJ Allison",
+    "team": "Essex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 1.59,
+      "runs": 0,
+      "average": 0.0,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "d74ce089",
+    "player": "Daaryoush Ahmed",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": 73,
+      "eligible": true,
+      "rating": 64.79,
+      "runs": 159,
+      "average": 26.5,
+      "strike_rate": 119.54887218045113,
+      "team_run_share": 0.09320046893317702,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 35,
+      "eligible": true,
+      "rating": 68.13,
+      "wickets": 9,
+      "average": 30.555555555555557,
+      "economy": 5.769230769230769,
+      "team_wicket_share": 0.17307692307692307,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "03df7a25",
+    "player": "DA Douthwaite",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": 97,
+      "eligible": true,
+      "rating": 52.88,
+      "runs": 142,
+      "average": 20.285714285714285,
+      "strike_rate": 88.19875776397515,
+      "team_run_share": 0.07446250655479811,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 8,
+      "eligible": true,
+      "rating": 86.97,
+      "wickets": 17,
+      "average": 23.88235294117647,
+      "economy": 5.927007299270073,
+      "team_wicket_share": 0.3090909090909091,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "8f938a32",
+    "player": "Daniel Bell-Drummond",
+    "team": "Kent",
+    "batting": {
+      "rank": 16,
+      "eligible": true,
+      "rating": 87.12,
+      "runs": 415,
+      "average": 59.285714285714285,
+      "strike_rate": 84.17849898580121,
+      "team_run_share": 0.21592091571279917,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "208f22ea",
+    "player": "Daniel Worrall",
+    "team": "Surrey",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 7.83,
+      "runs": 2,
+      "average": 2.0,
+      "strike_rate": 50.0,
+      "team_run_share": 0.006993006993006993,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 23.22,
+      "wickets": 1,
+      "average": 68.0,
+      "economy": 4.0,
+      "team_wicket_share": 0.07142857142857142,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "876dbe2d",
+    "player": "Dan Mousley",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 68.5,
+      "runs": 82,
+      "average": 41.0,
+      "strike_rate": 110.8108108108108,
+      "team_run_share": 0.15355805243445692,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 11.67,
+      "wickets": 0,
+      "average": null,
+      "economy": 5.833333333333333,
+      "team_wicket_share": 0.0,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "a1b69936",
+    "player": "David Bedingham",
+    "team": "Durham",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 76.89,
+      "runs": 181,
+      "average": 45.25,
+      "strike_rate": 101.11731843575419,
+      "team_run_share": 0.17304015296367112,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "dbb15645",
+    "player": "DC Goodman",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 7.89,
+      "runs": 3,
+      "average": 1.5,
+      "strike_rate": 50.0,
+      "team_run_share": 0.0053285968028419185,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 20.77,
+      "wickets": 1,
+      "average": 75.0,
+      "economy": 5.0,
+      "team_wicket_share": 0.07692307692307693,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "5f031dc9",
+    "player": "DC Kelly",
+    "team": "Hampshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 30.0,
+      "runs": 15,
+      "average": 7.5,
+      "strike_rate": 187.5,
+      "team_run_share": 0.02384737678855326,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 5.09,
+      "wickets": 0,
+      "average": null,
+      "economy": 12.6,
+      "team_wicket_share": 0.0,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "b8e5ed34",
+    "player": "DH Lategan",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 73.54,
+      "runs": 186,
+      "average": 46.5,
+      "strike_rate": 82.66666666666667,
+      "team_run_share": 0.19096509240246407,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "457cab44",
+    "player": "D Ibrahim",
+    "team": "Sussex",
+    "batting": {
+      "rank": 100,
+      "eligible": true,
+      "rating": 51.79,
+      "runs": 146,
+      "average": 20.857142857142858,
+      "strike_rate": 79.34782608695652,
+      "team_run_share": 0.08323831242873432,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 86,
+      "eligible": true,
+      "rating": 16.27,
+      "wickets": 2,
+      "average": 76.5,
+      "economy": 8.052631578947368,
+      "team_wicket_share": 0.06896551724137931,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "219cc59e",
+    "player": "Dillon Pennington",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 38.81,
+      "runs": 23,
+      "average": 23.0,
+      "strike_rate": 109.52380952380952,
+      "team_run_share": 0.04129263913824058,
+      "appearances": 5,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 89.49,
+      "wickets": 12,
+      "average": 19.75,
+      "economy": 4.903448275862069,
+      "team_wicket_share": 0.3,
+      "appearances": 5,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "2413a688",
+    "player": "DJ Leech",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 51.66,
+      "runs": 67,
+      "average": 22.333333333333332,
+      "strike_rate": 109.8360655737705,
+      "team_run_share": 0.08302354399008674,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 52.52,
+      "wickets": 4,
+      "average": 37.5,
+      "economy": 5.027932960893855,
+      "team_wicket_share": 0.17391304347826086,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "ad46c747",
+    "player": "Dom Bess",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": 102,
+      "eligible": true,
+      "rating": 51.19,
+      "runs": 115,
+      "average": 23.0,
+      "strike_rate": 74.19354838709677,
+      "team_run_share": 0.09062253743104808,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": 67,
+      "eligible": true,
+      "rating": 44.53,
+      "wickets": 7,
+      "average": 52.714285714285715,
+      "economy": 4.855263157894737,
+      "team_wicket_share": 0.08536585365853659,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "97e434a6",
+    "player": "DP Sibley",
+    "team": "Surrey",
+    "batting": {
+      "rank": 24,
+      "eligible": true,
+      "rating": 83.74,
+      "runs": 421,
+      "average": 52.625,
+      "strike_rate": 76.68488160291439,
+      "team_run_share": 0.19276556776556777,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "a8e56914",
+    "player": "Duanne Olivier",
+    "team": "Durham",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 22.73,
+      "wickets": 1,
+      "average": 50.0,
+      "economy": 5.555555555555555,
+      "team_wicket_share": 0.07142857142857142,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "28d6c44d",
+    "player": "Eathan Bosch",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 55.12,
+      "runs": 33,
+      "average": 33.0,
+      "strike_rate": 330.0,
+      "team_run_share": 0.09322033898305085,
+      "appearances": 1,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 16.12,
+      "wickets": 0,
+      "average": null,
+      "economy": 5.0,
+      "team_wicket_share": 0.0,
+      "appearances": 1,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "a510bdd3",
+    "player": "Ed Barnard",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 82.0,
+      "runs": 140,
+      "average": 140.0,
+      "strike_rate": 107.6923076923077,
+      "team_run_share": 0.41055718475073316,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 20.19,
+      "wickets": 1,
+      "average": 56.0,
+      "economy": 6.222222222222222,
+      "team_wicket_share": 0.1111111111111111,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "52912da9",
+    "player": "Eddie Jack",
+    "team": "Hampshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 45.18,
+      "runs": 39,
+      "average": 19.5,
+      "strike_rate": 150.0,
+      "team_run_share": 0.06037151702786378,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 79.77,
+      "wickets": 6,
+      "average": 14.833333333333334,
+      "economy": 4.944444444444445,
+      "team_wicket_share": 0.3157894736842105,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "9e1b7792",
+    "player": "EJ Byrom",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": 75,
+      "eligible": true,
+      "rating": 63.76,
+      "runs": 217,
+      "average": 27.125,
+      "strike_rate": 83.14176245210729,
+      "team_run_share": 0.11379129522810698,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "82585454",
+    "player": "Ekansh Singh",
+    "team": "Kent",
+    "batting": {
+      "rank": 69,
+      "eligible": true,
+      "rating": 67.42,
+      "runs": 186,
+      "average": 31.0,
+      "strike_rate": 103.91061452513966,
+      "team_run_share": 0.11204819277108434,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 21,
+      "eligible": true,
+      "rating": 77.05,
+      "wickets": 12,
+      "average": 26.583333333333332,
+      "economy": 5.8,
+      "team_wicket_share": 0.19047619047619047,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "aa710a58",
+    "player": "Emilio Gay",
+    "team": "Durham",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 70.91,
+      "runs": 159,
+      "average": 53.0,
+      "strike_rate": 91.37931034482759,
+      "team_run_share": 0.11381531853972798,
+      "appearances": 5,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "948beb1f",
+    "player": "ER Bamber",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": 105,
+      "eligible": true,
+      "rating": 49.84,
+      "runs": 109,
+      "average": 18.166666666666668,
+      "strike_rate": 93.16239316239316,
+      "team_run_share": 0.06799750467872738,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 46,
+      "eligible": true,
+      "rating": 57.57,
+      "wickets": 8,
+      "average": 41.0,
+      "economy": 4.555555555555555,
+      "team_wicket_share": 0.13793103448275862,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "adaf51be",
+    "player": "EWO Middleton",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 16.75,
+      "runs": 13,
+      "average": 13.0,
+      "strike_rate": 48.148148148148145,
+      "team_run_share": 0.011484098939929329,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 49.04,
+      "wickets": 5,
+      "average": 41.6,
+      "economy": 5.621621621621622,
+      "team_wicket_share": 0.16666666666666666,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "26f1d66c",
+    "player": "Farhan Ahmed",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": 129,
+      "eligible": true,
+      "rating": 30.29,
+      "runs": 56,
+      "average": 11.2,
+      "strike_rate": 73.6842105263158,
+      "team_run_share": 0.031093836757357024,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 58,
+      "eligible": true,
+      "rating": 48.85,
+      "wickets": 9,
+      "average": 54.111111111111114,
+      "economy": 5.351648351648351,
+      "team_wicket_share": 0.1125,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "dcb488c7",
+    "player": "FFW Price",
+    "team": "Sussex",
+    "batting": {
+      "rank": 96,
+      "eligible": true,
+      "rating": 53.24,
+      "runs": 85,
+      "average": 21.25,
+      "strike_rate": 110.3896103896104,
+      "team_run_share": 0.07378472222222222,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 64,
+      "eligible": true,
+      "rating": 46.78,
+      "wickets": 7,
+      "average": 52.142857142857146,
+      "economy": 7.604166666666667,
+      "team_wicket_share": 0.1891891891891892,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "1e0d4dcb",
+    "player": "FJ Bean",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": 107,
+      "eligible": true,
+      "rating": 47.61,
+      "runs": 97,
+      "average": 24.25,
+      "strike_rate": 80.83333333333333,
+      "team_run_share": 0.06258064516129032,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "932d3cc9",
+    "player": "FJ Hudson-Prentice",
+    "team": "Sussex",
+    "batting": {
+      "rank": 28,
+      "eligible": true,
+      "rating": 82.95,
+      "runs": 230,
+      "average": 46.0,
+      "strike_rate": 136.9047619047619,
+      "team_run_share": 0.14215080346106304,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 32,
+      "eligible": true,
+      "rating": 69.2,
+      "wickets": 8,
+      "average": 31.25,
+      "economy": 6.048387096774194,
+      "team_wicket_share": 0.25,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "1d48795b",
+    "player": "F Singh",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": 126,
+      "eligible": true,
+      "rating": 33.7,
+      "runs": 32,
+      "average": 8.0,
+      "strike_rate": 133.33333333333334,
+      "team_run_share": 0.02327272727272727,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 16,
+      "eligible": true,
+      "rating": 80.87,
+      "wickets": 15,
+      "average": 26.866666666666667,
+      "economy": 6.168367346938775,
+      "team_wicket_share": 0.2459016393442623,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "8492a4de",
+    "player": "FS Middleton",
+    "team": "Hampshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 38.36,
+      "runs": 70,
+      "average": 17.5,
+      "strike_rate": 63.06306306306306,
+      "team_run_share": 0.06554307116104868,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "819ae1ad",
+    "player": "FS Organ",
+    "team": "Hampshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 38.09,
+      "runs": 25,
+      "average": 25.0,
+      "strike_rate": 96.15384615384616,
+      "team_run_share": 0.04504504504504504,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 20.84,
+      "wickets": 1,
+      "average": 120.0,
+      "economy": 6.666666666666667,
+      "team_wicket_share": 0.16666666666666666,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "353de846",
+    "player": "FW McCann",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": 47,
+      "eligible": true,
+      "rating": 75.46,
+      "runs": 368,
+      "average": 36.8,
+      "strike_rate": 77.47368421052632,
+      "team_run_share": 0.14045801526717558,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 66,
+      "eligible": true,
+      "rating": 45.28,
+      "wickets": 4,
+      "average": 36.25,
+      "economy": 4.833333333333333,
+      "team_wicket_share": 0.07272727272727272,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "e2caec46",
+    "player": "GA Bartlett",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": 8,
+      "eligible": true,
+      "rating": 90.19,
+      "runs": 408,
+      "average": 58.285714285714285,
+      "strike_rate": 101.49253731343283,
+      "team_run_share": 0.1880184331797235,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "214f6461",
+    "player": "GCH Hill",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": 44,
+      "eligible": true,
+      "rating": 76.5,
+      "runs": 199,
+      "average": 49.75,
+      "strike_rate": 107.56756756756756,
+      "team_run_share": 0.11173498034811903,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": 9,
+      "eligible": true,
+      "rating": 85.94,
+      "wickets": 15,
+      "average": 22.4,
+      "economy": 4.5303370786516854,
+      "team_wicket_share": 0.18292682926829268,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "4fd09cfc",
+    "player": "G Clark",
+    "team": "Durham",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 65.54,
+      "runs": 172,
+      "average": 34.4,
+      "strike_rate": 82.6923076923077,
+      "team_run_share": 0.12731310140636565,
+      "appearances": 5,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "23dee937",
+    "player": "George Balderson",
+    "team": "Lancashire",
+    "batting": {
+      "rank": 85,
+      "eligible": true,
+      "rating": 58.02,
+      "runs": 70,
+      "average": 35.0,
+      "strike_rate": 112.90322580645162,
+      "team_run_share": 0.07291666666666667,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": 20,
+      "eligible": true,
+      "rating": 77.73,
+      "wickets": 15,
+      "average": 31.466666666666665,
+      "economy": 5.721212121212122,
+      "team_wicket_share": 0.22388059701492538,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "bb7ee274",
+    "player": "GHL O'Connor",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 5.07,
+      "runs": 1,
+      "average": null,
+      "strike_rate": 20.0,
+      "team_run_share": 0.003436426116838488,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 31.65,
+      "wickets": 2,
+      "average": 47.0,
+      "economy": 5.529411764705882,
+      "team_wicket_share": 0.125,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "7081848a",
+    "player": "GH Roderick",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 34.97,
+      "runs": 65,
+      "average": 16.25,
+      "strike_rate": 58.55855855855856,
+      "team_run_share": 0.05229283990345937,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "be869ccf",
+    "player": "GHS Garton",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": 61,
+      "eligible": true,
+      "rating": 70.11,
+      "runs": 210,
+      "average": 30.0,
+      "strike_rate": 109.94764397905759,
+      "team_run_share": 0.10802469135802469,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "ac688e55",
+    "player": "Grant Roelofsen",
+    "team": "Essex",
+    "batting": {
+      "rank": 103,
+      "eligible": true,
+      "rating": 50.56,
+      "runs": 129,
+      "average": 16.125,
+      "strike_rate": 98.47328244274809,
+      "team_run_share": 0.058877225011410315,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "a77472dc",
+    "player": "Grant Stewart",
+    "team": "Kent",
+    "batting": {
+      "rank": 83,
+      "eligible": true,
+      "rating": 59.09,
+      "runs": 111,
+      "average": 27.75,
+      "strike_rate": 107.76699029126213,
+      "team_run_share": 0.07894736842105263,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 38,
+      "eligible": true,
+      "rating": 63.14,
+      "wickets": 10,
+      "average": 38.3,
+      "economy": 5.618581907090465,
+      "team_wicket_share": 0.15873015873015872,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "9a089b15",
+    "player": "GS Drissell",
+    "team": "Durham",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 12.35,
+      "runs": 9,
+      "average": 4.5,
+      "strike_rate": 47.36842105263158,
+      "team_run_share": 0.019230769230769232,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 27.05,
+      "wickets": 2,
+      "average": 61.0,
+      "economy": 4.518518518518518,
+      "team_wicket_share": 0.07407407407407407,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "f2e28b0c",
+    "player": "GW Thomas",
+    "team": "Sussex",
+    "batting": {
+      "rank": 93,
+      "eligible": true,
+      "rating": 54.24,
+      "runs": 156,
+      "average": 22.285714285714285,
+      "strike_rate": 81.67539267015707,
+      "team_run_share": 0.08547945205479453,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "1917d713",
+    "player": "Hamza Shaikh",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": 14,
+      "eligible": true,
+      "rating": 87.95,
+      "runs": 510,
+      "average": 72.85714285714286,
+      "strike_rate": 80.69620253164557,
+      "team_run_share": 0.21482729570345407,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "fdd5ba1e",
+    "player": "Harry Singh",
+    "team": "Lancashire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 47.61,
+      "runs": 78,
+      "average": 15.6,
+      "strike_rate": 116.41791044776119,
+      "team_run_share": 0.05220883534136546,
+      "appearances": 5,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 24.13,
+      "wickets": 3,
+      "average": 64.33333333333333,
+      "economy": 6.655172413793103,
+      "team_wicket_share": 0.08823529411764706,
+      "appearances": 5,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "fe0c5457",
+    "player": "Haseeb Hameed",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": 40,
+      "eligible": true,
+      "rating": 77.0,
+      "runs": 358,
+      "average": 35.8,
+      "strike_rate": 86.0576923076923,
+      "team_run_share": 0.1366412213740458,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "aae2eb6c",
+    "player": "HC Darley",
+    "team": "Worcestershire",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 25.79,
+      "wickets": 1,
+      "average": 51.0,
+      "economy": 5.1,
+      "team_wicket_share": 0.1,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "b3c19360",
+    "player": "HE Hurle",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 28.74,
+      "runs": 50,
+      "average": 10.0,
+      "strike_rate": 61.72839506172839,
+      "team_run_share": 0.043706293706293704,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "27fc5808",
+    "player": "Henry Crocombe",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 6.19,
+      "runs": 2,
+      "average": 1.0,
+      "strike_rate": 33.333333333333336,
+      "team_run_share": 0.00425531914893617,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 68.84,
+      "wickets": 4,
+      "average": 25.0,
+      "economy": 5.0,
+      "team_wicket_share": 0.3333333333333333,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "443b47a6",
+    "player": "HG Duke",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 62.72,
+      "runs": 55,
+      "average": 55.0,
+      "strike_rate": 79.71014492753623,
+      "team_run_share": 0.23809523809523808,
+      "appearances": 1,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "443b47a6",
+    "player": "HG Duke",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 15.99,
+      "runs": 7,
+      "average": 7.0,
+      "strike_rate": 63.63636363636363,
+      "team_run_share": 0.025925925925925925,
+      "appearances": 1,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "ff014c34",
+    "player": "HG Munsey",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 73.57,
+      "runs": 207,
+      "average": 41.4,
+      "strike_rate": 84.14634146341463,
+      "team_run_share": 0.16626506024096385,
+      "appearances": 5,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "e17d56d1",
+    "player": "HJ Cullen",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": 32,
+      "eligible": true,
+      "rating": 82.42,
+      "runs": 351,
+      "average": 43.875,
+      "strike_rate": 90.69767441860465,
+      "team_run_share": 0.1635601118359739,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "2085e1fa",
+    "player": "HJH Brookes",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 42.96,
+      "runs": 28,
+      "average": 28.0,
+      "strike_rate": 164.7058823529412,
+      "team_run_share": 0.023769100169779286,
+      "appearances": 6,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 65.62,
+      "wickets": 7,
+      "average": 30.285714285714285,
+      "economy": 5.088,
+      "team_wicket_share": 0.16279069767441862,
+      "appearances": 6,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "88a32fa2",
+    "player": "HM Khan",
+    "team": "Surrey",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 27.11,
+      "runs": 14,
+      "average": 14.0,
+      "strike_rate": 63.63636363636363,
+      "team_run_share": 0.07777777777777778,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 27.77,
+      "wickets": 2,
+      "average": 42.5,
+      "economy": 7.7272727272727275,
+      "team_wicket_share": 0.11764705882352941,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "0a7c6649",
+    "player": "HRC Came",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": 43,
+      "eligible": true,
+      "rating": 76.57,
+      "runs": 316,
+      "average": 39.5,
+      "strike_rate": 84.26666666666667,
+      "team_run_share": 0.14926783183750592,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "2f05a539",
+    "player": "H Wallace",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 40.24,
+      "runs": 56,
+      "average": 18.666666666666668,
+      "strike_rate": 81.15942028985508,
+      "team_run_share": 0.07339449541284404,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "68c486cb",
+    "player": "HW Petrie",
+    "team": "Hampshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 5.7,
+      "runs": 1,
+      "average": 1.0,
+      "strike_rate": 50.0,
+      "team_run_share": 0.00234192037470726,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 36.66,
+      "wickets": 3,
+      "average": 43.333333333333336,
+      "economy": 5.909090909090909,
+      "team_wicket_share": 0.13636363636363635,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "6b16f8ba",
+    "player": "HZ Finch",
+    "team": "Kent",
+    "batting": {
+      "rank": 49,
+      "eligible": true,
+      "rating": 75.04,
+      "runs": 304,
+      "average": 38.0,
+      "strike_rate": 81.28342245989305,
+      "team_run_share": 0.15816857440166493,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "4167f30b",
+    "player": "Ian Holland",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": 77,
+      "eligible": true,
+      "rating": 61.39,
+      "runs": 193,
+      "average": 27.571428571428573,
+      "strike_rate": 87.33031674208145,
+      "team_run_share": 0.09301204819277109,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 5,
+      "eligible": true,
+      "rating": 90.95,
+      "wickets": 18,
+      "average": 21.22222222222222,
+      "economy": 5.12751677852349,
+      "team_wicket_share": 0.2535211267605634,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "a6490723",
+    "player": "IJ Bepey",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 10.99,
+      "runs": 4,
+      "average": 4.0,
+      "strike_rate": 57.142857142857146,
+      "team_run_share": 0.014814814814814815,
+      "appearances": 1,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 62.86,
+      "wickets": 3,
+      "average": 21.333333333333332,
+      "economy": 6.4,
+      "team_wicket_share": 0.42857142857142855,
+      "appearances": 1,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "2c1a21f0",
+    "player": "Isaac Mohammed",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 39.57,
+      "runs": 71,
+      "average": 17.75,
+      "strike_rate": 76.34408602150538,
+      "team_run_share": 0.060580204778156996,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "58be5e46",
+    "player": "JA Chohan",
+    "team": "Yorkshire",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 44.14,
+      "wickets": 3,
+      "average": 35.0,
+      "economy": 6.5625,
+      "team_wicket_share": 0.16666666666666666,
+      "appearances": 2,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "35c08a29",
+    "player": "Jack Blatherwick",
+    "team": "Lancashire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 63.61,
+      "runs": 104,
+      "average": 34.666666666666664,
+      "strike_rate": 146.4788732394366,
+      "team_run_share": 0.07217210270645386,
+      "appearances": 6,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 72.71,
+      "wickets": 11,
+      "average": 27.818181818181817,
+      "economy": 7.256916996047431,
+      "team_wicket_share": 0.22,
+      "appearances": 6,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "fe4ebca0",
+    "player": "Jack Haynes",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 81.91,
+      "runs": 123,
+      "average": 123.0,
+      "strike_rate": 118.26923076923077,
+      "team_run_share": 0.22082585278276481,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "3987e390",
+    "player": "Jack Leach",
+    "team": "Somerset",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 14.28,
+      "runs": 13,
+      "average": 4.333333333333333,
+      "strike_rate": 56.52173913043478,
+      "team_run_share": 0.016029593094944512,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 45.38,
+      "wickets": 3,
+      "average": 36.333333333333336,
+      "economy": 5.637931034482759,
+      "team_wicket_share": 0.15789473684210525,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "3d0ed2f9",
+    "player": "Jacob Ball",
+    "team": "Somerset",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 30.53,
+      "runs": 20,
+      "average": 10.0,
+      "strike_rate": 125.0,
+      "team_run_share": 0.021367521367521368,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 75.37,
+      "wickets": 7,
+      "average": 22.428571428571427,
+      "economy": 4.485714285714286,
+      "team_wicket_share": 0.2,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c96a215f",
+    "player": "Jake Lehmann",
+    "team": "Hampshire",
+    "batting": {
+      "rank": 35,
+      "eligible": true,
+      "rating": 79.71,
+      "runs": 347,
+      "average": 43.375,
+      "strike_rate": 84.22330097087378,
+      "team_run_share": 0.15293080652269722,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "f2ab7a69",
+    "player": "JA Leaning",
+    "team": "Sussex",
+    "batting": {
+      "rank": 64,
+      "eligible": true,
+      "rating": 69.61,
+      "runs": 250,
+      "average": 35.714285714285715,
+      "strike_rate": 80.64516129032258,
+      "team_run_share": 0.11978917105893627,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 89,
+      "eligible": true,
+      "rating": 11.22,
+      "wickets": 1,
+      "average": 103.0,
+      "economy": 6.866666666666666,
+      "team_wicket_share": 0.029411764705882353,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "5bfdc77a",
+    "player": "James Bracey",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": 25,
+      "eligible": true,
+      "rating": 83.33,
+      "runs": 325,
+      "average": 40.625,
+      "strike_rate": 110.92150170648465,
+      "team_run_share": 0.14853747714808044,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "5c86c3c2",
+    "player": "James Taylor",
+    "team": "Surrey",
+    "batting": {
+      "rank": 119,
+      "eligible": true,
+      "rating": 40.34,
+      "runs": 33,
+      "average": null,
+      "strike_rate": 122.22222222222223,
+      "team_run_share": 0.02481203007518797,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 55,
+      "eligible": true,
+      "rating": 52.08,
+      "wickets": 8,
+      "average": 50.75,
+      "economy": 5.523809523809524,
+      "team_wicket_share": 0.15384615384615385,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "a1930dbc",
+    "player": "JA Nelson",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 60.3,
+      "runs": 100,
+      "average": 33.333333333333336,
+      "strike_rate": 105.26315789473684,
+      "team_run_share": 0.08396305625524769,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 6.44,
+      "wickets": 0,
+      "average": null,
+      "economy": 7.5,
+      "team_wicket_share": 0.0,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "67b29de3",
+    "player": "JA Pocklington",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 30.5,
+      "runs": 31,
+      "average": 15.5,
+      "strike_rate": 67.3913043478261,
+      "team_run_share": 0.05719557195571956,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 91.86,
+      "wickets": 10,
+      "average": 10.8,
+      "economy": 4.32,
+      "team_wicket_share": 0.35714285714285715,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "5b6d248a",
+    "player": "JA Porter",
+    "team": "Essex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 1.59,
+      "runs": 0,
+      "average": 0.0,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 51.42,
+      "wickets": 5,
+      "average": 39.6,
+      "economy": 4.829268292682927,
+      "team_wicket_share": 0.14285714285714285,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "f05fe9b1",
+    "player": "JA Simpson",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 63.4,
+      "runs": 100,
+      "average": 33.333333333333336,
+      "strike_rate": 109.89010989010988,
+      "team_run_share": 0.10787486515641856,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "d1c36f5c",
+    "player": "Jason Roy",
+    "team": "Surrey",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 9.41,
+      "runs": 2,
+      "average": 2.0,
+      "strike_rate": 66.66666666666667,
+      "team_run_share": 0.006711409395973154,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "793977d8",
+    "player": "JA Tattersall",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 34.09,
+      "runs": 61,
+      "average": 12.2,
+      "strike_rate": 78.2051282051282,
+      "team_run_share": 0.047104247104247106,
+      "appearances": 5,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "1d2f290a",
+    "player": "JA Thompson",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 31.03,
+      "runs": 6,
+      "average": null,
+      "strike_rate": 600.0,
+      "team_run_share": 0.021660649819494584,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 70.43,
+      "wickets": 3,
+      "average": 15.666666666666666,
+      "economy": 4.7,
+      "team_wicket_share": 0.3333333333333333,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "dd6e32da",
+    "player": "JB Cracknell",
+    "team": "Middlesex",
+    "batting": {
+      "rank": 21,
+      "eligible": true,
+      "rating": 84.95,
+      "runs": 335,
+      "average": 47.857142857142854,
+      "strike_rate": 105.6782334384858,
+      "team_run_share": 0.1419491525423729,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "3385b875",
+    "player": "J Blake",
+    "team": "Surrey",
+    "batting": {
+      "rank": 26,
+      "eligible": true,
+      "rating": 83.25,
+      "runs": 286,
+      "average": 47.666666666666664,
+      "strike_rate": 114.85943775100401,
+      "team_run_share": 0.13095238095238096,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "e5218454",
+    "player": "JB Lintott",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 62.67,
+      "runs": 89,
+      "average": 44.5,
+      "strike_rate": 86.40776699029126,
+      "team_run_share": 0.11756935270805813,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 79.23,
+      "wickets": 12,
+      "average": 25.916666666666668,
+      "economy": 6.617021276595745,
+      "team_wicket_share": 0.2857142857142857,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "39f5fc80",
+    "player": "JDC Johnson",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 30.64,
+      "runs": 40,
+      "average": 13.333333333333334,
+      "strike_rate": 66.66666666666667,
+      "team_run_share": 0.055632823365785816,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "0d61d8f0",
+    "player": "JD Libby",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": 2,
+      "eligible": true,
+      "rating": 92.46,
+      "runs": 517,
+      "average": 86.16666666666667,
+      "strike_rate": 92.98561151079137,
+      "team_run_share": 0.24091332712022367,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "00cada13",
+    "player": "JDM Evison",
+    "team": "Kent",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 32.41,
+      "runs": 41,
+      "average": 13.666666666666666,
+      "strike_rate": 66.12903225806451,
+      "team_run_share": 0.06754530477759473,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 21.86,
+      "wickets": 2,
+      "average": 103.0,
+      "economy": 4.904761904761905,
+      "team_wicket_share": 0.058823529411764705,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "bdd4bc21",
+    "player": "JF Thomas",
+    "team": "Somerset",
+    "batting": {
+      "rank": 17,
+      "eligible": true,
+      "rating": 87.01,
+      "runs": 331,
+      "average": 47.285714285714285,
+      "strike_rate": 116.54929577464789,
+      "team_run_share": 0.14997734481196193,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 93,
+      "eligible": true,
+      "rating": 9.05,
+      "wickets": 0,
+      "average": null,
+      "economy": 6.416666666666667,
+      "team_wicket_share": 0.0,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "d3868bd0",
+    "player": "JH Davey",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 39.39,
+      "runs": 17,
+      "average": null,
+      "strike_rate": 212.5,
+      "team_run_share": 0.04696132596685083,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 50.12,
+      "wickets": 3,
+      "average": 37.666666666666664,
+      "economy": 5.65,
+      "team_wicket_share": 0.23076923076923078,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "a6348c85",
+    "player": "JHJ Garlick",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 29.28,
+      "runs": 12,
+      "average": 12.0,
+      "strike_rate": 120.0,
+      "team_run_share": 0.020202020202020204,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 31.39,
+      "wickets": 2,
+      "average": 49.0,
+      "economy": 7.2592592592592595,
+      "team_wicket_share": 0.18181818181818182,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "1cc0a83d",
+    "player": "J Hull",
+    "team": "Leicestershire",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 7.0,
+      "wickets": 0,
+      "average": null,
+      "economy": 7.0,
+      "team_wicket_share": 0.0,
+      "appearances": 1,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "42a5c1c7",
+    "player": "JH Wharton",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": 39,
+      "eligible": true,
+      "rating": 77.94,
+      "runs": 317,
+      "average": 52.833333333333336,
+      "strike_rate": 65.09240246406571,
+      "team_run_share": 0.1729405346426623,
+      "appearances": 8,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "473b7fff",
+    "player": "JI Hope-Bell",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": 36,
+      "eligible": true,
+      "rating": 79.21,
+      "runs": 293,
+      "average": 41.857142857142854,
+      "strike_rate": 93.91025641025641,
+      "team_run_share": 0.15364446775039328,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 77,
+      "eligible": true,
+      "rating": 32.64,
+      "wickets": 3,
+      "average": 42.333333333333336,
+      "economy": 6.35,
+      "team_wicket_share": 0.10344827586206896,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "fd96de7c",
+    "player": "JJ Bohannon",
+    "team": "Lancashire",
+    "batting": {
+      "rank": 68,
+      "eligible": true,
+      "rating": 68.34,
+      "runs": 304,
+      "average": 33.77777777777778,
+      "strike_rate": 71.36150234741784,
+      "team_run_share": 0.11674347158218126,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": 87,
+      "eligible": true,
+      "rating": 14.71,
+      "wickets": 0,
+      "average": null,
+      "economy": 5.333333333333333,
+      "team_wicket_share": 0.0,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "344c6d55",
+    "player": "JJ Carson",
+    "team": "Sussex",
+    "batting": {
+      "rank": 31,
+      "eligible": true,
+      "rating": 82.43,
+      "runs": 265,
+      "average": 44.166666666666664,
+      "strike_rate": 114.71861471861472,
+      "team_run_share": 0.14520547945205478,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 81,
+      "eligible": true,
+      "rating": 26.83,
+      "wickets": 4,
+      "average": 99.25,
+      "economy": 6.203125,
+      "team_wicket_share": 0.08695652173913043,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "a6581d15",
+    "player": "JK Denly",
+    "team": "Kent",
+    "batting": {
+      "rank": 101,
+      "eligible": true,
+      "rating": 51.78,
+      "runs": 114,
+      "average": 19.0,
+      "strike_rate": 88.37209302325581,
+      "team_run_share": 0.0867579908675799,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 49,
+      "eligible": true,
+      "rating": 55.18,
+      "wickets": 7,
+      "average": 32.57142857142857,
+      "economy": 6.162162162162162,
+      "team_wicket_share": 0.12962962962962962,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "dda5aae5",
+    "player": "JK Fuller",
+    "team": "Hampshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 63.04,
+      "runs": 76,
+      "average": 38.0,
+      "strike_rate": 149.01960784313727,
+      "team_run_share": 0.08735632183908046,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 50.55,
+      "wickets": 4,
+      "average": 38.0,
+      "economy": 6.333333333333333,
+      "team_wicket_share": 0.2222222222222222,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "0c015489",
+    "player": "JM Connell",
+    "team": "Somerset",
+    "batting": {
+      "rank": 109,
+      "eligible": true,
+      "rating": 46.6,
+      "runs": 119,
+      "average": 14.875,
+      "strike_rate": 90.15151515151516,
+      "team_run_share": 0.053919347530584506,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "8cbcff3b",
+    "player": "JM De Caires",
+    "team": "Middlesex",
+    "batting": {
+      "rank": 33,
+      "eligible": true,
+      "rating": 82.14,
+      "runs": 406,
+      "average": 45.111111111111114,
+      "strike_rate": 85.29411764705883,
+      "team_run_share": 0.1527464258841234,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 25,
+      "eligible": true,
+      "rating": 73.93,
+      "wickets": 6,
+      "average": 15.333333333333334,
+      "economy": 4.842105263157895,
+      "team_wicket_share": 0.18181818181818182,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "fe1e8fe9",
+    "player": "J Minto",
+    "team": "Durham",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 50.94,
+      "runs": 45,
+      "average": null,
+      "strike_rate": 136.36363636363637,
+      "team_run_share": 0.07131537242472266,
+      "appearances": 6,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 61.68,
+      "wickets": 9,
+      "average": 35.888888888888886,
+      "economy": 7.021739130434782,
+      "team_wicket_share": 0.1875,
+      "appearances": 6,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "e24cf4d5",
+    "player": "J Moores",
+    "team": "Lancashire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 83.25,
+      "runs": 193,
+      "average": 64.33333333333333,
+      "strike_rate": 127.81456953642385,
+      "team_run_share": 0.14880493446414803,
+      "appearances": 5,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "aed5be04",
+    "player": "JMR Taylor",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": 81,
+      "eligible": true,
+      "rating": 59.77,
+      "runs": 162,
+      "average": 27.0,
+      "strike_rate": 88.52459016393442,
+      "team_run_share": 0.10144020037570445,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 71,
+      "eligible": true,
+      "rating": 41.7,
+      "wickets": 4,
+      "average": 37.25,
+      "economy": 6.7727272727272725,
+      "team_wicket_share": 0.125,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "601398f9",
+    "player": "JM Theedom",
+    "team": "Somerset",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 40.53,
+      "runs": 25,
+      "average": 25.0,
+      "strike_rate": 119.04761904761905,
+      "team_run_share": 0.02720348204570185,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 69.67,
+      "wickets": 7,
+      "average": 25.714285714285715,
+      "economy": 7.9411764705882355,
+      "team_wicket_share": 0.3181818181818182,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "bdadf7da",
+    "player": "Joe Denly",
+    "team": "Kent",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 40.59,
+      "runs": 20,
+      "average": 20.0,
+      "strike_rate": 125.0,
+      "team_run_share": 0.06369426751592357,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 54.3,
+      "wickets": 2,
+      "average": 21.0,
+      "economy": 7.0,
+      "team_wicket_share": 0.2222222222222222,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "b8529e99",
+    "player": "JPH Hayes",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": 149,
+      "eligible": true,
+      "rating": 5.03,
+      "runs": 1,
+      "average": null,
+      "strike_rate": 25.0,
+      "team_run_share": 0.002136752136752137,
+      "appearances": 8,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 27,
+      "eligible": true,
+      "rating": 72.97,
+      "wickets": 12,
+      "average": 28.166666666666668,
+      "economy": 6.479233226837061,
+      "team_wicket_share": 0.18461538461538463,
+      "appearances": 8,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "80e44dc5",
+    "player": "JP McIlroy",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 1.59,
+      "runs": 0,
+      "average": 0.0,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 40.6,
+      "wickets": 2,
+      "average": 38.5,
+      "economy": 3.9152542372881354,
+      "team_wicket_share": 0.125,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "7a8a0237",
+    "player": "JP Morley",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": 140,
+      "eligible": true,
+      "rating": 19.87,
+      "runs": 21,
+      "average": 10.5,
+      "strike_rate": 56.75675675675676,
+      "team_run_share": 0.023809523809523808,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 26,
+      "eligible": true,
+      "rating": 73.75,
+      "wickets": 12,
+      "average": 31.25,
+      "economy": 5.98404255319149,
+      "team_wicket_share": 0.21052631578947367,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "0df43caf",
+    "player": "JP Phillips",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 68.88,
+      "runs": 96,
+      "average": 96.0,
+      "strike_rate": 94.11764705882354,
+      "team_run_share": 0.11149825783972125,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "6fecec77",
+    "player": "JR Eckland",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": 86,
+      "eligible": true,
+      "rating": 57.84,
+      "runs": 155,
+      "average": 31.0,
+      "strike_rate": 80.31088082901555,
+      "team_run_share": 0.09204275534441805,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "b82e3032",
+    "player": "J Shaw",
+    "team": "Somerset",
+    "batting": {
+      "rank": 112,
+      "eligible": true,
+      "rating": 45.3,
+      "runs": 69,
+      "average": 17.25,
+      "strike_rate": 111.29032258064517,
+      "team_run_share": 0.04640215198386012,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 69,
+      "eligible": true,
+      "rating": 43.6,
+      "wickets": 7,
+      "average": 53.714285714285715,
+      "economy": 6.520231213872832,
+      "team_wicket_share": 0.14583333333333334,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "78795cbc",
+    "player": "JT Langridge",
+    "team": "Somerset",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 53.07,
+      "runs": 43,
+      "average": 43.0,
+      "strike_rate": 107.5,
+      "team_run_share": 0.058823529411764705,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 48.9,
+      "wickets": 6,
+      "average": 42.166666666666664,
+      "economy": 7.7846153846153845,
+      "team_wicket_share": 0.1935483870967742,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "31e9a799",
+    "player": "JWA Hawkins",
+    "team": "Derbyshire",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 47.06,
+      "wickets": 2,
+      "average": 29.5,
+      "economy": 9.833333333333334,
+      "team_wicket_share": 0.2222222222222222,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "ee6ebf47",
+    "player": "Kai Smith",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": 78,
+      "eligible": true,
+      "rating": 61.02,
+      "runs": 196,
+      "average": 28.0,
+      "strike_rate": 80.0,
+      "team_run_share": 0.10425531914893617,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "31b01074",
+    "player": "Kasey Aldridge",
+    "team": "Durham",
+    "batting": {
+      "rank": 54,
+      "eligible": true,
+      "rating": 73.68,
+      "runs": 218,
+      "average": 43.6,
+      "strike_rate": 99.54337899543378,
+      "team_run_share": 0.10385898046688899,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 53,
+      "eligible": true,
+      "rating": 54.23,
+      "wickets": 7,
+      "average": 35.142857142857146,
+      "economy": 5.698841698841699,
+      "team_wicket_share": 0.12280701754385964,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "f3b26fe4",
+    "player": "Kashif Ali",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": 55,
+      "eligible": true,
+      "rating": 72.57,
+      "runs": 257,
+      "average": 32.125,
+      "strike_rate": 98.84615384615384,
+      "team_run_share": 0.11975768872320597,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "8479a24a",
+    "player": "Keaton Jennings",
+    "team": "Lancashire",
+    "batting": {
+      "rank": 7,
+      "eligible": true,
+      "rating": 90.83,
+      "runs": 580,
+      "average": 64.44444444444444,
+      "strike_rate": 89.92248062015504,
+      "team_run_share": 0.2227342549923195,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "b8828a1b",
+    "player": "Keith Dudgeon",
+    "team": "Kent",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 46.47,
+      "runs": 46,
+      "average": 23.0,
+      "strike_rate": 109.52380952380952,
+      "team_run_share": 0.06318681318681318,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 47.91,
+      "wickets": 5,
+      "average": 41.0,
+      "economy": 5.616438356164384,
+      "team_wicket_share": 0.15151515151515152,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "919d31d9",
+    "player": "KJT Roberts",
+    "team": "Somerset",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 49.08,
+      "runs": 72,
+      "average": 18.0,
+      "strike_rate": 118.0327868852459,
+      "team_run_share": 0.061908856405846945,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 22.33,
+      "wickets": 2,
+      "average": 49.0,
+      "economy": 7.0,
+      "team_wicket_share": 0.07142857142857142,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "869b2e17",
+    "player": "KS Dhariwal",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 23.32,
+      "runs": 27,
+      "average": 9.0,
+      "strike_rate": 75.0,
+      "team_run_share": 0.02556818181818182,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "8d2c70ad",
+    "player": "Kuldeep Yadav",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 44.32,
+      "runs": 49,
+      "average": 24.5,
+      "strike_rate": 90.74074074074075,
+      "team_run_share": 0.0674931129476584,
+      "appearances": 5,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 78.08,
+      "wickets": 9,
+      "average": 23.22222222222222,
+      "economy": 4.462633451957295,
+      "team_wicket_share": 0.18,
+      "appearances": 5,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "a9da7784",
+    "player": "Kyle Abbott",
+    "team": "Hampshire",
+    "batting": {
+      "rank": 123,
+      "eligible": true,
+      "rating": 38.23,
+      "runs": 50,
+      "average": 12.5,
+      "strike_rate": 106.38297872340425,
+      "team_run_share": 0.03773584905660377,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 56,
+      "eligible": true,
+      "rating": 50.35,
+      "wickets": 6,
+      "average": 43.833333333333336,
+      "economy": 4.962264150943396,
+      "team_wicket_share": 0.13953488372093023,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "bf814547",
+    "player": "Kyle Verreynne",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": 3,
+      "eligible": true,
+      "rating": 92.03,
+      "runs": 591,
+      "average": 84.42857142857143,
+      "strike_rate": 90.6441717791411,
+      "team_run_share": 0.22557251908396947,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "cfbce62e",
+    "player": "LA Charlesworth",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 13.03,
+      "runs": 9,
+      "average": 9.0,
+      "strike_rate": 34.61538461538461,
+      "team_run_share": 0.010227272727272727,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 40.42,
+      "wickets": 5,
+      "average": 51.6,
+      "economy": 6.45,
+      "team_wicket_share": 0.15625,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "d48c0f40",
+    "player": "LA Patterson-White",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 53.29,
+      "runs": 59,
+      "average": 29.5,
+      "strike_rate": 88.05970149253731,
+      "team_run_share": 0.1257995735607676,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 74.32,
+      "wickets": 5,
+      "average": 19.2,
+      "economy": 5.052631578947368,
+      "team_wicket_share": 0.29411764705882354,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "bdc0670a",
+    "player": "LBK Hollman",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 69.69,
+      "runs": 202,
+      "average": 40.4,
+      "strike_rate": 86.32478632478633,
+      "team_run_share": 0.11425339366515837,
+      "appearances": 6,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 75.94,
+      "wickets": 11,
+      "average": 24.454545454545453,
+      "economy": 6.560975609756097,
+      "team_wicket_share": 0.2037037037037037,
+      "appearances": 6,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "6feb46a4",
+    "player": "LD McManus",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": 113,
+      "eligible": true,
+      "rating": 44.33,
+      "runs": 92,
+      "average": 15.333333333333334,
+      "strike_rate": 92.92929292929293,
+      "team_run_share": 0.04940923737916219,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "8be27fac",
+    "player": "L Hands",
+    "team": "Lancashire",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 57.64,
+      "wickets": 2,
+      "average": 26.0,
+      "economy": 5.288135593220339,
+      "team_wicket_share": 0.25,
+      "appearances": 1,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "b03303ca",
+    "player": "Liam Guthrie",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": 118,
+      "eligible": true,
+      "rating": 40.93,
+      "runs": 39,
+      "average": 19.5,
+      "strike_rate": 114.70588235294117,
+      "team_run_share": 0.036312849162011177,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 63,
+      "eligible": true,
+      "rating": 46.91,
+      "wickets": 6,
+      "average": 47.833333333333336,
+      "economy": 6.020979020979021,
+      "team_wicket_share": 0.16216216216216217,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c2e5539b",
+    "player": "LM Benkenstein",
+    "team": "Essex",
+    "batting": {
+      "rank": 66,
+      "eligible": true,
+      "rating": 68.89,
+      "runs": 249,
+      "average": 31.125,
+      "strike_rate": 90.54545454545455,
+      "team_run_share": 0.11364673664993154,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 88,
+      "eligible": true,
+      "rating": 11.31,
+      "wickets": 1,
+      "average": 99.0,
+      "economy": 8.027027027027026,
+      "team_wicket_share": 0.03571428571428571,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "9789e56e",
+    "player": "LM Reece",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 49.65,
+      "runs": 64,
+      "average": 32.0,
+      "strike_rate": 86.48648648648648,
+      "team_run_share": 0.07664670658682635,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 55.18,
+      "wickets": 3,
+      "average": 27.333333333333332,
+      "economy": 4.472727272727273,
+      "team_wicket_share": 0.15,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "ed47cb25",
+    "player": "LP Goldsworthy",
+    "team": "Somerset",
+    "batting": {
+      "rank": 34,
+      "eligible": true,
+      "rating": 82.11,
+      "runs": 330,
+      "average": 47.142857142857146,
+      "strike_rate": 89.1891891891892,
+      "team_run_share": 0.16931759876859928,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 74,
+      "eligible": true,
+      "rating": 35.5,
+      "wickets": 4,
+      "average": 45.75,
+      "economy": 6.1,
+      "team_wicket_share": 0.09523809523809523,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "32ccd79b",
+    "player": "LS Robinson",
+    "team": "Durham",
+    "batting": {
+      "rank": 128,
+      "eligible": true,
+      "rating": 30.33,
+      "runs": 21,
+      "average": 21.0,
+      "strike_rate": 67.74193548387096,
+      "team_run_share": 0.055408970976253295,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 18,
+      "eligible": true,
+      "rating": 79.67,
+      "wickets": 14,
+      "average": 27.642857142857142,
+      "economy": 5.375,
+      "team_wicket_share": 0.19718309859154928,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "07c8a2f4",
+    "player": "Luke Procter",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": 67,
+      "eligible": true,
+      "rating": 68.7,
+      "runs": 188,
+      "average": 31.333333333333332,
+      "strike_rate": 99.47089947089947,
+      "team_run_share": 0.12458581842279655,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 29,
+      "eligible": true,
+      "rating": 71.33,
+      "wickets": 9,
+      "average": 33.22222222222222,
+      "economy": 5.155172413793103,
+      "team_wicket_share": 0.225,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "2baad3bd",
+    "player": "LW James",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": 46,
+      "eligible": true,
+      "rating": 76.23,
+      "runs": 201,
+      "average": 50.25,
+      "strike_rate": 110.43956043956044,
+      "team_run_share": 0.09743092583616093,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 61,
+      "eligible": true,
+      "rating": 48.48,
+      "wickets": 8,
+      "average": 48.25,
+      "economy": 5.462264150943396,
+      "team_wicket_share": 0.1095890410958904,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "05f96194",
+    "player": "MA Jones",
+    "team": "Lancashire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 69.45,
+      "runs": 67,
+      "average": null,
+      "strike_rate": 148.88888888888889,
+      "team_run_share": 0.2392857142857143,
+      "appearances": 1,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "d4eef961",
+    "player": "Marchant Lange",
+    "team": "Gloucestershire",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 66.93,
+      "wickets": 4,
+      "average": 21.0,
+      "economy": 4.9411764705882355,
+      "team_wicket_share": 0.2,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "9e85455c",
+    "player": "Marcus Harris",
+    "team": "Lancashire",
+    "batting": {
+      "rank": 20,
+      "eligible": true,
+      "rating": 85.31,
+      "runs": 391,
+      "average": 43.44444444444444,
+      "strike_rate": 102.6246719160105,
+      "team_run_share": 0.15015360983102918,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "d26e0405",
+    "player": "Martin Andersson",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": 11,
+      "eligible": true,
+      "rating": 88.75,
+      "runs": 468,
+      "average": 58.5,
+      "strike_rate": 88.63636363636364,
+      "team_run_share": 0.22106754841757204,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 68,
+      "eligible": true,
+      "rating": 44.44,
+      "wickets": 6,
+      "average": 44.0,
+      "economy": 5.823529411764706,
+      "team_wicket_share": 0.11764705882352941,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c5cc48bc",
+    "player": "Matt Critchley",
+    "team": "Essex",
+    "batting": {
+      "rank": 19,
+      "eligible": true,
+      "rating": 85.4,
+      "runs": 330,
+      "average": 55.0,
+      "strike_rate": 100.60975609756098,
+      "team_run_share": 0.15061615700593337,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 52,
+      "eligible": true,
+      "rating": 54.38,
+      "wickets": 8,
+      "average": 39.875,
+      "economy": 6.510204081632653,
+      "team_wicket_share": 0.15384615384615385,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "3dcd1e8d",
+    "player": "Matt Milnes",
+    "team": "Kent",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 38.91,
+      "runs": 46,
+      "average": 15.333333333333334,
+      "strike_rate": 97.87234042553192,
+      "team_run_share": 0.05174353205849269,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 90.88,
+      "wickets": 12,
+      "average": 16.666666666666668,
+      "economy": 4.528301886792453,
+      "team_wicket_share": 0.27906976744186046,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "19708692",
+    "player": "Matt Parkinson",
+    "team": "Kent",
+    "batting": {
+      "rank": 146,
+      "eligible": true,
+      "rating": 8.08,
+      "runs": 4,
+      "average": 4.0,
+      "strike_rate": 20.0,
+      "team_run_share": 0.005012531328320802,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 39,
+      "eligible": true,
+      "rating": 62.93,
+      "wickets": 10,
+      "average": 38.8,
+      "economy": 5.542857142857143,
+      "team_wicket_share": 0.15873015873015872,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "d34a2268",
+    "player": "Max Holden",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 55.11,
+      "runs": 70,
+      "average": 35.0,
+      "strike_rate": 76.92307692307692,
+      "team_run_share": 0.12544802867383512,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "0a396666",
+    "player": "MD Wagstaff",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 11.35,
+      "runs": 5,
+      "average": 5.0,
+      "strike_rate": 50.0,
+      "team_run_share": 0.015772870662460567,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 5.16,
+      "wickets": 0,
+      "average": null,
+      "economy": 12.0,
+      "team_wicket_share": 0.0,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "40e4cf47",
+    "player": "MF Hurst",
+    "team": "Lancashire",
+    "batting": {
+      "rank": 89,
+      "eligible": true,
+      "rating": 56.43,
+      "runs": 195,
+      "average": 24.375,
+      "strike_rate": 77.68924302788845,
+      "team_run_share": 0.08067852709971038,
+      "appearances": 8,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "92205bc7",
+    "player": "MG Booth",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 59.19,
+      "runs": 74,
+      "average": 37.0,
+      "strike_rate": 101.36986301369863,
+      "team_run_share": 0.09284818067754078,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 47.39,
+      "wickets": 5,
+      "average": 40.0,
+      "economy": 6.25,
+      "team_wicket_share": 0.16129032258064516,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "54c2b697",
+    "player": "Migael Pretorius",
+    "team": "Somerset",
+    "batting": {
+      "rank": 138,
+      "eligible": true,
+      "rating": 22.12,
+      "runs": 23,
+      "average": 4.6,
+      "strike_rate": 88.46153846153847,
+      "team_run_share": 0.013649851632047478,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 14,
+      "eligible": true,
+      "rating": 81.05,
+      "wickets": 11,
+      "average": 25.363636363636363,
+      "economy": 5.506578947368421,
+      "team_wicket_share": 0.23404255319148937,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c88bc84a",
+    "player": "Miles Hammond",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 52.69,
+      "runs": 89,
+      "average": 22.25,
+      "strike_rate": 96.73913043478261,
+      "team_run_share": 0.08428030303030302,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 5.23,
+      "wickets": 0,
+      "average": null,
+      "economy": 11.5,
+      "team_wicket_share": 0.0,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "01f857ae",
+    "player": "MJ Killeen",
+    "team": "Essex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 9.64,
+      "runs": 3,
+      "average": 3.0,
+      "strike_rate": 60.0,
+      "team_run_share": 0.007352941176470588,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 33.8,
+      "wickets": 2,
+      "average": 42.0,
+      "economy": 4.666666666666667,
+      "team_wicket_share": 0.08,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "a4b810d0",
+    "player": "MJ Waite",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 65.37,
+      "runs": 102,
+      "average": 34.0,
+      "strike_rate": 120.0,
+      "team_run_share": 0.10504634397528322,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 56.56,
+      "wickets": 5,
+      "average": 31.4,
+      "economy": 5.413793103448276,
+      "team_wicket_share": 0.15151515151515152,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "af24d8de",
+    "player": "M Lumsden",
+    "team": "Hampshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 17.88,
+      "runs": 1,
+      "average": null,
+      "strike_rate": 100.0,
+      "team_run_share": 0.0038022813688212928,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 69.8,
+      "wickets": 4,
+      "average": 15.0,
+      "economy": 6.206896551724138,
+      "team_wicket_share": 0.4,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "7671203a",
+    "player": "M Montgomery",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 50.3,
+      "runs": 36,
+      "average": 36.0,
+      "strike_rate": 85.71428571428571,
+      "team_run_share": 0.11076923076923077,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 52.23,
+      "wickets": 1,
+      "average": 8.0,
+      "economy": 2.6666666666666665,
+      "team_wicket_share": 0.1,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "b082d112",
+    "player": "MR Quinn",
+    "team": "Kent",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 27.99,
+      "wickets": 2,
+      "average": 45.5,
+      "economy": 7.0,
+      "team_wicket_share": 0.125,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "72f7dff4",
+    "player": "MS Rizvi",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 21.7,
+      "runs": 15,
+      "average": 15.0,
+      "strike_rate": 48.38709677419355,
+      "team_run_share": 0.03424657534246575,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 47.53,
+      "wickets": 4,
+      "average": 37.75,
+      "economy": 5.298245614035087,
+      "team_wicket_share": 0.13793103448275862,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "faa8cfba",
+    "player": "MT Stanley",
+    "team": "Lancashire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 1.69,
+      "runs": 0,
+      "average": null,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 4,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 36.15,
+      "wickets": 4,
+      "average": 54.0,
+      "economy": 5.538461538461538,
+      "team_wicket_share": 0.12903225806451613,
+      "appearances": 4,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "487b8546",
+    "player": "MW Jones",
+    "team": "Essex",
+    "batting": {
+      "rank": 120,
+      "eligible": true,
+      "rating": 40.07,
+      "runs": 66,
+      "average": 11.0,
+      "strike_rate": 108.19672131147541,
+      "team_run_share": 0.03636363636363636,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 12,
+      "eligible": true,
+      "rating": 82.39,
+      "wickets": 15,
+      "average": 26.066666666666666,
+      "economy": 6.23936170212766,
+      "team_wicket_share": 0.28846153846153844,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "3370303b",
+    "player": "MYB Naeem",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 33.38,
+      "runs": 56,
+      "average": 14.0,
+      "strike_rate": 54.90196078431372,
+      "team_run_share": 0.06349206349206349,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "01561e94",
+    "player": "Nathan Fernandes",
+    "team": "Middlesex",
+    "batting": {
+      "rank": 38,
+      "eligible": true,
+      "rating": 78.27,
+      "runs": 393,
+      "average": 39.3,
+      "strike_rate": 80.69815195071868,
+      "team_run_share": 0.14785553047404063,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "e94d2d50",
+    "player": "Nathan McSweeney",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": 5,
+      "eligible": true,
+      "rating": 91.86,
+      "runs": 485,
+      "average": 69.28571428571429,
+      "strike_rate": 95.66074950690336,
+      "team_run_share": 0.22350230414746544,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 91,
+      "eligible": true,
+      "rating": 10.47,
+      "wickets": 0,
+      "average": null,
+      "economy": 6.104347826086957,
+      "team_wicket_share": 0.0,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "8f08313a",
+    "player": "NB Cornwell",
+    "team": "Middlesex",
+    "batting": {
+      "rank": 143,
+      "eligible": true,
+      "rating": 16.34,
+      "runs": 11,
+      "average": 11.0,
+      "strike_rate": 57.89473684210526,
+      "team_run_share": 0.013836477987421384,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 11,
+      "eligible": true,
+      "rating": 83.03,
+      "wickets": 15,
+      "average": 23.066666666666666,
+      "economy": 5.506631299734748,
+      "team_wicket_share": 0.1875,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "97f437ed",
+    "player": "NF Kelly",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 83.89,
+      "runs": 302,
+      "average": 60.4,
+      "strike_rate": 86.7816091954023,
+      "team_run_share": 0.23686274509803923,
+      "appearances": 6,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "93cad673",
+    "player": "NN Gilchrist",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 12.9,
+      "runs": 4,
+      "average": null,
+      "strike_rate": 66.66666666666667,
+      "team_run_share": 0.012738853503184714,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 5.66,
+      "wickets": 0,
+      "average": null,
+      "economy": 8.5,
+      "team_wicket_share": 0.0,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "eac07ab5",
+    "player": "NP Oosthuizen",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 8.91,
+      "runs": 5,
+      "average": 1.6666666666666667,
+      "strike_rate": 50.0,
+      "team_run_share": 0.005720823798627002,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 30.98,
+      "wickets": 3,
+      "average": 46.666666666666664,
+      "economy": 8.75,
+      "team_wicket_share": 0.13636363636363635,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "37b12633",
+    "player": "N Potts",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": 106,
+      "eligible": true,
+      "rating": 48.74,
+      "runs": 79,
+      "average": 15.8,
+      "strike_rate": 129.50819672131146,
+      "team_run_share": 0.0531986531986532,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 22,
+      "eligible": true,
+      "rating": 75.36,
+      "wickets": 14,
+      "average": 30.928571428571427,
+      "economy": 6.695876288659794,
+      "team_wicket_share": 0.24561403508771928,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "8e713054",
+    "player": "N Ramesh",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 8.56,
+      "runs": 3,
+      "average": null,
+      "strike_rate": 27.272727272727273,
+      "team_run_share": 0.00974025974025974,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 5.45,
+      "wickets": 0,
+      "average": null,
+      "economy": 9.6,
+      "team_wicket_share": 0.0,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "f8a63b6f",
+    "player": "NRM Thain",
+    "team": "Essex",
+    "batting": {
+      "rank": 4,
+      "eligible": true,
+      "rating": 91.86,
+      "runs": 571,
+      "average": 71.375,
+      "strike_rate": 90.49128367670365,
+      "team_run_share": 0.2606115928799635,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 94,
+      "eligible": true,
+      "rating": 7.0,
+      "wickets": 0,
+      "average": null,
+      "economy": 7.0,
+      "team_wicket_share": 0.0,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c1a89821",
+    "player": "NRT Gubbins",
+    "team": "Hampshire",
+    "batting": {
+      "rank": 60,
+      "eligible": true,
+      "rating": 70.2,
+      "runs": 238,
+      "average": 34.0,
+      "strike_rate": 85.30465949820788,
+      "team_run_share": 0.1261930010604454,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 78,
+      "eligible": true,
+      "rating": 29.32,
+      "wickets": 1,
+      "average": 33.0,
+      "economy": 6.6,
+      "team_wicket_share": 0.06666666666666667,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "764f35d8",
+    "player": "N Sharma",
+    "team": "Middlesex",
+    "batting": {
+      "rank": 147,
+      "eligible": true,
+      "rating": 8.03,
+      "runs": 3,
+      "average": 1.5,
+      "strike_rate": 50.0,
+      "team_run_share": 0.006289308176100629,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 2,
+      "eligible": true,
+      "rating": 93.21,
+      "wickets": 20,
+      "average": 17.9,
+      "economy": 4.972222222222222,
+      "team_wicket_share": 0.25,
+      "appearances": 9,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "72bce4c1",
+    "player": "NV Gorantla",
+    "team": "Surrey",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 36.81,
+      "runs": 41,
+      "average": 20.5,
+      "strike_rate": 83.6734693877551,
+      "team_run_share": 0.04975728155339806,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "324a6ee1",
+    "player": "OB Cox",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": 57,
+      "eligible": true,
+      "rating": 72.03,
+      "runs": 259,
+      "average": 32.375,
+      "strike_rate": 100.3875968992248,
+      "team_run_share": 0.11030664395229983,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "0bde8443",
+    "player": "OFM Sykes",
+    "team": "Surrey",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 62.44,
+      "runs": 109,
+      "average": 27.25,
+      "strike_rate": 122.47191011235955,
+      "team_run_share": 0.1013953488372093,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 15.03,
+      "wickets": 1,
+      "average": 70.0,
+      "economy": 7.777777777777778,
+      "team_wicket_share": 0.08333333333333333,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "60f4c586",
+    "player": "OG Robinson",
+    "team": "Durham",
+    "batting": {
+      "rank": 56,
+      "eligible": true,
+      "rating": 72.36,
+      "runs": 286,
+      "average": 31.77777777777778,
+      "strike_rate": 103.6231884057971,
+      "team_run_share": 0.10592592592592592,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "e0ac7144",
+    "player": "OJ Hannon-Dalby",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": 141,
+      "eligible": true,
+      "rating": 18.05,
+      "runs": 22,
+      "average": 5.5,
+      "strike_rate": 64.70588235294117,
+      "team_run_share": 0.017067494181536073,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 17,
+      "eligible": true,
+      "rating": 79.81,
+      "wickets": 14,
+      "average": 29.0,
+      "economy": 5.745283018867925,
+      "team_wicket_share": 0.2413793103448276,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "dfc3f02d",
+    "player": "OJ Price",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": 50,
+      "eligible": true,
+      "rating": 74.5,
+      "runs": 305,
+      "average": 38.125,
+      "strike_rate": 83.10626702997276,
+      "team_run_share": 0.13939670932358317,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 24,
+      "eligible": true,
+      "rating": 74.53,
+      "wickets": 12,
+      "average": 30.416666666666668,
+      "economy": 5.983606557377049,
+      "team_wicket_share": 0.20689655172413793,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "26db69e6",
+    "player": "Oliver Carter",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 51.35,
+      "runs": 84,
+      "average": 28.0,
+      "strike_rate": 82.3529411764706,
+      "team_run_share": 0.09061488673139159,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "0f3ee070",
+    "player": "Ollie Robinson",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 34.92,
+      "runs": 27,
+      "average": 13.5,
+      "strike_rate": 112.5,
+      "team_run_share": 0.03366583541147132,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 62.76,
+      "wickets": 6,
+      "average": 34.833333333333336,
+      "economy": 5.225,
+      "team_wicket_share": 0.2222222222222222,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "3f659464",
+    "player": "Olly Stone",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 10.47,
+      "runs": 6,
+      "average": 3.0,
+      "strike_rate": 54.54545454545455,
+      "team_run_share": 0.007177033492822967,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 65.76,
+      "wickets": 6,
+      "average": 29.666666666666668,
+      "economy": 6.137931034482759,
+      "team_wicket_share": 0.2857142857142857,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "cef754a9",
+    "player": "OS Williams",
+    "team": "Hampshire",
+    "batting": {
+      "rank": 135,
+      "eligible": true,
+      "rating": 25.71,
+      "runs": 13,
+      "average": 13.0,
+      "strike_rate": 100.0,
+      "team_run_share": 0.01231060606060606,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 73,
+      "eligible": true,
+      "rating": 37.31,
+      "wickets": 6,
+      "average": 59.0,
+      "economy": 6.829581993569132,
+      "team_wicket_share": 0.13043478260869565,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "f192b79f",
+    "player": "OW Sutton",
+    "team": "Lancashire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 1.59,
+      "runs": 0,
+      "average": 0.0,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 2,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 17.08,
+      "wickets": 1,
+      "average": 100.0,
+      "economy": 6.666666666666667,
+      "team_wicket_share": 0.125,
+      "appearances": 2,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "2ed569a0",
+    "player": "Rahul Chahar",
+    "team": "Surrey",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 1.59,
+      "runs": 0,
+      "average": 0.0,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 12.38,
+      "wickets": 0,
+      "average": null,
+      "economy": 5.7,
+      "team_wicket_share": 0.0,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "acb94221",
+    "player": "RA Weatherall",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 30.88,
+      "runs": 6,
+      "average": null,
+      "strike_rate": 150.0,
+      "team_run_share": 0.023166023166023165,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 44.55,
+      "wickets": 5,
+      "average": 40.8,
+      "economy": 6.181818181818182,
+      "team_wicket_share": 0.1388888888888889,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "d346d939",
+    "player": "RA Whiteley",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": 79,
+      "eligible": true,
+      "rating": 60.66,
+      "runs": 169,
+      "average": 21.125,
+      "strike_rate": 111.9205298013245,
+      "team_run_share": 0.07982994803967879,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "7e828e7c",
+    "player": "RB Albert",
+    "team": "Surrey",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 14.61,
+      "runs": 14,
+      "average": 4.666666666666667,
+      "strike_rate": 50.0,
+      "team_run_share": 0.019021739130434784,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 24.6,
+      "wickets": 3,
+      "average": 62.333333333333336,
+      "economy": 6.925925925925926,
+      "team_wicket_share": 0.10344827586206896,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "f309b0f1",
+    "player": "RCM Franco",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": 142,
+      "eligible": true,
+      "rating": 17.38,
+      "runs": 19,
+      "average": 6.333333333333333,
+      "strike_rate": 61.29032258064516,
+      "team_run_share": 0.019447287615148412,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 75,
+      "eligible": true,
+      "rating": 33.6,
+      "wickets": 5,
+      "average": 71.0,
+      "economy": 5.819672131147541,
+      "team_wicket_share": 0.09433962264150944,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "0ecb4de6",
+    "player": "Rehan Ahmed",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 36.36,
+      "runs": 40,
+      "average": 20.0,
+      "strike_rate": 65.57377049180327,
+      "team_run_share": 0.07952286282306163,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 60.99,
+      "wickets": 4,
+      "average": 27.0,
+      "economy": 5.445378151260504,
+      "team_wicket_share": 0.21052631578947367,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "ad212f96",
+    "player": "RF Higgins",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 74.28,
+      "runs": 100,
+      "average": 100.0,
+      "strike_rate": 86.95652173913044,
+      "team_run_share": 0.4329004329004329,
+      "appearances": 1,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 15.56,
+      "wickets": 0,
+      "average": null,
+      "economy": 5.125,
+      "team_wicket_share": 0.0,
+      "appearances": 1,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "4fad64fd",
+    "player": "R Flintoff",
+    "team": "Lancashire",
+    "batting": {
+      "rank": 18,
+      "eligible": true,
+      "rating": 85.6,
+      "runs": 315,
+      "average": 63.0,
+      "strike_rate": 106.77966101694915,
+      "team_run_share": 0.1355421686746988,
+      "appearances": 8,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "efe3fcc5",
+    "player": "Ricardo Vasconcelos",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 65.88,
+      "runs": 176,
+      "average": 35.2,
+      "strike_rate": 83.01886792452831,
+      "team_run_share": 0.12446958981612447,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "e22d3b5c",
+    "player": "RI Keogh",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": 104,
+      "eligible": true,
+      "rating": 50.07,
+      "runs": 108,
+      "average": 21.6,
+      "strike_rate": 89.25619834710744,
+      "team_run_share": 0.0622478386167147,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 40,
+      "eligible": true,
+      "rating": 62.08,
+      "wickets": 7,
+      "average": 32.42857142857143,
+      "economy": 5.82051282051282,
+      "team_wicket_share": 0.18421052631578946,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "734344b3",
+    "player": "RJ Das",
+    "team": "Essex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 52.09,
+      "runs": 29,
+      "average": 29.0,
+      "strike_rate": 116.0,
+      "team_run_share": 0.11462450592885376,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "4531f249",
+    "player": "RK Patel",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": 41,
+      "eligible": true,
+      "rating": 77.0,
+      "runs": 323,
+      "average": 32.3,
+      "strike_rate": 105.55555555555556,
+      "team_run_share": 0.12442218798151002,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "c1f62b71",
+    "player": "R Lord",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 29.49,
+      "runs": 6,
+      "average": null,
+      "strike_rate": 120.0,
+      "team_run_share": 0.023166023166023165,
+      "appearances": 1,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 18.93,
+      "wickets": 1,
+      "average": 55.0,
+      "economy": 6.875,
+      "team_wicket_share": 0.1111111111111111,
+      "appearances": 1,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "766a651d",
+    "player": "RM Edavalath",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 10.95,
+      "runs": 10,
+      "average": 3.3333333333333335,
+      "strike_rate": 32.25806451612903,
+      "team_run_share": 0.011350737797956867,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "3581a798",
+    "player": "RM Yates",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": 58,
+      "eligible": true,
+      "rating": 71.95,
+      "runs": 252,
+      "average": 31.5,
+      "strike_rate": 102.02429149797571,
+      "team_run_share": 0.11346240432237731,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 72,
+      "eligible": true,
+      "rating": 38.95,
+      "wickets": 5,
+      "average": 51.2,
+      "economy": 5.953488372093023,
+      "team_wicket_share": 0.1282051282051282,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c1e22b12",
+    "player": "RO Kirtley",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 4.47,
+      "runs": 1,
+      "average": 1.0,
+      "strike_rate": 11.11111111111111,
+      "team_run_share": 0.00211864406779661,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 26.53,
+      "wickets": 3,
+      "average": 56.0,
+      "economy": 8.4,
+      "team_wicket_share": 0.13043478260869565,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "252ed750",
+    "player": "ROL Haydon",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 7.99,
+      "runs": 2,
+      "average": null,
+      "strike_rate": 50.0,
+      "team_run_share": 0.0051813471502590676,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 18.74,
+      "wickets": 0,
+      "average": null,
+      "economy": 4.076923076923077,
+      "team_wicket_share": 0.0,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "29e8a62e",
+    "player": "Rory Burns",
+    "team": "Surrey",
+    "batting": {
+      "rank": 63,
+      "eligible": true,
+      "rating": 69.73,
+      "runs": 222,
+      "average": 27.75,
+      "strike_rate": 110.44776119402985,
+      "team_run_share": 0.10164835164835165,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "97905e64",
+    "player": "RS Patel",
+    "team": "Surrey",
+    "batting": {
+      "rank": 6,
+      "eligible": true,
+      "rating": 91.21,
+      "runs": 476,
+      "average": 59.5,
+      "strike_rate": 98.7551867219917,
+      "team_run_share": 0.21794871794871795,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 60,
+      "eligible": true,
+      "rating": 48.55,
+      "wickets": 6,
+      "average": 38.166666666666664,
+      "economy": 5.871794871794871,
+      "team_wicket_share": 0.11538461538461539,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "57e1d7e4",
+    "player": "Ruan Swardt",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 79.11,
+      "runs": 190,
+      "average": 47.5,
+      "strike_rate": 103.82513661202186,
+      "team_run_share": 0.17707362534948742,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 80.48,
+      "wickets": 7,
+      "average": 18.142857142857142,
+      "economy": 4.379310344827586,
+      "team_wicket_share": 0.25,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "76cb1a7f",
+    "player": "Sam Robson",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 55.72,
+      "runs": 110,
+      "average": 27.5,
+      "strike_rate": 79.13669064748201,
+      "team_run_share": 0.11727078891257996,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "f4427cc6",
+    "player": "Sam Whiteman",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": 13,
+      "eligible": true,
+      "rating": 87.97,
+      "runs": 381,
+      "average": 63.5,
+      "strike_rate": 90.71428571428571,
+      "team_run_share": 0.181169757489301,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "7e4c8ba3",
+    "player": "SA Northeast",
+    "team": "Kent",
+    "batting": {
+      "rank": 71,
+      "eligible": true,
+      "rating": 66.42,
+      "runs": 247,
+      "average": 30.875,
+      "strike_rate": 75.53516819571865,
+      "team_run_share": 0.12851196670135276,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c2d9b9cd",
+    "player": "SB Wood",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 14.91,
+      "runs": 11,
+      "average": 5.5,
+      "strike_rate": 57.89473684210526,
+      "team_run_share": 0.022821576763485476,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 8.84,
+      "wickets": 0,
+      "average": null,
+      "economy": 6.466666666666667,
+      "team_wicket_share": 0.0,
+      "appearances": 2,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "1f2a9e9f",
+    "player": "SD Perera",
+    "team": "Somerset",
+    "batting": {
+      "rank": 74,
+      "eligible": true,
+      "rating": 63.83,
+      "runs": 198,
+      "average": 33.0,
+      "strike_rate": 72.52747252747253,
+      "team_run_share": 0.11970979443772672,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "7f7f658b",
+    "player": "Sean Hunt",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 37.55,
+      "runs": 12,
+      "average": 12.0,
+      "strike_rate": 133.33333333333334,
+      "team_run_share": 0.08571428571428572,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 65.63,
+      "wickets": 3,
+      "average": 18.0,
+      "economy": 6.0,
+      "team_wicket_share": 0.5,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "98d7059f",
+    "player": "Shafiqullah Ghafari",
+    "team": "Durham",
+    "batting": {
+      "rank": 144,
+      "eligible": true,
+      "rating": 15.53,
+      "runs": 17,
+      "average": 5.666666666666667,
+      "strike_rate": 53.125,
+      "team_run_share": 0.013229571984435798,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 15,
+      "eligible": true,
+      "rating": 80.92,
+      "wickets": 16,
+      "average": 28.25,
+      "economy": 5.501014198782961,
+      "team_wicket_share": 0.21052631578947367,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "b7096165",
+    "player": "SHB Morgan",
+    "team": "Middlesex",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 74.07,
+      "wickets": 4,
+      "average": 11.5,
+      "economy": 5.2075471698113205,
+      "team_wicket_share": 0.4,
+      "appearances": 1,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "e36e9dd3",
+    "player": "Shoaib Bashir",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 7.04,
+      "runs": 2,
+      "average": null,
+      "strike_rate": 40.0,
+      "team_run_share": 0.004032258064516129,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 15.45,
+      "wickets": 1,
+      "average": 102.0,
+      "economy": 6.375,
+      "team_wicket_share": 0.09090909090909091,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "2ae8618a",
+    "player": "SIM King",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 12.67,
+      "runs": 10,
+      "average": 5.0,
+      "strike_rate": 40.0,
+      "team_run_share": 0.01763668430335097,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "23638956",
+    "player": "Simon Harmer",
+    "team": "Essex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 44.76,
+      "runs": 87,
+      "average": 17.4,
+      "strike_rate": 86.13861386138613,
+      "team_run_share": 0.06373626373626373,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 63.43,
+      "wickets": 6,
+      "average": 33.166666666666664,
+      "economy": 4.834008097165992,
+      "team_wicket_share": 0.2,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "598b1da0",
+    "player": "SJ Seecharan",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 31.14,
+      "runs": 17,
+      "average": 8.5,
+      "strike_rate": 130.76923076923077,
+      "team_run_share": 0.02972027972027972,
+      "appearances": 4,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "60de7b0a",
+    "player": "SML Fernandes",
+    "team": "Essex",
+    "batting": {
+      "rank": 99,
+      "eligible": true,
+      "rating": 52.3,
+      "runs": 124,
+      "average": 24.8,
+      "strike_rate": 87.32394366197182,
+      "team_run_share": 0.060784313725490195,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "9cdaed46",
+    "player": "SP van der Merwe",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 61.61,
+      "runs": 109,
+      "average": 36.333333333333336,
+      "strike_rate": 92.37288135593221,
+      "team_run_share": 0.0939655172413793,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "67b9536c",
+    "player": "SR Hain",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 72.87,
+      "runs": 80,
+      "average": 80.0,
+      "strike_rate": 93.02325581395348,
+      "team_run_share": 0.2564102564102564,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "75cbed9b",
+    "player": "SS Eskinazi",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": 91,
+      "eligible": true,
+      "rating": 55.85,
+      "runs": 216,
+      "average": 24.0,
+      "strike_rate": 60.84507042253521,
+      "team_run_share": 0.08320493066255778,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "a790df98",
+    "player": "S Snater",
+    "team": "Essex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 35.74,
+      "runs": 21,
+      "average": 21.0,
+      "strike_rate": 105.0,
+      "team_run_share": 0.033386327503974564,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 54.33,
+      "wickets": 4,
+      "average": 33.75,
+      "economy": 5.1923076923076925,
+      "team_wicket_share": 0.18181818181818182,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "867a45a7",
+    "player": "TAI Taylor",
+    "team": "Worcestershire",
+    "batting": {
+      "rank": 84,
+      "eligible": true,
+      "rating": 58.55,
+      "runs": 146,
+      "average": 20.857142857142858,
+      "strike_rate": 110.60606060606061,
+      "team_run_share": 0.07815845824411134,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 48,
+      "eligible": true,
+      "rating": 55.46,
+      "wickets": 8,
+      "average": 45.0,
+      "economy": 5.142857142857143,
+      "team_wicket_share": 0.14814814814814814,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "73f1f6b0",
+    "player": "TA Lammonby",
+    "team": "Somerset",
+    "batting": {
+      "rank": 1,
+      "eligible": true,
+      "rating": 93.14,
+      "runs": 547,
+      "average": 68.375,
+      "strike_rate": 98.38129496402878,
+      "team_run_share": 0.24784775713638424,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 92,
+      "eligible": true,
+      "rating": 10.0,
+      "wickets": 1,
+      "average": 130.0,
+      "economy": 8.125,
+      "team_wicket_share": 0.043478260869565216,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "ac3c3cab",
+    "player": "TAR Scriven",
+    "team": "Leicestershire",
+    "batting": {
+      "rank": 87,
+      "eligible": true,
+      "rating": 57.05,
+      "runs": 83,
+      "average": 41.5,
+      "strike_rate": 102.46913580246914,
+      "team_run_share": 0.05070250458155162,
+      "appearances": 8,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 37,
+      "eligible": true,
+      "rating": 63.52,
+      "wickets": 9,
+      "average": 34.77777777777778,
+      "economy": 5.216666666666667,
+      "team_wicket_share": 0.13846153846153847,
+      "appearances": 8,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "10b79140",
+    "player": "Tawanda Muyeye",
+    "team": "Kent",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 44.05,
+      "runs": 30,
+      "average": 30.0,
+      "strike_rate": 76.92307692307692,
+      "team_run_share": 0.11450381679389313,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 55.7,
+      "wickets": 1,
+      "average": 12.0,
+      "economy": 3.0,
+      "team_wicket_share": 0.14285714285714285,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "431f8af4",
+    "player": "Tayyab Tahir",
+    "team": "Nottinghamshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 21.26,
+      "runs": 21,
+      "average": 7.0,
+      "strike_rate": 77.77777777777777,
+      "team_run_share": 0.025210084033613446,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "634749ad",
+    "player": "TC Ali",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 22.91,
+      "runs": 27,
+      "average": 9.0,
+      "strike_rate": 72.97297297297297,
+      "team_run_share": 0.025257249766136577,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 66.5,
+      "wickets": 6,
+      "average": 28.0,
+      "economy": 5.478260869565218,
+      "team_wicket_share": 0.21428571428571427,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "7c225365",
+    "player": "TC Louw",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 4.21,
+      "runs": 1,
+      "average": 0.5,
+      "strike_rate": 14.285714285714286,
+      "team_run_share": 0.0018050541516245488,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 7.71,
+      "wickets": 0,
+      "average": null,
+      "economy": 6.7368421052631575,
+      "team_wicket_share": 0.0,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "c928cb45",
+    "player": "TDA Henry",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 42.51,
+      "runs": 29,
+      "average": 29.0,
+      "strike_rate": 111.53846153846153,
+      "team_run_share": 0.030145530145530147,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 34.26,
+      "wickets": 4,
+      "average": 53.25,
+      "economy": 6.454545454545454,
+      "team_wicket_share": 0.13793103448275862,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "a6c17509",
+    "player": "TE Albert",
+    "team": "Hampshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 85.45,
+      "runs": 221,
+      "average": 55.25,
+      "strike_rate": 115.10416666666667,
+      "team_run_share": 0.18401332223147376,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "6404bd5a",
+    "player": "T Edwards",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 1.59,
+      "runs": 0,
+      "average": 0.0,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 73.6,
+      "wickets": 7,
+      "average": 25.428571428571427,
+      "economy": 5.741935483870968,
+      "team_wicket_share": 0.2916666666666667,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "fe2ac1a8",
+    "player": "TE Lawes",
+    "team": "Surrey",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 45.69,
+      "runs": 41,
+      "average": 20.5,
+      "strike_rate": 113.88888888888889,
+      "team_run_share": 0.070446735395189,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 68.1,
+      "wickets": 5,
+      "average": 23.2,
+      "economy": 6.5046728971962615,
+      "team_wicket_share": 0.35714285714285715,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "74a274cc",
+    "player": "TG Helm",
+    "team": "Middlesex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 49.17,
+      "runs": 63,
+      "average": 31.5,
+      "strike_rate": 81.81818181818181,
+      "team_run_share": 0.0860655737704918,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 52.51,
+      "wickets": 4,
+      "average": 31.5,
+      "economy": 5.361702127659575,
+      "team_wicket_share": 0.14814814814814814,
+      "appearances": 3,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "00b195ae",
+    "player": "TH Aspinwall",
+    "team": "Lancashire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 1.69,
+      "runs": 0,
+      "average": null,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 3,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 62.13,
+      "wickets": 5,
+      "average": 30.4,
+      "economy": 5.560975609756097,
+      "team_wicket_share": 0.21739130434782608,
+      "appearances": 3,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "20afc7e7",
+    "player": "Tiaan Vuuren",
+    "team": "Surrey",
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 58.88,
+      "wickets": 1,
+      "average": 18.0,
+      "economy": 3.0,
+      "team_wicket_share": 0.2,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "bdadcca1",
+    "player": "TJ Haines",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 37.86,
+      "runs": 44,
+      "average": 22.0,
+      "strike_rate": 70.96774193548387,
+      "team_run_share": 0.06616541353383458,
+      "appearances": 2,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "0207ff32",
+    "player": "TJ Prest",
+    "team": "Hampshire",
+    "batting": {
+      "rank": 59,
+      "eligible": true,
+      "rating": 71.22,
+      "runs": 242,
+      "average": 30.25,
+      "strike_rate": 109.009009009009,
+      "team_run_share": 0.10665491405905686,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 54,
+      "eligible": true,
+      "rating": 52.81,
+      "wickets": 8,
+      "average": 40.625,
+      "economy": 6.310679611650485,
+      "team_wicket_share": 0.14035087719298245,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "269ff06e",
+    "player": "TJ Price",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 42.28,
+      "runs": 57,
+      "average": 19.0,
+      "strike_rate": 83.82352941176471,
+      "team_run_share": 0.08108108108108109,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 8.7,
+      "wickets": 0,
+      "average": null,
+      "economy": 6.5,
+      "team_wicket_share": 0.0,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "a847c0f2",
+    "player": "T Lamey",
+    "team": "Somerset",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 23.4,
+      "runs": 28,
+      "average": 9.333333333333334,
+      "strike_rate": 65.11627906976744,
+      "team_run_share": 0.03233256351039261,
+      "appearances": 3,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "fb51fd55",
+    "player": "TM Ealham",
+    "team": "Surrey",
+    "batting": {
+      "rank": 137,
+      "eligible": true,
+      "rating": 23.37,
+      "runs": 32,
+      "average": 8.0,
+      "strike_rate": 69.56521739130434,
+      "team_run_share": 0.02406015037593985,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 43,
+      "eligible": true,
+      "rating": 61.62,
+      "wickets": 9,
+      "average": 38.888888888888886,
+      "economy": 5.645161290322581,
+      "team_wicket_share": 0.17307692307692307,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "89138059",
+    "player": "T Munt",
+    "team": "Sussex",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 45.07,
+      "runs": 59,
+      "average": 29.5,
+      "strike_rate": 78.66666666666667,
+      "team_run_share": 0.07177615571776155,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 59.48,
+      "wickets": 8,
+      "average": 38.25,
+      "economy": 8.052631578947368,
+      "team_wicket_share": 0.22857142857142856,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "6c6aca89",
+    "player": "Toby Roland-Jones",
+    "team": "Middlesex",
+    "batting": {
+      "rank": 115,
+      "eligible": true,
+      "rating": 43.3,
+      "runs": 61,
+      "average": 15.25,
+      "strike_rate": 129.7872340425532,
+      "team_run_share": 0.03123399897593446,
+      "appearances": 8,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 23,
+      "eligible": true,
+      "rating": 74.65,
+      "wickets": 10,
+      "average": 26.7,
+      "economy": 3.985074626865672,
+      "team_wicket_share": 0.14285714285714285,
+      "appearances": 8,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "b9877635",
+    "player": "Tom Bailey",
+    "team": "Lancashire",
+    "batting": {
+      "rank": 122,
+      "eligible": true,
+      "rating": 38.89,
+      "runs": 34,
+      "average": 11.333333333333334,
+      "strike_rate": 136.0,
+      "team_run_share": 0.049490538573508006,
+      "appearances": 8,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": 28,
+      "eligible": true,
+      "rating": 72.94,
+      "wickets": 11,
+      "average": 32.09090909090909,
+      "economy": 4.902777777777778,
+      "team_wicket_share": 0.171875,
+      "appearances": 8,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "25a42048",
+    "player": "Tom Westley",
+    "team": "Essex",
+    "batting": {
+      "rank": 10,
+      "eligible": true,
+      "rating": 89.37,
+      "runs": 372,
+      "average": 53.142857142857146,
+      "strike_rate": 106.28571428571429,
+      "team_run_share": 0.19195046439628483,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 84,
+      "eligible": true,
+      "rating": 19.17,
+      "wickets": 0,
+      "average": null,
+      "economy": 3.5,
+      "team_wicket_share": 0.0,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "64f377be",
+    "player": "TO Wylie",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 64.21,
+      "runs": 65,
+      "average": 65.0,
+      "strike_rate": 73.86363636363636,
+      "team_run_share": 0.20833333333333334,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 6.72,
+      "wickets": 0,
+      "average": null,
+      "economy": 7.2,
+      "team_wicket_share": 0.0,
+      "appearances": 1,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "d99cc23a",
+    "player": "T van der Gugten",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 84.26,
+      "runs": 187,
+      "average": 93.5,
+      "strike_rate": 115.4320987654321,
+      "team_run_share": 0.1746031746031746,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 61.63,
+      "wickets": 5,
+      "average": 30.0,
+      "economy": 3.8297872340425534,
+      "team_wicket_share": 0.15151515151515152,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "2f979390",
+    "player": "TW Boorman",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 58.8,
+      "runs": 99,
+      "average": 24.75,
+      "strike_rate": 117.85714285714286,
+      "team_run_share": 0.08745583038869258,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 16.12,
+      "wickets": 0,
+      "average": null,
+      "economy": 5.0,
+      "team_wicket_share": 0.0,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "ba377b40",
+    "player": "van Buuren",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 82.36,
+      "runs": 195,
+      "average": 65.0,
+      "strike_rate": 104.83870967741936,
+      "team_run_share": 0.17488789237668162,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 47.46,
+      "wickets": 5,
+      "average": 46.0,
+      "economy": 5.2272727272727275,
+      "team_wicket_share": 0.15625,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "ecdd6cc9",
+    "player": "VL Jani",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": 9,
+      "eligible": true,
+      "rating": 89.79,
+      "runs": 374,
+      "average": 62.333333333333336,
+      "strike_rate": 106.55270655270655,
+      "team_run_share": 0.1683926159387663,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 95,
+      "eligible": true,
+      "rating": 5.3,
+      "wickets": 0,
+      "average": null,
+      "economy": 11.0,
+      "team_wicket_share": 0.0,
+      "appearances": 8,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "86e0f3f0",
+    "player": "Wayne Madsen",
+    "team": "Derbyshire",
+    "batting": {
+      "rank": 51,
+      "eligible": true,
+      "rating": 74.29,
+      "runs": 205,
+      "average": 41.0,
+      "strike_rate": 95.79439252336448,
+      "team_run_share": 0.13141025641025642,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "78ab782b",
+    "player": "WJ Bennison",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": 65,
+      "eligible": true,
+      "rating": 69.44,
+      "runs": 295,
+      "average": 32.77777777777778,
+      "strike_rate": 72.66009852216749,
+      "team_run_share": 0.1402757964812173,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    },
+    "bowling": {
+      "rank": 90,
+      "eligible": true,
+      "rating": 10.89,
+      "wickets": 0,
+      "average": null,
+      "economy": 6.0,
+      "team_wicket_share": 0.0,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "c15fb753",
+    "player": "W Luxton",
+    "team": "Yorkshire",
+    "batting": {
+      "rank": 23,
+      "eligible": true,
+      "rating": 83.84,
+      "runs": 360,
+      "average": 40.0,
+      "strike_rate": 101.69491525423729,
+      "team_run_share": 0.17118402282453637,
+      "appearances": 9,
+      "county_completed_matches": 9,
+      "appearance_threshold": 7
+    }
+  },
+  {
+    "player_id": "f54dbda7",
+    "player": "WMH Rhodes",
+    "team": "Durham",
+    "batting": {
+      "rank": 12,
+      "eligible": true,
+      "rating": 88.32,
+      "runs": 415,
+      "average": 59.285714285714285,
+      "strike_rate": 93.89140271493213,
+      "team_run_share": 0.16931864545083639,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 10,
+      "eligible": true,
+      "rating": 84.96,
+      "wickets": 13,
+      "average": 21.846153846153847,
+      "economy": 4.827195467422096,
+      "team_wicket_share": 0.18840579710144928,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "861eed37",
+    "player": "WSA Williams",
+    "team": "Gloucestershire",
+    "batting": {
+      "rank": 133,
+      "eligible": true,
+      "rating": 27.13,
+      "runs": 36,
+      "average": 12.0,
+      "strike_rate": 70.58823529411765,
+      "team_run_share": 0.03228699551569507,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 44,
+      "eligible": true,
+      "rating": 59.42,
+      "wickets": 7,
+      "average": 40.0,
+      "economy": 5.0,
+      "team_wicket_share": 0.18421052631578946,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "97da28bd",
+    "player": "WT Smale",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 29.16,
+      "runs": 53,
+      "average": 10.6,
+      "strike_rate": 59.550561797752806,
+      "team_run_share": 0.04632867132867133,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "8ecb0241",
+    "player": "Y Majid",
+    "team": "Surrey",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 1.59,
+      "runs": 0,
+      "average": 0.0,
+      "strike_rate": 0.0,
+      "team_run_share": 0.0,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 38.95,
+      "wickets": 3,
+      "average": 45.333333333333336,
+      "economy": 5.44,
+      "team_wicket_share": 0.14285714285714285,
+      "appearances": 4,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "57ee1fde",
+    "player": "Yuzvendra Chahal",
+    "team": "Northamptonshire",
+    "batting": {
+      "rank": 148,
+      "eligible": true,
+      "rating": 5.12,
+      "runs": 1,
+      "average": null,
+      "strike_rate": 33.333333333333336,
+      "team_run_share": 0.002004008016032064,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 3,
+      "eligible": true,
+      "rating": 93.17,
+      "wickets": 15,
+      "average": 21.0,
+      "economy": 4.565217391304348,
+      "team_wicket_share": 0.3488372093023256,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "9fd3a210",
+    "player": "Zafar Gohar",
+    "team": "Middlesex",
+    "batting": {
+      "rank": 108,
+      "eligible": true,
+      "rating": 47.37,
+      "runs": 108,
+      "average": 15.428571428571429,
+      "strike_rate": 102.85714285714286,
+      "team_run_share": 0.041682747973755305,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    },
+    "bowling": {
+      "rank": 19,
+      "eligible": true,
+      "rating": 79.44,
+      "wickets": 13,
+      "average": 26.384615384615383,
+      "economy": 4.709382151029748,
+      "team_wicket_share": 0.1625,
+      "appearances": 10,
+      "county_completed_matches": 10,
+      "appearance_threshold": 8
+    }
+  },
+  {
+    "player_id": "d12cead8",
+    "player": "Zain-ul-Hassan",
+    "team": "Glamorgan",
+    "batting": {
+      "rank": null,
+      "eligible": false,
+      "rating": 62.96,
+      "runs": 172,
+      "average": 34.4,
+      "strike_rate": 69.07630522088354,
+      "team_run_share": 0.1264705882352941,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": null,
+      "eligible": false,
+      "rating": 80.96,
+      "wickets": 9,
+      "average": 24.333333333333332,
+      "economy": 5.475,
+      "team_wicket_share": 0.32142857142857145,
+      "appearances": 5,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "63e1e352",
+    "player": "Zaman Akhter",
+    "team": "Essex",
+    "batting": {
+      "rank": 136,
+      "eligible": true,
+      "rating": 25.44,
+      "runs": 37,
+      "average": 7.4,
+      "strike_rate": 78.72340425531915,
+      "team_run_share": 0.024699599465954607,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    },
+    "bowling": {
+      "rank": 83,
+      "eligible": true,
+      "rating": 23.48,
+      "wickets": 3,
+      "average": 96.0,
+      "economy": 6.127659574468085,
+      "team_wicket_share": 0.08108108108108109,
+      "appearances": 6,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  },
+  {
+    "player_id": "1732cd55",
+    "player": "Z Malik",
+    "team": "Warwickshire",
+    "batting": {
+      "rank": 82,
+      "eligible": true,
+      "rating": 59.43,
+      "runs": 177,
+      "average": 25.285714285714285,
+      "strike_rate": 87.19211822660098,
+      "team_run_share": 0.09271870089051859,
+      "appearances": 7,
+      "county_completed_matches": 8,
+      "appearance_threshold": 6
+    }
+  }
+]
