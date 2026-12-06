@@ -366,7 +366,6 @@ function disciplinePanel(label, data, type) {
     panel.append(metricLine("Economy", format(data.economy)));
     panel.append(metricLine("Team wickets share", data.team_wicket_share == null ? "—" : `${format(data.team_wicket_share * 100, 1)}%`));
   }
-  panel.append(metricLine("Appearances", `${data.appearances ?? 0} / ${data.county_completed_matches ?? "—"} (need ${data.appearance_threshold ?? "—"})`));
   return panel;
 }
 function openPlayerDetails(row) {
@@ -378,6 +377,22 @@ function openPlayerDetails(row) {
   subtitle.textContent = row.team + " · " + (row.player_type || "Player").replace("-", " ");
   content.replaceChildren();
 
+  // The leaderboard summary contains overall ratings, while the player dataset
+  // carries the separately calculated discipline ranks.
+  const detailed = playerIndex.find(player =>
+    player.player_id === row.player_id && player.team === row.team
+  ) || {};
+  const batting = row.batting ? {
+    ...row.batting,
+    rank: detailed.batting?.rank ?? null,
+    eligible: detailed.batting?.eligible ?? row.batting.eligible
+  } : null;
+  const bowling = row.bowling ? {
+    ...row.bowling,
+    rank: detailed.bowling?.rank ?? null,
+    eligible: detailed.bowling?.eligible ?? row.bowling.eligible
+  } : null;
+
   const overview = el("div", "player-season-overview");
   overview.append(
     scorecardMetric("Season rating", format(row.rating) + " / 100"),
@@ -386,19 +401,17 @@ function openPlayerDetails(row) {
   content.append(overview);
 
   const disciplines = el("div", "player-season-disciplines");
-  disciplines.append(disciplinePanel("BATTING", row.batting, "batting"));
-  disciplines.append(disciplinePanel("BOWLING", row.bowling, "bowling"));
+  disciplines.append(disciplinePanel("BATTING", batting, "batting"));
+  disciplines.append(disciplinePanel("BOWLING", bowling, "bowling"));
   content.append(disciplines);
 
-  const eligibility = el("div", "player-eligibility");
-  eligibility.append(
-    el("span", "player-eligibility-label", "ELIGIBILITY"),
-    el("strong", "", row.eligible === false ? "Below the 75% threshold" : "Eligible · Meets the 75% threshold")
-  );
+  const appearanceSources = [batting, bowling].filter(Boolean);
+  const appearances = Math.max(0, ...appearanceSources.map(item => Number(item.appearances) || 0));
+  const completed = Math.max(0, ...appearanceSources.map(item => Number(item.county_completed_matches) || 0));
+  const threshold = Math.max(0, ...appearanceSources.map(item => Number(item.appearance_threshold) || 0));
+  const eligibility = el("p", "player-eligibility");
+  eligibility.textContent = `Eligibility: ${row.eligible === false ? "Below the 75% threshold" : "Meets the 75% threshold"} · ${appearances} appearances from ${completed} completed county matches (minimum ${threshold})`;
   content.append(eligibility);
-  if (row.eligible === false) {
-    content.append(el("p", "scorecard-notice", "This player is below the 75% appearance threshold and is not included in the qualifying Player of the Season rankings."));
-  }
   content.append(el("p", "scorecard-source", "Season figures from the published County Championship player ratings dataset."));
   if (typeof dialog.showModal === "function") dialog.showModal();
 }
