@@ -45,3 +45,15 @@
 .player-eligibility-label{color:var(--muted);font-size:9px;font-weight:750;letter-spacing:.13em}
 .player-eligibility strong{font-size:12px;color:var(--green2);text-align:right}
 @media(max-width:520px){.player-eligibility{align-items:flex-start;flex-direction:column;gap:4px}.player-eligibility strong{text-align:left}}
+
+/* Competition switch */
+.topbar{flex-wrap:wrap;row-gap:10px;padding-top:12px;padding-bottom:12px}
+.competition-switch{display:flex;align-items:center;gap:5px;margin-left:auto;padding:5px;background:#14232d;border:1px solid var(--line);border-radius:5px}
+.competition-switch a{display:block;padding:11px 15px;border:1px solid transparent;border-radius:3px;color:var(--muted);font-size:12px;font-weight:750;letter-spacing:.015em;text-decoration:none;white-space:nowrap;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.competition-switch a:hover{color:var(--ink);background:var(--panel2)}
+.competition-switch a.active{background:var(--green);border-color:var(--green);color:#14231c}
+.site-links{display:flex;align-items:center;gap:clamp(12px,1.7vw,24px);margin-left:0}
+.site-links a{color:var(--muted);text-decoration:none;font-size:12px;white-space:nowrap}
+.site-links a:hover{color:var(--green)}
+@media(max-width:1100px){.topbar{gap:14px}.competition-switch{order:3;width:100%;justify-content:center;margin:0}.site-links{margin-left:auto}.topbar nav a{font-size:11px}}
+@media(max-width:680px){.topbar{position:relative;padding:14px 18px}.competition-switch{overflow-x:auto;justify-content:flex-start}.competition-switch a{padding:10px 12px;font-size:11px}.site-links{width:100%;justify-content:space-between;gap:8px}.site-links a{font-size:10px}.season-picker{margin-left:auto}}
