@@ -1,4 +1,4 @@
-name: Deploy County Championship Player Ratings
+name: Deploy County Championship Player Ratings # redeploy player card fixes
 
 on:
   push:
