@@ -113,3 +113,43 @@ body[data-competition="t20-blast"]{--green:#CC1E48;--green2:#A8173B;--panel2:#F8
 /* County Championship division filters */
 .leaderboard-division{margin-left:8px}.leaderboard-division .view-button[aria-pressed="true"]{background:var(--panel2);border-color:var(--green);color:var(--green)}body[data-competition="t20-blast"] .leaderboard-division,body[data-competition="one-day-cup"] .leaderboard-division{display:none}@media(max-width:850px){.leaderboard-division{margin-left:0}}
 \n.award-justification{font-size:12px;line-height:1.55;color:var(--ink);margin:9px 0 0;max-width:760px}.history-award-card .award-justification{font-size:10px;line-height:1.5;margin:7px 0 0;color:var(--ink)}@media(max-width:520px){.award-justification{font-size:11px}.history-award-card .award-justification{font-size:9px}}\n
+
+
+/* Go Well competition-responsive identity: stacked boxed wordmark */
+:root{--brand-accent:#B78B43;--brand-accent-soft:#E5D2AD}
+body[data-competition="t20-blast"]{--brand-accent:#F4A6B8;--brand-accent-soft:#F9D7E0}
+body[data-competition="one-day-cup"]{--brand-accent:#55BCEB;--brand-accent-soft:#BDE8FA}
+.topbar{min-height:112px;padding:14px clamp(18px,3.4vw,52px);gap:18px;align-items:center}
+.brand{display:flex;align-items:center;gap:17px;flex:0 0 auto;min-width:0;letter-spacing:0}
+.brand-mark{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:0;width:112px;height:82px;padding:7px 12px 8px 14px;border:0;border-radius:7px 7px 7px 7px;background:var(--green);color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:31px;font-weight:800;font-style:italic;line-height:.83;letter-spacing:-2.2px;transform:skew(-8deg);box-shadow:4px 0 0 var(--brand-accent)}
+.brand-mark span{display:block;transform:skew(8deg)}
+.brand-mark span+span{margin-top:3px}
+.brand-descriptor{display:block;max-width:145px;color:var(--green);font-family:Inter,Arial,sans-serif;font-size:12px;font-weight:800;line-height:1.45;letter-spacing:.19em}
+.topbar .competition-switch{margin-left:auto;flex:0 1 auto}
+.competition-switch{background:var(--switch-bg);border-radius:5px}
+.competition-switch a{padding:10px 13px;font-size:12px}
+.topbar nav.competition-switch a.active{background:var(--green);border-color:var(--green);color:#fff}
+.site-links{gap:clamp(10px,1.35vw,20px)}
+.site-links a{font-size:12px}
+.season-picker select{border-radius:5px}
+@media(max-width:1180px){
+ .topbar{gap:12px}
+ .topbar .competition-switch{order:3;flex:1 0 100%;margin:0;justify-content:center}
+ .site-links{margin-left:auto}
+}
+@media(max-width:680px){
+ .topbar{position:relative;padding:12px 16px;gap:12px}
+ .brand{gap:12px}
+ .brand-mark{width:78px;height:61px;padding:6px 9px;font-size:23px;letter-spacing:-1.6px;box-shadow:3px 0 0 var(--brand-accent)}
+ .brand-descriptor{max-width:125px;font-size:9px;letter-spacing:.14em;line-height:1.4}
+ .topbar .competition-switch{width:100%;flex:1 0 100%;justify-content:flex-start;overflow-x:auto}
+ .competition-switch a{padding:9px 11px;font-size:10px}
+ .site-links{width:100%;margin:0;justify-content:space-between;gap:7px;overflow-x:auto}
+ .site-links a{font-size:10px}
+ .season-picker{margin-left:auto}
+}
+@media(max-width:380px){
+ .brand-mark{width:68px;height:56px;font-size:20px}
+ .brand-descriptor{max-width:110px;font-size:8px}
+ .season-picker select{padding:7px 18px 7px 8px}
+}
