@@ -1,0 +1,39 @@
+name: Refresh historical county records source snapshots
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 1 * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: historical-records-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Install parser dependency
+        run: python -m pip install beautifulsoup4
+
+      - name: Fetch registered county records pages
+        run: python data/historical-records/fetch_sources.py --root .
+
+      - name: Commit source snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/historical-records/snapshots
+          if git diff --cached --quiet; then
+            echo "No historical source changes."
+          else
+            git commit -m "Refresh historical county records source snapshots"
+            git push
+          fi
