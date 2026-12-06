@@ -24,6 +24,12 @@ permissions:
   pages: write
   id-token: write
 
+# All Pages publishers must share this lock. Otherwise an older, slower
+# season build can overwrite a newer deployment with a stale site artifact.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 jobs:
   build-season:
     runs-on: ubuntu-latest
@@ -85,6 +91,33 @@ jobs:
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push
           fi
+
+      - name: Validate published site data
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          python3 - <<'PY'
+          import csv, json
+          from pathlib import Path
+
+          details_path = Path("site/data/gameweek-details.json")
+          awards_path = Path("site/data/awards.csv")
+          if not details_path.is_file():
+              raise SystemExit("Missing site/data/gameweek-details.json")
+          details = json.loads(details_path.read_text(encoding="utf-8"))
+          with awards_path.open(encoding="utf-8", newline="") as f:
+              awards = list(csv.DictReader(f))
+          expected = [row for row in awards if row["status"] == "Awarded"]
+          missing = []
+          for row in expected:
+              week = details.get(row["season"], {}).get(row["gameweek"], {})
+              role = "batter" if row["award"] == "Batter of the Week" else "bowler"
+              card = week.get(role)
+              if not card or card.get("player") != row["player"] or card.get("team") != row["team"] or not card.get("innings"):
+                  missing.append(f"GW{row['gameweek']} {role}: {row['player']}")
+          if missing:
+              raise SystemExit("Missing weekly innings scorecards: " + "; ".join(missing))
+          print(f"Validated {len(expected)} weekly award scorecards across {len(details.get('2026', {}))} gameweeks.")
+          PY
 
       - name: Configure GitHub Pages
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
