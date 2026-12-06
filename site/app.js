@@ -180,8 +180,11 @@ function renderLeaderboard(data) {
   const disciplineKey = leaderboardView === "batters" ? "batting" : leaderboardView === "bowlers" ? "bowling" : null;
   let rows = sourceRows;
   if (disciplineKey) {
+    const wantedType = leaderboardView === "batters" ? "batter" : "bowler";
     rows = sourceRows
-      .filter(row => row[disciplineKey] && (showIneligible || row[disciplineKey].eligible !== false))
+      .filter(row => (row.player_type === wantedType || row.player_type === "all-rounder")
+        && row[disciplineKey]
+        && (showIneligible || row[disciplineKey].eligible !== false))
       .sort((a, b) => (Number(b[disciplineKey].rating) || 0) - (Number(a[disciplineKey].rating) || 0) || a.player.localeCompare(b.player));
   }
   if (!rows.length) {
@@ -193,8 +196,10 @@ function renderLeaderboard(data) {
   }
   const count = document.querySelector("#leaderboard-count");
   if (count) {
+    const wantedType = leaderboardView === "batters" ? "batter" : "bowler";
     const eligibleCount = disciplineKey
-      ? sourceRows.filter(row => row[disciplineKey] && row[disciplineKey].eligible !== false).length
+      ? sourceRows.filter(row => (row.player_type === wantedType || row.player_type === "all-rounder")
+        && row[disciplineKey] && row[disciplineKey].eligible !== false).length
       : (data?.overall || []).length;
     count.textContent = showIneligible
       ? `Showing ${rows.length} players, including ${Math.max(0, rows.length - eligibleCount)} below the 75% threshold.`
