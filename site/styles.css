@@ -101,9 +101,11 @@ body[data-competition="t20-blast"]{--green:#102D50;--green2:#176DA6;--panel2:#EA
 /* A compact legend explains every achievement mark on each player card. */
 .achievement-key{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
 .achievement-key-title{margin:0 0 8px;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
-.achievement-key-items{display:flex;flex-wrap:wrap;gap:8px 14px}
+.achievement-key-items{display:flex;flex-wrap:nowrap;align-items:center;gap:8px 14px}
 .achievement-key-item{display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:10px;line-height:1.3}
 .achievement-key-item svg{display:block;width:22px;height:22px;flex:none}
 .achievement-key-item:has(svg[viewBox="0 0 40 28"]) svg{width:32px}
 .player-result .achievement-key{margin-top:12px;padding-top:9px}
 .player-result .achievement-key-items{gap:6px 10px}
+
+@media(max-width:520px){.achievement-key-items{gap:6px 9px}.achievement-key-item{font-size:9px;gap:3px}.achievement-key-item svg{width:19px;height:19px}}
