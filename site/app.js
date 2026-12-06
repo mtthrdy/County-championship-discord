@@ -377,12 +377,16 @@ function openPlayerDetails(row) {
   const batting = row.batting ? {
     ...row.batting,
     rank: detailed.batting?.rank ?? null,
-    eligible: detailed.batting?.eligible ?? row.batting.eligible
+    eligible: detailed.batting?.eligible ?? row.batting.eligible,
+    county_completed_matches: detailed.batting?.county_completed_matches ?? row.batting.county_completed_matches ?? null,
+    appearance_threshold: detailed.batting?.appearance_threshold ?? row.batting.appearance_threshold ?? null
   } : null;
   const bowling = row.bowling ? {
     ...row.bowling,
     rank: detailed.bowling?.rank ?? null,
-    eligible: detailed.bowling?.eligible ?? row.bowling.eligible
+    eligible: detailed.bowling?.eligible ?? row.bowling.eligible,
+    county_completed_matches: detailed.bowling?.county_completed_matches ?? row.bowling.county_completed_matches ?? null,
+    appearance_threshold: detailed.bowling?.appearance_threshold ?? row.bowling.appearance_threshold ?? null
   } : null;
 
   const overview = el("div", "player-season-overview");
@@ -399,10 +403,12 @@ function openPlayerDetails(row) {
 
   const appearanceSources = [batting, bowling].filter(Boolean);
   const appearances = Math.max(0, ...appearanceSources.map(item => Number(item.appearances) || 0));
-  const completed = Math.max(0, ...appearanceSources.map(item => Number(item.county_completed_matches) || 0));
-  const threshold = Math.max(0, ...appearanceSources.map(item => Number(item.appearance_threshold) || 0));
+  const completedValues = appearanceSources.map(item => item.county_completed_matches).filter(value => value !== null && value !== undefined && value !== "");
+  const thresholdValues = appearanceSources.map(item => item.appearance_threshold).filter(value => value !== null && value !== undefined && value !== "");
+  const completed = completedValues.length ? Math.max(...completedValues.map(Number)) : null;
+  const threshold = thresholdValues.length ? Math.max(...thresholdValues.map(Number)) : null;
   const eligibility = el("p", "player-eligibility");
-  eligibility.textContent = `Eligibility: ${row.eligible === false ? "Below the 75% threshold" : "Meets the 75% threshold"} · ${appearances} appearances from ${completed} completed county matches (minimum ${threshold})`;
+  eligibility.textContent = `Eligibility: ${row.eligible === false ? "Below the 75% threshold" : "Meets the 75% threshold"} · ${appearances} appearances from ${completed ?? "—"} completed county matches (minimum ${threshold ?? "—"})`;
   content.append(eligibility);
   content.append(el("p", "scorecard-source", "Season figures from the published County Championship player ratings dataset."));
   if (typeof dialog.showModal === "function") dialog.showModal();
