@@ -1,0 +1,103 @@
+name: Build player achievement badges
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'player_of_week/achievement_engine.py'
+      - '.github/workflows/achievement-badges.yml'
+      - 'site/app.js'
+  schedule:
+    - cron: "15 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-achievements:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Download Cricsheet archives
+        run: |
+          curl --fail --location --retry 3 https://cricsheet.org/downloads/ms_json.zip --output /tmp/county.zip
+          curl --fail --location --retry 3 https://cricsheet.org/downloads/ntb_json.zip --output /tmp/t20.zip
+          curl --fail --location --retry 3 https://cricsheet.org/downloads/rlc_json.zip --output /tmp/one-day.zip
+          mkdir -p /tmp/county /tmp/t20 /tmp/one-day
+          unzip -q /tmp/county.zip -d /tmp/county
+          unzip -q /tmp/t20.zip -d /tmp/t20
+          unzip -q /tmp/one-day.zip -d /tmp/one-day
+
+      - name: Build 2026 achievement records
+        run: |
+          python3 -m py_compile player_of_week/achievement_engine.py
+          python3 player_of_week/achievement_engine.py --season 2026 --archive /tmp/county --players site/data/2026/players.json --awards site/data/awards.csv --output site/data/2026/achievements.json
+          python3 player_of_week/achievement_engine.py --season 2026 --archive /tmp/t20 --players site/data/t20-blast/2026/players.json --awards site/data/t20-blast/awards.csv --output site/data/t20-blast/2026/achievements.json
+          python3 player_of_week/achievement_engine.py --season 2026 --archive /tmp/one-day --players site/data/one-day-cup/2026/players.json --awards site/data/one-day-cup/awards.csv --output site/data/one-day-cup/2026/achievements.json
+
+      - name: Validate achievement output
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          files = [
+              Path("site/data/2026/achievements.json"),
+              Path("site/data/t20-blast/2026/achievements.json"),
+              Path("site/data/one-day-cup/2026/achievements.json"),
+          ]
+          required = {"potw", "fifties", "centuries", "double_centuries", "hat_tricks", "five_wicket_hauls", "ten_wicket_hauls"}
+          for path in files:
+              rows = json.loads(path.read_text(encoding="utf-8"))
+              if not rows or any(not required.issubset(row) for row in rows):
+                  raise SystemExit(f"Invalid or empty achievement dataset: {path}")
+              if len({(row["player_id"], row["team"]) for row in rows}) != len(rows):
+                  raise SystemExit(f"Duplicate player keys in {path}")
+              print(f"{path}: {len(rows)} players")
+          PY
+
+      - name: Commit achievement datasets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/2026/achievements.json site/data/t20-blast/2026/achievements.json site/data/one-day-cup/2026/achievements.json
+          if git diff --cached --quiet; then
+            echo "Achievement data is already up to date."
+          else
+            git commit -m "Publish 2026 player achievement badges"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload site for deployment
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build-achievements
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy Go Well
+        id: deployment
+        uses: actions/deploy-pages@v4
