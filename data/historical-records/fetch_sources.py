@@ -46,7 +46,7 @@ def extract_tables(html: str) -> list[dict]:
     content = soup.select_one(".mw-parser-output") or soup
     tables = []
     current_section = "Lead"
-    for child in content.find_all(["h2", "h3", "h4", "table"], recursive=False):
+    for child in content.find_all(["h2", "h3", "h4", "table"], recursive=True):
         if child.name in {"h2", "h3", "h4"}:
             current_section = clean(child.get_text(" ", strip=True))
             continue
@@ -118,7 +118,7 @@ def main() -> int:
         "results": results,
         "failures": failures,
     }
-    (output / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (output / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
     return 1 if failures else 0
 
