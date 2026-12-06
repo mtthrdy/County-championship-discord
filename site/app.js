@@ -109,6 +109,56 @@ function setStatus(message, warning = false) {
   const status = document.querySelector("#data-status");
   status.replaceChildren(el("span", warning ? "status-dot warning" : "status-dot"), el("span", "", message));
 }
+function awardJustification(award, role) {
+  if (!award || !award.player || award.status !== "Awarded") return "";
+  const surname = String(award.player).trim().split(/\\s+/).pop();
+  const season = String(award.season);
+  const week = String(award.gameweek);
+  const details = gameweekDetails?.[season]?.[week]?.[role];
+  const innings = Array.isArray(details?.innings) ? details.innings : [];
+  const score = Number(award.rating);
+  const scoreText = Number.isFinite(score) ? score.toFixed(2) : null;
+  const fmtStat = (value, digits = 1) => Number.isFinite(Number(value)) ? Number(value).toFixed(digits) : null;
+
+  if (role === "batter") {
+    const runs = Number(award.runs);
+    const best = innings.reduce((top, item) => {
+      const value = Number(item?.batting?.runs);
+      return Number.isFinite(value) && (!top || value > top.runs) ? { runs: value, balls: Number(item.batting.balls) } : top;
+    }, null);
+    const milestones = innings.map(item => Number(item?.batting?.runs)).filter(Number.isFinite);
+    const hundred = milestones.some(value => value >= 100);
+    const fifty = milestones.some(value => value >= 50);
+    let first = Number.isFinite(runs) ? `${surname} led the batting standings with ${runs} runs` : `${surname} produced the leading batting performance`;
+    if (best) first += `, including ${best.runs} in an innings${best.balls > 0 ? ` from ${best.balls} balls` : ""}`;
+    first += ".";
+    const rate = fmtStat(award.strike_rate, 1);
+    const average = fmtStat(award.average, 1);
+    let second = hundred ? "A century provided a major platform" : fifty ? "An innings of 50 or more provided a major platform" : "That run-scoring volume provided the platform";
+    if (rate) second += `, while a strike rate of ${rate}${competitionKey === "county-championship" ? "" : ""}`;
+    else if (average) second += `, backed by an average of ${average}`;
+    if (scoreText) second += `, helped secure the highest eligible batting rating of ${scoreText}/100 for the period.`;
+    else second += " helped secure the Batter of the Week award.";
+    return first + " " + second;
+  }
+
+  const wickets = Number(award.wickets);
+  const best = innings.reduce((top, item) => {
+    const value = Number(item?.bowling?.wickets);
+    return Number.isFinite(value) && (!top || value > top.wickets) ? { wickets: value, runs: Number(item.bowling.runs), overs: item.bowling.overs } : top;
+  }, null);
+  let first = Number.isFinite(wickets) ? `${surname} topped the bowling charts with ${wickets} wickets` : `${surname} produced the leading bowling performance`;
+  if (best) first += `, including a spell of ${best.wickets} for ${Number.isFinite(best.runs) ? best.runs : "—"}${best.overs ? ` from ${best.overs} overs` : ""}`;
+  first += ".";
+  const average = fmtStat(award.average, 1);
+  const economy = fmtStat(award.economy, 2);
+  let second = average ? `A bowling average of ${average}` : "The wicket-taking return";
+  if (economy) second += ` and an economy rate of ${economy}`;
+  if (scoreText) second += ` helped deliver the highest eligible bowling rating of ${scoreText}/100 for the period.`;
+  else second += " secured the Bowler of the Week award.";
+  return first + " " + second;
+}
+
 function showAward(targetId, award, role) {
   const card = document.getElementById(targetId);
   const name = card.querySelector(".award-player h3");
