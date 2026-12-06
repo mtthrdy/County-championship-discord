@@ -37,6 +37,7 @@ def main():
         info = obj.get("info", {})
         registry = info.get("registry", {}).get("people", {})
         match_wickets = defaultdict(int)
+        match_bowler_teams = {}
         for innings in obj.get("innings", []):
             batting_team = innings.get("team", "")
             teams = info.get("teams", [])
@@ -52,6 +53,7 @@ def main():
                     runs = ball.get("runs", {})
                     scores[batter] += int(runs.get("batter", 0))
                     bowler_id = registry.get(bowler, norm(bowler))
+                    match_bowler_teams[bowler] = bowling_team
                     wickets = ball.get("wickets", [])
                     credited = [w for w in wickets if norm(w.get("kind", "").replace("_", " ")) in CREDITED]
                     if credited:
@@ -85,13 +87,10 @@ def main():
                     if key: counts[key]["five_wicket_hauls"] += 1
         for bowler, wickets in match_wickets.items():
             if wickets >= 10:
-                teams = info.get("teams", [])
-                # The bowler's team is the side opposite the innings batting team; resolve from roster.
-                for team in teams:
-                    key = ensure(registry.get(bowler, norm(bowler)), bowler, team)
-                    if key:
-                        counts[key]["ten_wicket_hauls"] += 1
-                        break
+                team = match_bowler_teams.get(bowler)
+                key = ensure(registry.get(bowler, norm(bowler)), bowler, team or "")
+                if key:
+                    counts[key]["ten_wicket_hauls"] += 1
 
     with a.awards.open(newline="", encoding="utf-8") as f:
         for award in csv.DictReader(f):
