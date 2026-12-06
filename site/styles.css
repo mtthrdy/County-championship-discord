@@ -272,3 +272,19 @@ body[data-competition="one-day-cup"]{--brand-accent:#55BCEB;--brand-accent-soft:
   .site-links{gap:8px}
   .site-links a{font-size:14px}
 }
+
+
+/* Approved Go Well wordmark artwork — use the same original mark in each competition palette. */
+.brand-mark{
+  display:block;flex:0 0 260px;width:260px;height:auto;max-width:100%;
+  padding:0;border:0;border-radius:0;background:transparent;transform:none;
+  box-shadow:none;object-fit:contain;align-self:center
+}
+.brand-mark.logo-t20,.brand-mark.logo-one-day{display:none}
+body[data-competition="t20-blast"] .brand-mark.logo-county,
+body[data-competition="one-day-cup"] .brand-mark.logo-county{display:none}
+body[data-competition="t20-blast"] .brand-mark.logo-t20,
+body[data-competition="one-day-cup"] .brand-mark.logo-one-day{display:block}
+@media(max-width:1180px){.brand-mark{flex-basis:146px;width:146px;height:auto}}
+@media(max-width:600px){.brand-mark{flex-basis:112px;width:112px;height:auto}}
+@media(max-width:380px){.brand-mark{flex-basis:82px;width:82px;height:auto}}
