@@ -76,17 +76,13 @@ function renderAwards(rows) {
   renderAwardHistory(seasonRows);
 }
 function renderAwardHistory(rows) {
-  const body = document.querySelector("#award-history-body");
+  const container = document.querySelector("#award-history-list");
   const note = document.querySelector("#award-history-note");
-  if (!body) return;
-  body.replaceChildren();
+  if (!container) return;
+  container.replaceChildren();
   const weeks = [...new Set(rows.map(row => Number(row.gameweek)))].sort((a, b) => b - a);
   if (!weeks.length) {
-    const tr = el("tr");
-    const td = el("td", "empty-cell", "No historic awards are available for this season yet.");
-    td.colSpan = 4;
-    tr.append(td);
-    body.append(tr);
+    container.append(el("p", "empty-cell", "Award history will appear here when data is available."));
     note.textContent = "Award history will appear here once gameweeks have been processed.";
     return;
   }
@@ -95,27 +91,36 @@ function renderAwardHistory(rows) {
     const weekRows = rows.filter(row => Number(row.gameweek) === week);
     const batter = weekRows.find(row => row.award === "Batter of the Week");
     const bowler = weekRows.find(row => row.award === "Bowler of the Week");
-    const status = weekRows.some(row => row.data_status === "Provisional") ? "Provisional" : "Complete";
-    const tr = document.createElement("tr");
-    tr.append(el("td", "position", String(week)));
-    tr.append(awardHistoryCell(batter, "batter"));
-    tr.append(awardHistoryCell(bowler, "bowler"));
-    tr.append(el("td", status === "Provisional" ? "history-status provisional" : "history-status", status));
-    body.append(tr);
+    const provisional = weekRows.some(row => row.data_status === "Provisional");
+    const section = el("section", "history-week");
+    section.setAttribute("aria-label", `Gameweek ${week} awards`);
+    const heading = el("div", "history-week-heading");
+    heading.append(el("h3", "", `GAMEWEEK ${week}`));
+    heading.append(el("span", provisional ? "history-status provisional" : "history-status", provisional ? "PROVISIONAL DATA" : "COMPLETE"));
+    const cards = el("div", "history-award-grid");
+    cards.append(historyAwardCard(batter, "batter"));
+    cards.append(historyAwardCard(bowler, "bowler"));
+    section.append(heading, cards);
+    container.append(section);
   }
 }
-function awardHistoryCell(award, role) {
-  const cell = el("td", "history-award");
-  if (!award || award.status !== "Awarded" || !award.player) {
-    cell.append(el("span", "history-player", "No qualifying performance"));
-    return cell;
-  }
-  const title = el("strong", "history-player", award.player);
-  const detail = role === "batter"
-    ? `${award.team} · ${award.runs} runs · Avg ${format(award.average)} · SR ${format(award.strike_rate)} · ${format(award.rating)} rating`
-    : `${award.team} · ${award.wickets} wickets · Avg ${format(award.average)} · Econ ${format(award.economy)} · ${format(award.rating)} rating`;
-  cell.append(title, el("span", "history-detail", detail));
-  return cell;
+function historyAwardCard(award, role) {
+  const awarded = award && award.status === "Awarded" && award.player;
+  const card = el("article", "award-card history-award-card");
+  const top = el("div", "award-top");
+  top.append(el("span", "award-label", role === "batter" ? "BATTER OF THE WEEK" : "BOWLER OF THE WEEK"));
+  top.append(el("span", role === "batter" ? "award-symbol bat-icon" : "award-symbol ball-icon"));
+  const player = el("div", "award-player");
+  player.append(el("h3", "", awarded ? award.player : "No qualifying performance"));
+  player.append(el("p", "", awarded ? (award.team || "County not recorded") : "—"));
+  const score = el("div", "award-score");
+  score.append(el("strong", "", awarded ? format(award.rating) : "—"));
+  score.append(el("span", "", "/ 100"));
+  const stats = role === "batter"
+    ? (awarded ? `${award.runs || 0} runs · Average ${format(award.average)} · SR ${format(award.strike_rate)}` : "No award recorded for this gameweek.")
+    : (awarded ? `${award.wickets || 0} wickets · Average ${format(award.average)} · Economy ${format(award.economy)}` : "No award recorded for this gameweek.");
+  card.append(top, player, score, el("p", "award-stats", stats));
+  return card;
 }
 function playerTypeIcon(type) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
