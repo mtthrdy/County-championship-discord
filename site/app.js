@@ -170,6 +170,7 @@ function showAward(targetId, award, role) {
   const county = card.querySelector(".award-player p");
   const score = card.querySelector(".award-score strong");
   const stats = card.querySelector(".award-stats");
+  card.querySelector(".award-justification")?.remove();
   if (!award || !award.player) {
     name.textContent = "No qualifying performance";
     county.textContent = "—";
@@ -184,6 +185,8 @@ function showAward(targetId, award, role) {
   stats.textContent = role === "batter"
     ? `${award.runs || 0} runs · Average ${format(award.average)} · SR ${format(award.strike_rate)}`
     : `${award.wickets || 0} wickets · Average ${format(award.average)} · Economy ${format(award.economy)}`;
+  const justification = awardJustification(award, role);
+  if (justification) card.append(el("p", "award-justification", justification));
   makeAwardCardInteractive(card, award, role);
 }
 function renderAwards(rows) {
@@ -246,6 +249,9 @@ function openAwardDetails(award, role) {
   title.textContent = award.player + " · " + (role === "batter" ? "Batter" : "Bowler") + " of the Week";
   subtitle.textContent = (award.team || "County not recorded") + " · " + stageLabel + " · " + (award.data_status || "Data status unavailable");
   content.replaceChildren();
+
+  const justification = awardJustification(award, role);
+  if (justification) content.append(el("p", "award-justification scorecard-justification", justification));
 
   if (award.data_status === "Provisional") {
     content.append(el("p", "scorecard-notice", "Provisional gameweek: these figures cover the complete match data available and may not include every scheduled fixture."));
@@ -356,6 +362,8 @@ function historyAwardCard(award, role) {
     ? (awarded ? `${award.runs || 0} runs · Average ${format(award.average)} · SR ${format(award.strike_rate)}` : "No award recorded for this gameweek.")
     : (awarded ? `${award.wickets || 0} wickets · Average ${format(award.average)} · Economy ${format(award.economy)}` : "No award recorded for this gameweek.");
   card.append(top, player, score, el("p", "award-stats", stats));
+  const justification = awarded ? awardJustification(award, role) : "";
+  if (justification) card.append(el("p", "award-justification", justification));
   if (awarded) makeAwardCardInteractive(card, award, role);
   return card;
 }
