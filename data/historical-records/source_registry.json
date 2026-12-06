@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "dataset": "county_first_class_historical_records",
+  "competition_scope": "first-class",
+  "source_policy": "Wikipedia county record pages are discovery/transcription sources. Every imported record must retain its page URL, retrieval date, source note, and verification status. Do not label these as County Championship-only records.",
+  "index_url": "https://en.wikipedia.org/wiki/Lists_of_cricket_records",
+  "counties": [
+    {
+      "county": "Derbyshire",
+      "page_title": "List of Derbyshire first-class cricket records",
+      "url": "https://en.wikipedia.org/wiki/List_of_Derbyshire_first-class_cricket_records",
+      "status": "page-listed"
+    },
+    {
+      "county": "Durham",
+      "page_title": "List of Durham first-class cricket records",
+      "url": "https://en.wikipedia.org/wiki/List_of_Durham_first-class_cricket_records",
+      "status": "page-listed"
+    },
+    {
+      "county": "Essex",
+      "page_title": "List of Essex first-class cricket records",
+      "url": "https://en.wikipedia.org/wiki/List_of_Essex_first-class_cricket_records",
+      "status": "page-listed"
+    },
+    {
+      "county": "Glamorgan",
+      "page_title": "List of Glamorgan first-class cricket records",
+      "url": "https://en.wikipedia.org/wiki/List_of_Glamorgan_first-class_cricket_records",
+      "status": "page-listed"
+    },
+    {
+      "county": "Gloucestershire",
+      "page_title": null,
+      "url": null,
+      "status": "no-dedicated-page-listed",
+      "fallback": "Investigate official club records or another public source; do not infer totals."
+    },
+    {
+      "county": "Hampshire",
+      "page_title": "List of Hampshire County Cricket Club first-class cricket records",
+      "url": "https://en.wikipedia.org/wiki/List_of_Hampshire_County_Cricket_Club_first-class_cricket_records",
+      "status": "page-listed"
+    },
+    {
+      "county": "Kent",
+      "page_title": "List of Kent County Cricket Club first-class cricket records",
+      "url": "https://en.wikipedia.org/wiki/List_of_Kent_County_Cricket_Club_first-class_cricket_records",
+      "status": "page-listed"
+    },
+    {
+      "county": "Lancashire",
+      "page_title": null,
+      "url": null,
+      "status": "no-dedicated-page-listed",
+      "fallback": "Investigate the club records article; confirm each statistic's first-class scope."
+    },
+    {
+      "county": "Leicestershire",
+      "page_title": null,
+      "url": null,
+      "status": "no-dedicated-page-listed",
+      "fallback": "Investigate official club records or another public source; do not infer totals."
+    },
+    {
+      "county": "Middlesex",
+      "page_title": null,
+      "url": null,
+      "status": "no-dedicated-page-listed",
+      "fallback": "Investigate official club records or another public source; confirm first-class scope."
+    },
+    {
+      "county": "Northamptonshire",
+      "page_title": null,
+      "url": null,
+      "status": "no-dedicated-first-class-page-listed",
+      "fallback": "A List A records page is listed, but a first-class page is not."
+    },
+    {
+      "county": "Nottinghamshire",
+      "page_title": null,
+      "url": null,
+      "status": "no-dedicated-page-listed",
+      "fallback": "Investigate official club records or another public source; do not infer totals."
+    },
+    {
+      "county": "Somerset",
+      "page_title": "List of Somerset first-class cricket records",
+      "url": "https://en.wikipedia.org/wiki/List_of_Somerset_first-class_cricket_records",
+      "status": "page-listed"
+    },
+    {
+      "county": "Surrey",
+      "page_title": "List of Surrey first-class cricket records",
+      "url": "https://en.wikipedia.org/wiki/List_of_Surrey_first-class_cricket_records",
+      "status": "page-listed"
+    },
+    {
+      "county": "Sussex",
+      "page_title": null,
+      "url": null,
+      "status": "no-dedicated-page-listed",
+      "fallback": "Investigate official club records or another public source; do not infer totals."
+    },
+    {
+      "county": "Warwickshire",
+      "page_title": null,
+      "url": null,
+      "status": "no-dedicated-page-listed",
+      "fallback": "Investigate official club records or another public source; do not infer totals."
+    },
+    {
+      "county": "Worcestershire",
+      "page_title": null,
+      "url": null,
+      "status": "no-dedicated-page-listed",
+      "fallback": "Investigate official club records or another public source; do not infer totals."
+    },
+    {
+      "county": "Yorkshire",
+      "page_title": null,
+      "url": null,
+      "status": "no-dedicated-page-listed",
+      "fallback": "Investigate official club records or another public source; do not infer totals."
+    }
+  ]
+}
