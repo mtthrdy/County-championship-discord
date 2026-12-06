@@ -341,3 +341,74 @@ body[data-competition="one-day-cup"] .brand-mark.logo-one-day{display:block}
     padding:0;border:0;background:transparent;border-radius:0;
   }
 }
+
+
+/* Desktop header correction: preserve mobile layout; give the right-hand controls real room. */
+@media(min-width:1381px){
+  .topbar{
+    width:calc(100% - 32px);min-height:224px;margin:14px 16px 0;padding:22px 30px;
+    display:grid;grid-template-columns:450px minmax(0,1fr) 126px;
+    grid-template-rows:1fr 1fr;column-gap:24px;row-gap:8px;
+    align-items:center;overflow:visible
+  }
+  .brand{
+    grid-column:1;grid-row:1 / 3;gap:22px;padding-right:22px;
+    border-right:1px solid #9B9E91;min-width:0
+  }
+  .brand-mark{flex:0 0 250px;width:250px;height:auto;max-width:100%}
+  .brand-descriptor{
+    max-width:150px;font-size:22px;line-height:1.18;letter-spacing:.15em;
+    overflow-wrap:normal
+  }
+  .topbar .competition-switch{
+    grid-column:2 / 4;grid-row:1;align-self:end;justify-self:stretch;
+    display:flex;justify-content:flex-start;gap:7px;margin:0;padding:0;
+    border:0;background:transparent;min-width:0
+  }
+  .competition-switch a{
+    min-width:0;min-height:56px;padding:7px 17px;flex:0 1 auto;
+    font-size:26px;line-height:1.05;border-radius:13px
+  }
+  .site-links{
+    grid-column:2;grid-row:2;align-self:start;justify-self:stretch;
+    display:flex;justify-content:space-between;align-items:center;
+    gap:14px;min-width:0;margin:0;padding:8px 0 0;overflow:visible
+  }
+  .site-links a{
+    flex:0 1 auto;min-width:0;padding:0 2px 11px;
+    font-size:25px;line-height:1.1;white-space:nowrap
+  }
+  .site-links a.active:after{height:5px}
+  .season-picker{
+    grid-column:3;grid-row:2;align-self:start;justify-self:end;
+    display:flex;align-items:center;margin:8px 0 0;min-width:0
+  }
+  .season-picker select{
+    width:126px;min-height:48px;padding:7px 29px 7px 14px;
+    font-size:24px;border-radius:11px
+  }
+}
+/* Intermediate desktop/tablet widths use the proven stacked header rather than a cramped desktop grid. */
+@media(min-width:1181px) and (max-width:1380px){
+  .topbar{
+    width:calc(100% - 32px);min-height:0;margin:14px 16px 0;padding:18px;
+    display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto;
+    gap:14px 14px
+  }
+  .brand{grid-column:1;grid-row:1;border-right:0;padding:0;gap:18px}
+  .brand-mark{flex:0 0 146px;width:146px;height:auto}
+  .brand-descriptor{max-width:175px;font-size:16px;letter-spacing:.15em}
+  .season-picker{grid-column:2;grid-row:1;align-self:center;margin:0}
+  .season-picker select{width:112px;min-height:48px;font-size:23px}
+  .topbar .competition-switch{
+    grid-column:1 / 3;grid-row:2;justify-self:stretch;align-self:auto;
+    display:flex;justify-content:space-between;gap:8px;padding:0;border:0;background:transparent
+  }
+  .competition-switch a{flex:1;min-height:52px;padding:8px 10px;font-size:23px}
+  .site-links{
+    grid-column:1 / 3;grid-row:3;display:flex;justify-content:space-between;
+    gap:12px;padding:0;margin:0;overflow-x:auto
+  }
+  .site-links a{font-size:22px;padding-bottom:8px}
+  .site-links a.active:after{height:4px}
+}
