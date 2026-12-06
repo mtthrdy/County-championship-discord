@@ -98,7 +98,7 @@ function renderAwards(rows) {
   } else {
     const latestWeek = Math.max(...completed.map(row => Number(row.gameweek)));
     const weekRows = seasonRows.filter(row => Number(row.gameweek) === latestWeek);
-    document.querySelector("#gameweek-label").textContent = `Gameweek ${latestWeek}`;
+    document.querySelector("#gameweek-label").textContent = weekRows.find(row => row.stage_label)?.stage_label || (competitionKey === "county-championship" ? "Gameweek " + latestWeek : "Match period " + latestWeek);
     showAward("batter-award", weekRows.find(row => row.award === "Batter of the Week"), "batter");
     showAward("bowler-award", weekRows.find(row => row.award === "Bowler of the Week"), "bowler");
   }
@@ -119,7 +119,7 @@ function makeAwardCardInteractive(card, award, role) {
   card.classList.add("is-clickable");
   card.setAttribute("role", "button");
   card.setAttribute("tabindex", "0");
-  card.setAttribute("aria-label", "View " + award.player + "'s " + role + " scorecard for gameweek " + award.gameweek);
+  card.setAttribute("aria-label", "View " + award.player + "'s " + role + " scorecard for " + (award.stage_label || (competitionKey === "county-championship" ? "gameweek " : "match period ") + award.gameweek));
   if (!card.querySelector(".award-card-action")) card.append(el("span", "award-card-action", "VIEW SCORECARD ↗"));
   card.onclick = () => openAwardDetails(award, role);
   card.onkeydown = event => {
@@ -141,10 +141,12 @@ function openAwardDetails(award, role) {
   const content = document.querySelector("#scorecard-content");
   const season = String(award.season);
   const week = String(award.gameweek);
-  const details = gameweekDetails && gameweekDetails[season] && gameweekDetails[season][week]
-    ? gameweekDetails[season][week][role] : null;
+  const stageLabel = award.stage_label || (competitionKey === "county-championship" ? "Gameweek " + week : "Match period " + week);
+  const detailRecord = gameweekDetails && gameweekDetails[season] && gameweekDetails[season][week]
+    ? gameweekDetails[season][week] : null;
+  const details = detailRecord ? (detailRecord[role] || null) : null;
   title.textContent = award.player + " · " + (role === "batter" ? "Batter" : "Bowler") + " of the Week";
-  subtitle.textContent = (award.team || "County not recorded") + " · Gameweek " + week + " · " + (award.data_status || "Data status unavailable");
+  subtitle.textContent = (award.team || "County not recorded") + " · " + stageLabel + " · " + (award.data_status || "Data status unavailable");
   content.replaceChildren();
 
   if (award.data_status === "Provisional") {
@@ -160,7 +162,7 @@ function openAwardDetails(award, role) {
         : "Date unavailable";
       const heading = el("div", "scorecard-innings-heading");
       heading.append(el("div", "", innings.team + " v " + innings.opposition));
-      heading.append(el("span", "", dateLabel + " · " + (innings.division || "County Championship") + " · Innings " + innings.innings));
+      heading.append(el("span", "", dateLabel + " · " + (innings.stage_label || innings.division || competition.name) + " · Innings " + innings.innings));
       card.append(heading);
       const grid = el("div", "scorecard-metrics");
       if (role === "batter" && innings.batting) {
@@ -199,19 +201,20 @@ function renderAwardHistory(rows) {
   const weeks = [...new Set(rows.map(row => Number(row.gameweek)))].sort((a, b) => b - a);
   if (!weeks.length) {
     container.append(el("p", "empty-cell", "Award history will appear here when data is available."));
-    note.textContent = "Award history will appear here once gameweeks have been processed.";
+    note.textContent = competitionKey === "county-championship" ? "Award history will appear here once gameweeks have been processed." : "Award history will appear here as group-stage periods and knockout rounds are processed.";
     return;
   }
-  note.textContent = `${weeks.length} gameweeks in the archive. Provisional weeks are clearly marked.`;
+  note.textContent = `${weeks.length} ${competitionKey === "county-championship" ? "gameweeks" : "match periods and knockout stages"} in the archive. Provisional data is clearly marked.`;
   for (const week of weeks) {
     const weekRows = rows.filter(row => Number(row.gameweek) === week);
     const batter = weekRows.find(row => row.award === "Batter of the Week");
     const bowler = weekRows.find(row => row.award === "Bowler of the Week");
     const provisional = weekRows.some(row => row.data_status === "Provisional");
     const section = el("section", "history-week");
-    section.setAttribute("aria-label", `Gameweek ${week} awards`);
+    const stageLabel = weekRows.find(row => row.stage_label)?.stage_label || (competitionKey === "county-championship" ? "Gameweek " + week : "Match period " + week);
+    section.setAttribute("aria-label", stageLabel + " awards");
     const heading = el("div", "history-week-heading");
-    heading.append(el("h3", "", `GAMEWEEK ${week}`));
+    heading.append(el("h3", "", stageLabel.toUpperCase()));
     heading.append(el("span", provisional ? "history-status provisional" : "history-status", provisional ? "PROVISIONAL DATA" : "COMPLETE"));
     const cards = el("div", "history-award-grid");
     cards.append(historyAwardCard(batter, "batter"));
