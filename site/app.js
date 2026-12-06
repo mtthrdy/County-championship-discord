@@ -424,7 +424,7 @@ async function init() {
     console.error(error);
   }
   try {
-    gameweekDetails = await getJson("data/gameweek-details.json");
+    gameweekDetails = await getJson("data/gameweek-details.json?v=20261206-2");
   } catch (error) {
     gameweekDetails = {};
     console.warn("Weekly innings scorecards are not published yet.", error);
