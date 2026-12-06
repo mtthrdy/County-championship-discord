@@ -1,4 +1,11 @@
-const DATA_ROOT = "data";
+const COMPETITIONS = {
+  "county-championship": { name: "County Championship", short: "COUNTY CHAMPIONSHIP", root: season => `data/${season}`, awards: "data/awards.csv", details: "data/gameweek-details.json", source: "Cricsheet County Championship ball-by-ball data" },
+  "t20-blast": { name: "T20 Blast", short: "T20 BLAST", root: season => `data/t20-blast/${season}`, awards: "data/t20-blast/awards.csv", details: "data/t20-blast/gameweek-details.json", source: "Cricsheet T20 Blast ball-by-ball data" },
+  "one-day-cup": { name: "One-Day Cup", short: "ONE-DAY CUP", root: season => `data/one-day-cup/${season}`, awards: "data/one-day-cup/awards.csv", details: "data/one-day-cup/gameweek-details.json", source: "Cricsheet One-Day Cup ball-by-ball data" }
+};
+const requestedCompetition = new URLSearchParams(window.location.search).get("competition");
+let competitionKey = COMPETITIONS[requestedCompetition] ? requestedCompetition : "county-championship";
+let competition = COMPETITIONS[competitionKey];
 const CLUB_BADGES = {
   Somerset: "https://a4.espncdn.com/combiner/i?img=%2Fi%2Fteamlogos%2Fcricket%2F500%2F1333.png",
   Worcestershire: "https://cdn11.bigcommerce.com/s-24cajm/images/stencil/1280x1280/g/worcestershire%20ccc%20pathway%20web%20logo__55422.original.png"
@@ -180,7 +187,7 @@ function openAwardDetails(award, role) {
       content.append(card);
     }
   }
-  content.append(el("p", "scorecard-source", "Source: Cricsheet County Championship ball-by-ball data · ODC-BY 1.0."));
+  content.append(el("p", "scorecard-source", "Source: " + competition.source + " · ODC-BY 1.0."));
   if (typeof dialog.showModal === "function") dialog.showModal();
 }
 
@@ -448,16 +455,19 @@ function renderSearch(query) {
 }
 async function loadSeason() {
   const season = document.querySelector("#season-select").value;
-  const root = `${DATA_ROOT}/${season}`;
+  const root = competition.root(season);
   setStatus(`Loading ${season} data`);
   try {
-    const [seasonJson, playersJson] = await Promise.all([
-      getJson(`${root}/season.json`), getJson(`${root}/players.json`)
+    const [seasonJson, playersJson, awardsCsv, detailsJson] = await Promise.all([
+      getJson(`${root}/season.json`), getJson(`${root}/players.json`),
+      getText(competition.awards), getJson(competition.details)
     ]);
+    awards = parseCsv(awardsCsv);
+    gameweekDetails = detailsJson || {};
     seasonData = seasonJson;
     playerIndex = playersJson;
     const disclaimer = document.querySelector("#season-disclaimer");
-    if (disclaimer) disclaimer.hidden = season !== "2026";
+    if (disclaimer) disclaimer.hidden = competitionKey !== "county-championship" || season !== "2026";
     const types = new Map((seasonData.overall || []).map(row => [`${row.player_id}|${row.team}`, row.player_type]));
     playerIndex.forEach(row => { row.player_type = types.get(`${row.player_id}|${row.team}`) || "player"; });
     renderLeaderboard(seasonData);
@@ -478,7 +488,7 @@ async function loadSeason() {
     seasonData = null;
     playerIndex = [];
     const disclaimer = document.querySelector("#season-disclaimer");
-    if (disclaimer) disclaimer.hidden = season !== "2026";
+    if (disclaimer) disclaimer.hidden = competitionKey !== "county-championship" || season !== "2026";
     renderLeaderboard(null);
     renderAwards(awards);
     setStatus(`${season} data is not published yet`, true);
@@ -488,17 +498,18 @@ async function loadSeason() {
   }
 }
 async function init() {
-  try {
-    awards = parseCsv(await getText("data/awards.csv"));
-  } catch (error) {
-    console.error(error);
-  }
-  try {
-    gameweekDetails = await getJson("data/gameweek-details.json?v=20261206-2");
-  } catch (error) {
-    gameweekDetails = {};
-    console.warn("Weekly innings scorecards are not published yet.", error);
-  }
+  document.title = competition.name + " | Player Ratings";
+  const brandTitle = document.querySelector("#brand-title");
+  if (brandTitle) brandTitle.textContent = competition.name.toUpperCase();
+  const introEyebrow = document.querySelector("#competition-eyebrow");
+  if (introEyebrow) introEyebrow.textContent = competition.name.toUpperCase() + " · PLAYER PERFORMANCE";
+  const footerTitle = document.querySelector("#footer-competition");
+  if (footerTitle) footerTitle.textContent = competition.name.toUpperCase() + " · PLAYER RATINGS";
+  document.querySelectorAll("[data-competition]").forEach(link => {
+    const selected = link.dataset.competition === competitionKey;
+    link.classList.toggle("active", selected);
+    link.setAttribute("aria-current", selected ? "page" : "false");
+  });
   const playerDialog = document.querySelector("#player-dialog");
   document.querySelector("#player-close").addEventListener("click", () => playerDialog.close());
   playerDialog.addEventListener("click", event => {
