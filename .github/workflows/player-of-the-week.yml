@@ -74,5 +74,6 @@ jobs:
             echo "No new or changed player ratings to save."
           else
             git commit -m "Update County Championship player ratings"
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push
           fi
