@@ -397,8 +397,14 @@ function openPlayerDetails(row) {
   content.append(overview);
 
   const disciplines = el("div", "player-season-disciplines");
-  disciplines.append(disciplinePanel("BATTING", batting, "batting"));
-  disciplines.append(disciplinePanel("BOWLING", bowling, "bowling"));
+  const bowlerFirst = (row.player_type || "").toLowerCase().includes("bowler") && !(row.player_type || "").toLowerCase().includes("all-rounder");
+  if (bowlerFirst) {
+    if (bowling) disciplines.append(disciplinePanel("BOWLING", bowling, "bowling"));
+    if (batting) disciplines.append(disciplinePanel("BATTING", batting, "batting"));
+  } else {
+    if (batting) disciplines.append(disciplinePanel("BATTING", batting, "batting"));
+    if (bowling) disciplines.append(disciplinePanel("BOWLING", bowling, "bowling"));
+  }
   content.append(disciplines);
 
   const appearanceSources = [batting, bowling].filter(Boolean);
@@ -437,8 +443,14 @@ function renderSearch(query) {
     card.append(heading);
     card.append(el("p", "subline", `${row.team}`));
     const grid = el("div", "result-disciplines");
-    grid.append(disciplinePanel("BATTING", row.batting, "batting"));
-    grid.append(disciplinePanel("BOWLING", row.bowling, "bowling"));
+    const bowlerFirst = (row.player_type || "").toLowerCase().includes("bowler") && !(row.player_type || "").toLowerCase().includes("all-rounder");
+    if (bowlerFirst) {
+      if (row.bowling) grid.append(disciplinePanel("BOWLING", row.bowling, "bowling"));
+      if (row.batting) grid.append(disciplinePanel("BATTING", row.batting, "batting"));
+    } else {
+      if (row.batting) grid.append(disciplinePanel("BATTING", row.batting, "batting"));
+      if (row.bowling) grid.append(disciplinePanel("BOWLING", row.bowling, "bowling"));
+    }
     card.append(grid);
     container.append(card);
   }
