@@ -112,3 +112,4 @@ body[data-competition="t20-blast"]{--green:#CC1E48;--green2:#A8173B;--panel2:#F8
 
 /* County Championship division filters */
 .leaderboard-division{margin-left:8px}.leaderboard-division .view-button[aria-pressed="true"]{background:var(--panel2);border-color:var(--green);color:var(--green)}body[data-competition="t20-blast"] .leaderboard-division,body[data-competition="one-day-cup"] .leaderboard-division{display:none}@media(max-width:850px){.leaderboard-division{margin-left:0}}
+\n.award-justification{font-size:12px;line-height:1.55;color:var(--ink);margin:9px 0 0;max-width:760px}.history-award-card .award-justification{font-size:10px;line-height:1.5;margin:7px 0 0;color:var(--ink)}@media(max-width:520px){.award-justification{font-size:11px}.history-award-card .award-justification{font-size:9px}}\n
