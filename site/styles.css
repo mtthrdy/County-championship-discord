@@ -28,3 +28,6 @@
 #batter-award .award-player,#bowler-award .award-player{padding-left:82px;min-height:64px;display:flex;flex-direction:column;justify-content:center}
 #batter-award .award-player h3,#bowler-award .award-player h3{max-width:calc(100% - 8px)}
 @media(max-width:520px){.award-club-badge{left:18px;top:65px;width:56px;height:56px}#batter-award .award-player,#bowler-award .award-player{padding-left:72px;min-height:58px}}
+
+/* Historic award cards retain their original unshifted player layout */
+.history-award-card .award-player{padding-left:0;display:block;min-height:0}
