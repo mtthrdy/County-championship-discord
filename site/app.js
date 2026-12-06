@@ -52,6 +52,7 @@ function showAward(targetId, award, role) {
     county.textContent = "—";
     score.textContent = "—";
     stats.textContent = "No award recorded for this gameweek.";
+    makeAwardCardInteractive(card, null, role);
     return;
   }
   name.textContent = award.player;
