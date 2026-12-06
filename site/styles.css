@@ -109,3 +109,6 @@ body[data-competition="t20-blast"]{--green:#CC1E48;--green2:#A8173B;--panel2:#F8
 .player-result .achievement-key-items{gap:6px 10px}
 
 @media(max-width:520px){.achievement-key-items{gap:6px 9px}.achievement-key-item{font-size:9px;gap:3px}.achievement-key-item svg{width:19px;height:19px}}
+
+/* County Championship division filters */
+.leaderboard-division{margin-left:8px}.leaderboard-division .view-button[aria-pressed="true"]{background:var(--panel2);border-color:var(--green);color:var(--green)}body[data-competition="t20-blast"] .leaderboard-division,body[data-competition="one-day-cup"] .leaderboard-division{display:none}@media(max-width:850px){.leaderboard-division{margin-left:0}}
