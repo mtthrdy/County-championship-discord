@@ -13,6 +13,7 @@ let gameweekDetails = {};
 let achievementIndex = new Map();
 let showIneligible = false;
 let leaderboardView = "overall";
+let divisionFilter = "all";
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -372,6 +373,7 @@ function renderLeaderboard(data) {
         && (showIneligible || row[disciplineKey].eligible !== false))
       .sort((a, b) => (Number(b[disciplineKey].rating) || 0) - (Number(a[disciplineKey].rating) || 0) || a.player.localeCompare(b.player));
   }
+  if (divisionFilter !== "all") rows = rows.filter(row => row.division === divisionFilter);
   if (!rows.length) {
     const tr = el("tr"), td = el("td", "empty-cell", "No qualifying players are available in this view.");
     td.colSpan = 7; tr.append(td); body.append(tr);
@@ -382,10 +384,11 @@ function renderLeaderboard(data) {
   const count = document.querySelector("#leaderboard-count");
   if (count) {
     const wantedType = leaderboardView === "batters" ? "batter" : "bowler";
+    const divisionSource = divisionFilter === "all" ? sourceRows : sourceRows.filter(row => row.division === divisionFilter);
     const eligibleCount = disciplineKey
-      ? sourceRows.filter(row => (row.player_type === wantedType || row.player_type === "all-rounder")
+      ? divisionSource.filter(row => (row.player_type === wantedType || row.player_type === "all-rounder")
         && row[disciplineKey] && row[disciplineKey].eligible !== false).length
-      : (data?.overall || []).length;
+      : (divisionFilter === "all" ? (data?.overall || []).length : divisionSource.filter(row => row.eligible !== false).length);
     count.textContent = showIneligible
       ? `Showing ${rows.length} players, including ${Math.max(0, rows.length - eligibleCount)} below the 75% threshold.`
       : `Showing all ${rows.length} qualifying ${disciplineKey === "batting" ? "batters" : disciplineKey === "bowling" ? "bowlers" : "players"}.`;
@@ -623,6 +626,11 @@ async function init() {
     if (toggle) { toggle.textContent = "Show players below 75%"; toggle.setAttribute("aria-pressed", "false"); }
     loadSeason();
   });
+  document.querySelectorAll("[data-division]").forEach(button => button.addEventListener("click", () => {
+    divisionFilter = button.dataset.division;
+    document.querySelectorAll("[data-division]").forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+    renderLeaderboard(seasonData);
+  }));
   document.querySelectorAll(".view-button").forEach(button => button.addEventListener("click", () => {
     leaderboardView = button.dataset.view;
     document.querySelectorAll(".view-button").forEach(item => item.setAttribute("aria-pressed", String(item === button)));
