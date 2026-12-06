@@ -783,3 +783,22 @@ body[data-competition="one-day-cup"] .brand-mark.logo-one-day{display:block}
 @media(max-width:520px){
   .topbar>.header-controls,.topbar .header-lower{display:contents}
 }
+
+
+/* Final spacing correction for the compact two-row header. */
+@media (min-width:521px) and (max-width:1100px){
+  .topbar>.header-controls>.competition-switch{
+    width:max-content;max-width:100%;justify-self:start;justify-content:flex-start;
+    margin:0;gap:6px
+  }
+  .topbar>.header-controls>.competition-switch a{
+    flex:0 0 auto;padding-left:13px;padding-right:13px
+  }
+  .topbar .header-lower{gap:12px}
+  .topbar .header-lower>.site-links{justify-content:flex-start;gap:clamp(9px,1.5vw,17px)}
+  .topbar .header-lower>.season-picker{flex:0 0 82px;width:82px}
+  .topbar .header-lower>.season-picker select{
+    box-sizing:border-box;width:82px;min-width:82px;max-width:82px;
+    padding:4px 22px 4px 8px;font-size:16px;white-space:nowrap
+  }
+}
