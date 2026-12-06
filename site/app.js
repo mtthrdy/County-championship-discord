@@ -130,7 +130,11 @@ function awardJustification(award, role) {
     const hundred = milestones.some(value => value >= 100);
     const fifty = milestones.some(value => value >= 50);
     let first = Number.isFinite(runs) ? `${surname} scored ${runs} runs` : `${surname} produced the standout batting performance`;
-    if (best) first += `, including ${best.runs} in an innings${best.balls > 0 ? ` from ${best.balls} balls` : ""}`;
+    if (innings.length === 1 && best) {
+      first += best.balls > 0 ? ` from ${best.balls} balls` : " in a single innings";
+    } else if (best) {
+      first += `, including ${best.runs} in an innings${best.balls > 0 ? ` from ${best.balls} balls` : ""}`;
+    }
     first += ".";
     const rate = fmtStat(award.strike_rate, 1);
     const average = fmtStat(award.average, 1);
