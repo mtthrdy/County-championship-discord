@@ -60,7 +60,7 @@
 
 /* Retained Go Well competition palette */
 body[data-competition="one-day-cup"]{--green:#163C65;--green2:#245B91;--panel2:#EAF0F5;--panel-inset:#EFF3F7;--switch-bg:#EAF0F5;--switch-ink:#FFFFFF}
-body[data-competition="t20-blast"]{--green:#102D50;--green2:#176DA6;--panel2:#EAF2F7;--panel-inset:#F0F5F8;--switch-bg:#EAF2F7;--switch-ink:#FFFFFF}
+body[data-competition="t20-blast"]{--green:#CC1E48;--green2:#A8173B;--panel2:#F8E9ED;--panel-inset:#FBF0F3;--switch-bg:#F8E9ED;--switch-ink:#FFFFFF}
 
 /* Keep gameweek and data status compact beside the weekly awards heading. */
 .weekly-meta{display:flex;align-items:center;justify-content:flex-end;gap:18px;flex-wrap:wrap}
