@@ -4,7 +4,7 @@ import argparse, csv, json, re
 from collections import defaultdict
 from pathlib import Path
 
-CREDITED = {"bowled", "caught", "caught and bowled", "lbw", "stumped", "hit wicket"}
+CREDITED = {"bowled", "caught", "caughtandbowled", "lbw", "stumped", "hitwicket"}
 def norm(s):
     return re.sub(r"[^a-z0-9]", "", (s or "").casefold())
 
