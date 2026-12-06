@@ -456,6 +456,8 @@ function renderSearch(query) {
 async function loadSeason() {
   const season = document.querySelector("#season-select").value;
   const root = competition.root(season);
+  awards = [];
+  gameweekDetails = {};
   setStatus(`Loading ${season} data`);
   try {
     const [seasonJson, playersJson, awardsCsv, detailsJson] = await Promise.all([
@@ -500,7 +502,7 @@ async function loadSeason() {
 async function init() {
   document.title = competition.name + " | Player Ratings";
   const brandTitle = document.querySelector("#brand-title");
-  if (brandTitle) brandTitle.textContent = competition.name.toUpperCase();
+  if (brandTitle) brandTitle.textContent = competition.short;
   const introEyebrow = document.querySelector("#competition-eyebrow");
   if (introEyebrow) introEyebrow.textContent = competition.name.toUpperCase() + " · PLAYER PERFORMANCE";
   const footerTitle = document.querySelector("#footer-competition");
