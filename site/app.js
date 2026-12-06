@@ -111,14 +111,14 @@ function setStatus(message, warning = false) {
 }
 function awardJustification(award, role) {
   if (!award || !award.player || award.status !== "Awarded") return "";
-  const surname = String(award.player).trim().split(/\\s+/).pop();
+  const surname = String(award.player).trim().split(/\s+/).pop();
   const season = String(award.season);
   const week = String(award.gameweek);
   const details = gameweekDetails?.[season]?.[week]?.[role];
   const innings = Array.isArray(details?.innings) ? details.innings : [];
   const score = Number(award.rating);
   const scoreText = Number.isFinite(score) ? score.toFixed(2) : null;
-  const fmtStat = (value, digits = 1) => Number.isFinite(Number(value)) ? Number(value).toFixed(digits) : null;
+  const fmtStat = (value, digits = 1) => value !== null && value !== undefined && value !== "" && Number.isFinite(Number(value)) ? Number(value).toFixed(digits) : null;
 
   if (role === "batter") {
     const runs = Number(award.runs);
@@ -129,7 +129,7 @@ function awardJustification(award, role) {
     const milestones = innings.map(item => Number(item?.batting?.runs)).filter(Number.isFinite);
     const hundred = milestones.some(value => value >= 100);
     const fifty = milestones.some(value => value >= 50);
-    let first = Number.isFinite(runs) ? `${surname} led the batting standings with ${runs} runs` : `${surname} produced the leading batting performance`;
+    let first = Number.isFinite(runs) ? `${surname} scored ${runs} runs` : `${surname} produced the standout batting performance`;
     if (best) first += `, including ${best.runs} in an innings${best.balls > 0 ? ` from ${best.balls} balls` : ""}`;
     first += ".";
     const rate = fmtStat(award.strike_rate, 1);
@@ -147,7 +147,7 @@ function awardJustification(award, role) {
     const value = Number(item?.bowling?.wickets);
     return Number.isFinite(value) && (!top || value > top.wickets) ? { wickets: value, runs: Number(item.bowling.runs), overs: item.bowling.overs } : top;
   }, null);
-  let first = Number.isFinite(wickets) ? `${surname} topped the bowling charts with ${wickets} wickets` : `${surname} produced the leading bowling performance`;
+  let first = Number.isFinite(wickets) ? `${surname} claimed ${wickets} wickets` : `${surname} produced the standout bowling performance`;
   if (best) first += `, including a spell of ${best.wickets} for ${Number.isFinite(best.runs) ? best.runs : "—"}${best.overs ? ` from ${best.overs} overs` : ""}`;
   first += ".";
   const average = fmtStat(award.average, 1);
