@@ -35,20 +35,15 @@
   </header>
 
   <main>
-    <section class="intro" id="overview">
-      <div>
-        <p class="eyebrow" id="competition-eyebrow">THE COUNTY CHAMPIONSHIP · PLAYER PERFORMANCE</p>
-        <p class="intro-copy">Weekly standouts. Season-long consistency. Individual player records.</p>
-      </div>
-      <div class="season-status" id="data-status" aria-live="polite">
-        <span class="status-dot"></span><span>Loading season data</span>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="weekly-heading">
+    <section class="section" id="overview" aria-labelledby="weekly-heading">
       <div class="section-heading">
         <div><p class="eyebrow">THE WEEKLY STANDOUTS</p><h2 id="weekly-heading">Players of the week</h2></div>
-        <span class="section-note" id="gameweek-label">Latest completed gameweek</span>
+        <div class="weekly-meta">
+          <span class="section-note" id="gameweek-label">Latest completed gameweek</span>
+          <div class="season-status" id="data-status" aria-live="polite">
+            <span class="status-dot"></span><span>Loading season data</span>
+          </div>
+        </div>
       </div>
       <div class="award-grid">
         <article class="award-card" id="batter-award">
