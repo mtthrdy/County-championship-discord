@@ -623,6 +623,14 @@ async function loadSeason() {
     gameweekDetails = detailsJson || {};
     seasonData = seasonJson;
     playerIndex = playersJson;
+    // The season leaderboard rows do not carry division metadata. Join it
+    // from the player index so the division controls can filter every view.
+    const playerDivisions = new Map(
+      playerIndex.map(player => [`${player.player_id}|${player.team}`, player.division])
+    );
+    for (const row of [...(seasonData.overall || []), ...(seasonData.overall_all || [])]) {
+      row.division = playerDivisions.get(`${row.player_id}|${row.team}`) || null;
+    }
     achievementIndex = new Map((achievementsJson || []).map(item => [`${item.player_id}|${item.team}`, item]));
     const disclaimer = document.querySelector("#season-disclaimer");
     if (disclaimer) disclaimer.hidden = competitionKey !== "county-championship" || season !== "2026";
