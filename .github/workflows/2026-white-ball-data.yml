@@ -1,0 +1,167 @@
+name: Build 2026 T20 Blast and One-Day Cup Data
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'player_of_week/competition_engine.py'
+      - 'player_of_week/rating_engine.py'
+      - 'player_of_week/season_engine.py'
+      - 'player_of_week/test_*.py'
+      - '.github/workflows/2026-white-ball-data.yml'
+      - 'site/app.js'
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-white-ball-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Run existing rating-engine tests
+        run: python3 -m unittest discover -s player_of_week -p 'test_*.py' -v
+
+      - name: Download Cricsheet T20 Blast archive
+        run: |
+          curl --fail --location --retry 3 --retry-delay 5 \
+            https://cricsheet.org/downloads/ntb_json.zip \
+            --output /tmp/t20-blast-json.zip
+          mkdir -p /tmp/t20-blast-json
+          unzip -q /tmp/t20-blast-json.zip -d /tmp/t20-blast-json
+
+      - name: Download Cricsheet One-Day Cup archive
+        run: |
+          curl --fail --location --retry 3 --retry-delay 5 \
+            https://cricsheet.org/downloads/rlc_json.zip \
+            --output /tmp/one-day-cup-json.zip
+          mkdir -p /tmp/one-day-cup-json
+          unzip -q /tmp/one-day-cup-json.zip -d /tmp/one-day-cup-json
+
+      - name: Download Cricsheet player register
+        run: |
+          mkdir -p /tmp/cricsheet-register
+          curl --fail --location --retry 3 --retry-delay 5 \
+            https://cricsheet.org/register/people.csv \
+            --output /tmp/cricsheet-register/people.csv
+          curl --fail --location --retry 3 --retry-delay 5 \
+            https://cricsheet.org/register/names.csv \
+            --output /tmp/cricsheet-register/names.csv
+
+      - name: Build independent T20 Blast dataset
+        run: |
+          python3 player_of_week/competition_engine.py \
+            --competition t20-blast \
+            --data-dir /tmp/t20-blast-json \
+            --register-dir /tmp/cricsheet-register \
+            --output-dir /tmp/t20-blast-output
+
+      - name: Build independent One-Day Cup dataset
+        run: |
+          python3 player_of_week/competition_engine.py \
+            --competition one-day-cup \
+            --data-dir /tmp/one-day-cup-json \
+            --register-dir /tmp/cricsheet-register \
+            --output-dir /tmp/one-day-cup-output
+
+      - name: Save generated datasets for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2026-white-ball-competition-data
+          path: |
+            /tmp/t20-blast-output/
+            /tmp/one-day-cup-output/
+          if-no-files-found: error
+
+      - name: Publish competition datasets
+        run: |
+          mkdir -p site/data/t20-blast/2026 site/data/one-day-cup/2026
+          cp /tmp/t20-blast-output/season.json site/data/t20-blast/2026/season.json
+          cp /tmp/t20-blast-output/players.json site/data/t20-blast/2026/players.json
+          cp /tmp/t20-blast-output/ratings.csv site/data/t20-blast/2026/ratings.csv
+          cp /tmp/t20-blast-output/awards.csv site/data/t20-blast/awards.csv
+          cp /tmp/t20-blast-output/gameweek-details.json site/data/t20-blast/gameweek-details.json
+          cp /tmp/one-day-cup-output/season.json site/data/one-day-cup/2026/season.json
+          cp /tmp/one-day-cup-output/players.json site/data/one-day-cup/2026/players.json
+          cp /tmp/one-day-cup-output/ratings.csv site/data/one-day-cup/2026/ratings.csv
+          cp /tmp/one-day-cup-output/awards.csv site/data/one-day-cup/awards.csv
+          cp /tmp/one-day-cup-output/gameweek-details.json site/data/one-day-cup/gameweek-details.json
+
+      - name: Validate published data and award scorecards
+        run: |
+          python3 - <<'PY'
+          import csv, json
+          from pathlib import Path
+
+          for competition, expected in (("t20-blast", 115), ("one-day-cup", 77)):
+              root = Path("site/data") / competition
+              season = json.loads((root / "2026/season.json").read_text(encoding="utf-8"))
+              players = json.loads((root / "2026/players.json").read_text(encoding="utf-8"))
+              details = json.loads((root / "gameweek-details.json").read_text(encoding="utf-8"))
+              with (root / "awards.csv").open(encoding="utf-8", newline="") as f:
+                  awards = list(csv.DictReader(f))
+              if season.get("competition") is None or not players:
+                  raise SystemExit(f"{competition}: missing competition identity or player data")
+              if season.get("matches", {}).get("scheduled") != expected:
+                  raise SystemExit(f"{competition}: expected-match validation failed")
+              if not season.get("overall"):
+                  raise SystemExit(f"{competition}: empty overall leaderboard")
+              for award in awards:
+                  if award.get("status") != "Awarded":
+                      continue
+                  role = "batter" if award["award"] == "Batter of the Week" else "bowler"
+                  card = details.get("2026", {}).get(award["gameweek"], {}).get(role)
+                  if not card or card.get("player") != award["player"] or card.get("team") != award["team"] or not card.get("innings"):
+                      raise SystemExit(f"{competition}: missing scorecard for {award['player']} ({award['stage_label']})")
+              print(f"{competition}: {season['status']} · {season['matches']['complete']}/{expected} matches · {len(players)} players · {len(awards)} award rows")
+          PY
+
+      - name: Commit refreshed white-ball data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/t20-blast site/data/one-day-cup
+          if git diff --cached --quiet; then
+            echo "White-ball data is already up to date."
+          else
+            git commit -m "Publish refreshed 2026 white-ball competition data"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload site for deployment
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build-white-ball-data
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy Go Well
+        id: deployment
+        uses: actions/deploy-pages@v4
