@@ -1,7 +1,7 @@
 import unittest
 import tempfile
 from pathlib import Path
-from rating_engine import BOWL_WEIGHTS, collect_stats, load_player_names, match_round, percentiles
+from rating_engine import BOWL_WEIGHTS, collect_innings_scorecards, collect_stats, load_player_names, match_round, percentiles
 
 
 class RatingEngineTests(unittest.TestCase):
@@ -60,6 +60,22 @@ class RatingEngineTests(unittest.TestCase):
         self.assertEqual(bowling[("x-id", "Surrey")]["wickets"], 1)
         self.assertEqual(bowling[("x-id", "Surrey")]["runs_conceded"], 7)
         self.assertEqual(bowling[("x-id", "Surrey")]["legal_balls"], 3)
+
+    def test_innings_scorecards_capture_batting_and_bowling_figures(self):
+        scorecards = collect_innings_scorecards([{
+            "obj": self.match, "match_id": "test-match", "division": "Division One"
+        }], {"a-id": "Alice Example", "x-id": "Xavier Bowler"})
+        batting = scorecards[("batter", "a-id", "Somerset")][0]
+        self.assertEqual(batting["opposition"], "Surrey")
+        self.assertEqual(batting["batting"], {
+            "runs": 4, "balls": 2, "fours": 1, "sixes": 0,
+            "dismissal": "Caught, b Xavier Bowler"
+        })
+        bowling = scorecards[("bowler", "x-id", "Surrey")][0]
+        self.assertEqual(bowling["opposition"], "Somerset")
+        self.assertEqual(bowling["bowling"]["overs"], "0.3")
+        self.assertEqual(bowling["bowling"]["wickets"], 1)
+        self.assertEqual(bowling["bowling"]["runs"], 7)
 
     def test_extras_and_dismissal_credit_rules(self):
         info = {
