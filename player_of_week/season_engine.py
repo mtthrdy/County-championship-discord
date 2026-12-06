@@ -227,7 +227,7 @@ def build_season(root, data_dir, register_dir=None):
             })
         snapshot_rows_all = [{
             "player_id": row["player_id"], "player": row["player"],
-            "team": row["team"], "rank": row["rank"],
+            "team": row["team"], "division": row.get("division"), "rank": row["rank"],
             "previous_rank": row["previous_rank"], "movement": row["movement"],
             "rating": row["rating"], "player_type": row["player_type"],
             "eligible": row["eligible"],
