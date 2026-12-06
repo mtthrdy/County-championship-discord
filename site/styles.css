@@ -412,3 +412,47 @@ body[data-competition="one-day-cup"] .brand-mark.logo-one-day{display:block}
   .site-links a{font-size:22px;padding-bottom:8px}
   .site-links a.active:after{height:4px}
 }
+
+
+/* Mobile navigation visual language matched to the approved mock-up. */
+@media(max-width:850px){
+  .topbar nav.competition-switch{
+    order:initial;width:100%;margin:0;padding:0;
+    display:flex;align-items:stretch;justify-content:space-between;gap:7px;
+    overflow:visible;background:transparent;border:0;border-radius:0
+  }
+  .topbar nav.competition-switch a{
+    display:flex;flex:1 1 0;min-width:0;min-height:44px;
+    align-items:center;justify-content:center;padding:7px 5px;
+    border:1.5px solid var(--green);border-radius:10px;
+    background:transparent;color:var(--green);
+    font-family:"Barlow Condensed",sans-serif;font-size:clamp(14px,2.8vw,21px);
+    font-weight:600;line-height:1.05;text-align:center;white-space:normal
+  }
+  .topbar nav.competition-switch a.active{
+    background:var(--green);border-color:var(--green);color:var(--switch-ink)
+  }
+  .topbar nav.site-links{
+    order:initial;width:100%;margin:0;padding:5px 0 0;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    overflow-x:auto;overflow-y:hidden;background:transparent;border:0;border-radius:0
+  }
+  .topbar nav.site-links a{
+    position:relative;display:inline-flex;flex:0 0 auto;align-items:center;
+    padding:5px 1px 11px;color:var(--green);
+    font-family:"Barlow Condensed",sans-serif;font-size:clamp(16px,3vw,22px);
+    font-weight:600;line-height:1.1;white-space:nowrap
+  }
+  .topbar nav.site-links a.active{color:var(--green)}
+  .topbar nav.site-links a.active:after{
+    content:"";position:absolute;left:0;right:0;bottom:3px;height:4px;
+    background:var(--amber)
+  }
+}
+@media(max-width:520px){
+  .topbar nav.competition-switch{gap:5px}
+  .topbar nav.competition-switch a{min-height:40px;padding:6px 3px;font-size:14px}
+  .topbar nav.site-links{gap:14px;justify-content:space-between}
+  .topbar nav.site-links a{font-size:16px;padding-bottom:10px}
+  .topbar nav.site-links a.active:after{height:3px}
+}
