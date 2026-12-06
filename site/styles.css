@@ -456,3 +456,90 @@ body[data-competition="one-day-cup"] .brand-mark.logo-one-day{display:block}
   .topbar nav.site-links a{font-size:16px;padding-bottom:10px}
   .topbar nav.site-links a.active:after{height:3px}
 }
+
+
+/* Compact mobile/tablet header: brand lockup left, both navigation rows right. */
+.brand-descriptor{
+  width:8ch;max-width:8ch;flex:0 0 8ch;
+  white-space:normal;overflow-wrap:normal;word-break:normal
+}
+@media(max-width:850px){
+  .topbar{
+    width:calc(100% - 24px);margin:12px 12px 0;padding:12px;
+    display:grid;grid-template-columns:minmax(126px,42%) minmax(0,1fr);
+    grid-template-rows:minmax(40px,1fr) minmax(40px,1fr);
+    align-items:center;gap:8px 12px;position:relative
+  }
+  .topbar .brand{
+    grid-column:1;grid-row:1 / 3;align-self:stretch;
+    display:flex;flex-direction:row;align-items:center;justify-content:flex-start;
+    gap:8px;min-width:0;margin:0;padding:0;border:0
+  }
+  .topbar .brand-mark{
+    flex:0 1  min(100px,58%);width:min(100px,58%);height:auto;
+    min-width:0;max-width:100%;padding:0;border:0;border-radius:0;
+    background:transparent;box-shadow:none;transform:none
+  }
+  .topbar .brand-descriptor{
+    flex:0 0 8ch;width:8ch;max-width:8ch;
+    font-family:"Barlow Condensed",Arial,sans-serif;
+    font-size:clamp(9px,2.1vw,13px);line-height:1.3;
+    letter-spacing:.12em;font-weight:700
+  }
+  .topbar nav.competition-switch{
+    grid-column:2;grid-row:1;align-self:stretch;justify-self:stretch;
+    width:100%;min-width:0;margin:0;padding:0;
+    display:flex;align-items:stretch;justify-content:space-between;gap:5px;
+    overflow:visible;background:transparent;border:0;border-radius:0
+  }
+  .topbar nav.competition-switch a{
+    display:flex;flex:1 1 0;min-width:0;min-height:0;
+    align-items:center;justify-content:center;padding:5px 3px;
+    border:1.5px solid var(--green);border-radius:8px;
+    background:transparent;color:var(--green);
+    font-family:"Barlow Condensed",sans-serif;font-size:clamp(11px,2.3vw,17px);
+    font-weight:600;line-height:1.02;text-align:center;white-space:normal
+  }
+  .topbar nav.competition-switch a.active{
+    background:var(--green);border-color:var(--green);color:var(--switch-ink)
+  }
+  .topbar nav.site-links{
+    grid-column:2;grid-row:2;align-self:stretch;justify-self:stretch;
+    width:calc(100% - 64px);min-width:0;margin:0;padding:0 0 3px;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    overflow-x:auto;overflow-y:hidden;background:transparent;border:0;border-radius:0
+  }
+  .topbar nav.site-links a{
+    position:relative;display:inline-flex;flex:0 0 auto;align-items:center;
+    padding:5px 0 9px;color:var(--green);
+    font-family:"Barlow Condensed",sans-serif;font-size:clamp(12px,2.5vw,18px);
+    font-weight:600;line-height:1.05;white-space:nowrap
+  }
+  .topbar nav.site-links a.active:after{
+    content:"";position:absolute;left:0;right:0;bottom:2px;height:3px;background:var(--amber)
+  }
+  .topbar .season-picker{
+    grid-column:2;grid-row:2;align-self:center;justify-self:end;
+    z-index:1;display:flex;align-items:center;margin:0;padding:0;
+    font-size:0;letter-spacing:0
+  }
+  .topbar .season-picker select{
+    width:61px;min-height:32px;padding:4px 16px 4px 6px;
+    border:1px solid var(--green);border-radius:7px;
+    font-family:"Barlow Condensed",sans-serif;font-size:15px;font-weight:600
+  }
+}
+@media(max-width:520px){
+  .topbar{
+    grid-template-columns:minmax(116px,43%) minmax(0,1fr);
+    grid-template-rows:42px 42px;gap:7px 9px;padding:10px
+  }
+  .topbar .brand{gap:6px}
+  .topbar .brand-mark{flex-basis:56%;width:56%}
+  .topbar .brand-descriptor{font-size:9px;letter-spacing:.09em;line-height:1.3}
+  .topbar nav.competition-switch{gap:4px}
+  .topbar nav.competition-switch a{font-size:clamp(10px,2.7vw,13px);padding:4px 2px}
+  .topbar nav.site-links{width:calc(100% - 55px);gap:9px}
+  .topbar nav.site-links a{font-size:clamp(11px,3vw,14px)}
+  .topbar .season-picker select{width:53px;min-height:29px;font-size:13px;padding-right:13px}
+}
