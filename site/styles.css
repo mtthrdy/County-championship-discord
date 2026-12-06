@@ -113,3 +113,24 @@ body[data-competition="t20-blast"]{--green:#CC1E48;--green2:#A8173B;--panel2:#F8
 /* County Championship division filters */
 .leaderboard-division{margin-left:8px}.leaderboard-division .view-button[aria-pressed="true"]{background:var(--panel2);border-color:var(--green);color:var(--green)}body[data-competition="t20-blast"] .leaderboard-division,body[data-competition="one-day-cup"] .leaderboard-division{display:none}@media(max-width:850px){.leaderboard-division{margin-left:0}}
 \n.award-justification{font-size:12px;line-height:1.55;color:var(--ink);margin:9px 0 0;max-width:760px}.history-award-card .award-justification{font-size:10px;line-height:1.5;margin:7px 0 0;color:var(--ink)}@media(max-width:520px){.award-justification{font-size:11px}.history-award-card .award-justification{font-size:9px}}\n
+
+/* Season award podiums */
+.podium-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.podium-discipline{min-width:0;padding:20px;background:var(--panel);border:1px solid var(--line)}
+.podium-discipline-heading{display:flex;align-items:center;gap:12px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+.podium-discipline-heading .award-symbol{flex:none}
+.podium-discipline-heading .eyebrow{margin:0 0 3px}
+.podium-discipline-heading h3{margin:0;font-family:"Barlow Condensed",sans-serif;font-size:22px;font-weight:700}
+.podium-places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:7px;padding-top:18px}
+.podium-place{display:flex;min-width:0;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:10px 6px 12px;background:var(--panel2);border:1px solid var(--line);border-bottom:4px solid var(--green)}
+.podium-place-1{min-height:176px;order:2;background:color-mix(in srgb,var(--green) 9%,var(--panel))}
+.podium-place-2{min-height:145px;order:1}
+.podium-place-3{min-height:120px;order:3}
+.podium-rank{font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;letter-spacing:.1em;color:var(--green);margin-bottom:9px}
+.podium-winners{display:grid;gap:10px;width:100%}
+.podium-winner{display:grid;gap:3px;min-width:0}
+.podium-player-name{font-size:12px;line-height:1.25;overflow-wrap:anywhere}
+.podium-player-team{font-size:9px;color:var(--muted);overflow-wrap:anywhere}
+.podium-award-count{font-family:"IBM Plex Mono",monospace;font-size:9px;font-weight:700;color:var(--green2);margin-top:3px}
+@media(max-width:680px){.podium-grid{grid-template-columns:1fr}.podium-discipline{padding:16px}.podium-place-1{min-height:155px}.podium-place-2{min-height:130px}.podium-place-3{min-height:110px}}
+@media(max-width:380px){.podium-places{gap:4px}.podium-place{padding:9px 3px}.podium-player-name{font-size:10px}.podium-player-team{font-size:8px}}
