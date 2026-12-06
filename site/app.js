@@ -31,29 +31,26 @@ function achievementIcon(type) {
   if (type === "centuries") return circle(100);
   if (type === "double_centuries") return circle(200);
   if (type === "hat_tricks") return balls(3);
-  if (type === "five_wicket_hauls") return balls(5);
+  if (type === "five_wicket_hauls") return square(5);
   if (type === "ten_wicket_hauls") return square(10);
   return "";
 }
 function achievementKey() {
-  const definitions = [
-    ["potw", "Player of the Week"],
-    ["double_centuries", "Double century"],
-    ["centuries", "Century"],
-    ["fifties", "Fifty"],
-    ["hat_tricks", "Hat-trick"],
-    ["five_wicket_hauls", "Five-wicket haul"],
-    ["ten_wicket_hauls", "Ten-wicket match haul"]
+  const rows = [
+    [["potw", "POTW"], ["double_centuries", "200"], ["centuries", "100"], ["fifties", "50"]],
+    [["hat_tricks", "Hat-trick"], ["five_wicket_hauls", "5-for"], ["ten_wicket_hauls", "10-for"]]
   ];
   const key = el("div", "achievement-key");
   key.append(el("p", "achievement-key-title", "Achievement key"));
-  const items = el("div", "achievement-key-items");
-  for (const [type, label] of definitions) {
-    const item = el("span", "achievement-key-item");
-    item.innerHTML = achievementIcon(type) + "<span>" + label + "</span>";
-    items.append(item);
+  for (const definitions of rows) {
+    const items = el("div", "achievement-key-items");
+    for (const [type, label] of definitions) {
+      const item = el("span", "achievement-key-item");
+      item.innerHTML = achievementIcon(type) + "<span>" + label + "</span>";
+      items.append(item);
+    }
+    key.append(items);
   }
-  key.append(items);
   return key;
 }
 function achievementStrip(row) {
