@@ -352,8 +352,8 @@ function disciplinePanel(label, data, type) {
     panel.append(metricLine("Ranking", "No recorded figures"));
     return panel;
   }
-  const rank = data.rank ? `#${data.rank}` : (data.eligible ? "Eligible" : "Not eligible");
-  panel.append(metricLine("Ranking", rank));
+  const rank = data.rank ? `#${data.rank}` : "Not ranked";
+  panel.append(metricLine(type === "batting" ? "Overall batting rank" : "Overall bowling rank", rank));
   panel.append(metricLine("Rating", `${format(data.rating)} / 100`));
   if (type === "batting") {
     panel.append(metricLine("Runs", data.runs ?? "—"));
@@ -381,8 +381,7 @@ function openPlayerDetails(row) {
   const overview = el("div", "player-season-overview");
   overview.append(
     scorecardMetric("Season rating", format(row.rating) + " / 100"),
-    scorecardMetric("Overall rank", row.rank ? "#" + row.rank : "Not ranked"),
-    scorecardMetric("Eligibility", row.eligible === false ? "Below 75%" : "Eligible")
+    scorecardMetric("Player of the Season rank", row.rank ? "#" + row.rank : "Not ranked")
   );
   content.append(overview);
 
@@ -391,6 +390,12 @@ function openPlayerDetails(row) {
   disciplines.append(disciplinePanel("BOWLING", row.bowling, "bowling"));
   content.append(disciplines);
 
+  const eligibility = el("div", "player-eligibility");
+  eligibility.append(
+    el("span", "player-eligibility-label", "ELIGIBILITY"),
+    el("strong", "", row.eligible === false ? "Below the 75% threshold" : "Eligible · Meets the 75% threshold")
+  );
+  content.append(eligibility);
   if (row.eligible === false) {
     content.append(el("p", "scorecard-notice", "This player is below the 75% appearance threshold and is not included in the qualifying Player of the Season rankings."));
   }
