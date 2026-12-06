@@ -88,3 +88,11 @@ body[data-competition="t20-blast"]{--green:#102D50;--green2:#176DA6;--panel2:#EA
 .history-dialog{width:min(900px,calc(100% - 28px))}
 .history-dialog .history-award-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:520px){.award-history-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.history-week-tile{padding:12px 10px;gap:9px}.history-week-tile-top{align-items:flex-start;flex-direction:column;gap:4px}.history-week-tile-top strong{font-size:17px}.history-week-winner{font-size:9px}.history-week-open{font-size:8px}.history-dialog .history-award-grid{grid-template-columns:1fr}}
+
+/* Compact achievement strip shared by search results and player detail cards. */
+.achievement-strip{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:10px 0 13px;padding:8px 10px;border:1px solid var(--line);background:var(--panel2);width:fit-content;max-width:100%}
+.achievement-badge{display:inline-flex;align-items:center;gap:3px;min-width:25px;color:var(--green);font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;line-height:1}
+.achievement-badge svg{display:block;width:27px;height:27px;flex:none}
+.achievement-badge:has(svg[viewBox="0 0 40 28"]) svg{width:40px}
+.achievement-badge span{font-size:10px;color:var(--ink);font-variant-numeric:tabular-nums}
+.player-result .achievement-strip{margin:7px 0 12px;padding:5px 8px}
