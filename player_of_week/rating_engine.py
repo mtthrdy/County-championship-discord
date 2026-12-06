@@ -289,6 +289,134 @@ def collect_stats(matches, player_names=None):
     return batting, bowling
 
 
+
+def collect_innings_scorecards(fixtures, player_names=None):
+    """Return innings-by-innings batting and bowling figures keyed by player and team."""
+    player_names = player_names or {}
+    result = {}
+
+    for match in fixtures:
+        obj, match_id = match["obj"], match["match_id"]
+        info = obj.get("info", {})
+        teams = info.get("teams", [])
+        dates = info.get("dates", [])
+        match_date = str(dates[0]) if dates else ""
+        venue = info.get("venue", "")
+        division = match.get("division", "")
+
+        for innings_no, innings in enumerate(obj.get("innings", []), 1):
+            batting_team = innings.get("team", "")
+            bowling_team = next((team for team in teams if team != batting_team), "")
+            batting_rows, bowling_rows = {}, {}
+
+            for over_data in innings.get("overs", []):
+                over_number = int(over_data.get("over", 0)) + 1
+                over_bowlers = {}
+                for ball in over_data.get("deliveries", []):
+                    batter, bowler = ball.get("batter"), ball.get("bowler")
+                    if not batter or not bowler:
+                        continue
+                    batter_id, bowler_id = player_id(info, batter), player_id(info, bowler)
+                    batter_name = display_player_name(info, batter, player_names)
+                    bowler_name = display_player_name(info, bowler, player_names)
+                    runs = ball.get("runs", {})
+                    extras = ball.get("extras", {})
+                    batter_runs = int(runs.get("batter", 0))
+                    total_runs = int(runs.get("total", batter_runs))
+                    wides = int(extras.get("wides", 0))
+                    no_balls = int(extras.get("noballs", extras.get("no_balls", 0)))
+                    byes = int(extras.get("byes", 0))
+                    legbyes = int(extras.get("legbyes", extras.get("leg_byes", 0)))
+                    penalty = int(extras.get("penalty", 0))
+                    legal = wides == 0 and no_balls == 0
+                    conceded = total_runs - byes - legbyes - penalty
+
+                    bat_key = (batter_id, batting_team)
+                    bat = batting_rows.setdefault(bat_key, {
+                        "player_id": batter_id, "player": batter_name, "team": batting_team,
+                        "runs": 0, "balls": 0, "fours": 0, "sixes": 0,
+                        "dismissal": "Not out"
+                    })
+                    bat["runs"] += batter_runs
+                    if wides == 0:
+                        bat["balls"] += 1
+                    if batter_runs == 4:
+                        bat["fours"] += 1
+                    elif batter_runs == 6:
+                        bat["sixes"] += 1
+
+                    bowl_key = (bowler_id, bowling_team)
+                    bowl = bowling_rows.setdefault(bowl_key, {
+                        "player_id": bowler_id, "player": bowler_name, "team": bowling_team,
+                        "legal_balls": 0, "maidens": 0, "runs": 0, "wickets": 0,
+                        "wides": 0, "no_balls": 0
+                    })
+                    bowl["legal_balls"] += int(legal)
+                    bowl["runs"] += conceded
+                    bowl["wides"] += wides
+                    bowl["no_balls"] += no_balls
+                    over_bowl = over_bowlers.setdefault(bowler_id, {
+                        "player": bowler_name, "legal_balls": 0, "runs": 0
+                    })
+                    over_bowl["legal_balls"] += int(legal)
+                    over_bowl["runs"] += conceded
+
+                    for wicket in ball.get("wickets", []):
+                        dismissed = wicket.get("player_out")
+                        kind = str(wicket.get("kind", "")).casefold()
+                        if dismissed and kind not in NON_DISMISSALS:
+                            dismissed_id = player_id(info, dismissed)
+                            dismissed_name = display_player_name(info, dismissed, player_names)
+                            dismissed_key = (dismissed_id, batting_team)
+                            dismissed_row = batting_rows.setdefault(dismissed_key, {
+                                "player_id": dismissed_id, "player": dismissed_name, "team": batting_team,
+                                "runs": 0, "balls": 0, "fours": 0, "sixes": 0,
+                                "dismissal": "Not out"
+                            })
+                            fielders = [
+                                display_player_name(info, f.get("name", ""), player_names)
+                                for f in wicket.get("fielders", []) if f.get("name")
+                            ]
+                            dismissal_text = kind.replace(" and ", " & ").title()
+                            if fielders:
+                                dismissal_text += " (" + ", ".join(fielders) + ")"
+                            if kind in BOWLER_WICKETS:
+                                dismissal_text += f", b {bowler_name}"
+                                bowl["wickets"] += 1
+                            dismissed_row["dismissal"] = dismissal_text
+
+                for bowler_id, over_stats in over_bowlers.items():
+                    if over_stats["legal_balls"] == 6 and over_stats["runs"] == 0:
+                        bowling_rows[(bowler_id, bowling_team)]["maidens"] += 1
+
+            match_label = {
+                "match_id": match_id, "date": match_date, "venue": venue,
+                "division": division, "innings": innings_no
+            }
+            for (pid, team), row in batting_rows.items():
+                key = ("batter", pid, team)
+                result.setdefault(key, []).append({
+                    **match_label, "team": team, "opposition": bowling_team,
+                    "batting": {k: row[k] for k in ("runs", "balls", "fours", "sixes", "dismissal")}
+                })
+            for (pid, team), row in bowling_rows.items():
+                key = ("bowler", pid, team)
+                result.setdefault(key, []).append({
+                    **match_label, "team": team, "opposition": batting_team,
+                    "bowling": {
+                        "overs": f"{row['legal_balls'] // 6}.{row['legal_balls'] % 6}",
+                        "legal_balls": row["legal_balls"], "maidens": row["maidens"],
+                        "runs": row["runs"], "wickets": row["wickets"],
+                        "economy": (row["runs"] * 6 / row["legal_balls"]) if row["legal_balls"] else None,
+                        "wides": row["wides"], "no_balls": row["no_balls"]
+                    }
+                })
+
+    for innings in result.values():
+        innings.sort(key=lambda item: (item.get("date", ""), item.get("match_id", ""), item.get("innings", 0)))
+    return result
+
+
 def percentiles(rows, field, higher_is_better=True):
     values = sorted(((key, row[field]) for key, row in rows.items() if row.get(field) is not None), key=lambda item: item[1])
     n, result, i = len(values), {}, 0
@@ -373,8 +501,20 @@ def build_week(number, round_data, archive, season, player_names=None):
                 "average": None, "strike_rate": None, "economy": None,
                 "status": "No qualifying performance", "data_status": data_status,
             })
+    innings_scorecards = collect_innings_scorecards(fixtures, player_names)
+    award_details = {}
+    for award, role in (("Batter of the Week", "batter"), ("Bowler of the Week", "bowler")):
+        winner = next((row for row in (batters if role == "batter" else bowlers)
+                       if row["player"] == next((a["player"] for a in awards if a["award"] == award), None)
+                       and row["team"] == next((a["team"] for a in awards if a["award"] == award), None)), None)
+        if winner:
+            award_details[role] = {
+                "player": winner["player"], "team": winner["team"],
+                "innings": innings_scorecards.get((role, winner["player_id"], winner["team"]), [])
+            }
     return {"fixtures": fixtures, "batters": batters, "bowlers": bowlers, "awards": awards,
-            "data_status": data_status, "incomplete_fixtures": errors}, []
+            "award_details": award_details, "data_status": data_status,
+            "incomplete_fixtures": errors}, []
 
 
 def upsert_csv(path, rows, key_fields, columns):
@@ -458,6 +598,14 @@ def main():
     today = date.fromisoformat(args.today)
     base = args.root / "data/player-of-the-week"
     ratings, awards = [], []
+    details_path = args.root / "site/data/gameweek-details.json"
+    if details_path.exists():
+        try:
+            gameweek_details = json.loads(details_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            gameweek_details = {}
+    else:
+        gameweek_details = {}
 
     for number, round_data in sorted(rounds.items()):
         start_s, end_s, _ = round_data
@@ -474,6 +622,8 @@ def main():
 
         ratings.extend(result["batters"] + result["bowlers"])
         awards.extend(result["awards"])
+        season_key, week_key = str(season), str(number)
+        gameweek_details.setdefault(season_key, {})[week_key] = result["award_details"]
         if errors:
             print(f"PROVISIONAL — Gameweek {number}: " + "; ".join(errors))
         write_report(base / "reports" / f"{season}-gameweek-{number:02d}.md", result, season, number)
@@ -488,6 +638,10 @@ def main():
         columns = ["season", "gameweek", "award", "player", "team", "rating", "runs", "wickets",
                    "average", "strike_rate", "economy", "status", "data_status"]
         upsert_csv(base / "awards.csv", awards, ("season", "gameweek", "award"), columns)
+    if gameweek_details:
+        details_path.parent.mkdir(parents=True, exist_ok=True)
+        details_path.write_text(json.dumps(gameweek_details, ensure_ascii=False, separators=(",", ":")) + "\\n",
+                                encoding="utf-8")
 
 
 if __name__ == "__main__":
