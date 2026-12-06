@@ -3,6 +3,7 @@ let seasonData = null;
 let playerIndex = [];
 let awards = [];
 let showIneligible = false;
+let leaderboardView = "overall";
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -176,29 +177,47 @@ function renderLeaderboard(data) {
   const body = document.querySelector("#leaderboard-body");
   body.replaceChildren();
   const sourceRows = showIneligible ? (data?.overall_all || data?.overall || []) : (data?.overall || []);
-  const rows = sourceRows;
+  const disciplineKey = leaderboardView === "batters" ? "batting" : leaderboardView === "bowlers" ? "bowling" : null;
+  let rows = sourceRows;
+  if (disciplineKey) {
+    rows = sourceRows
+      .filter(row => row[disciplineKey] && (showIneligible || row[disciplineKey].eligible !== false))
+      .sort((a, b) => (Number(b[disciplineKey].rating) || 0) - (Number(a[disciplineKey].rating) || 0) || a.player.localeCompare(b.player));
+  }
   if (!rows.length) {
-    const tr = el("tr"), td = el("td", "empty-cell", "No eligible season rankings are available yet.");
-    td.colSpan = 7; tr.append(td); body.append(tr); return;
+    const tr = el("tr"), td = el("td", "empty-cell", "No qualifying players are available in this view.");
+    td.colSpan = 7; tr.append(td); body.append(tr);
+    const count = document.querySelector("#leaderboard-count");
+    if (count) count.textContent = "No players match the selected view and eligibility settings.";
+    return;
   }
   const count = document.querySelector("#leaderboard-count");
   if (count) {
-    const eligibleCount = (data?.overall || []).length;
+    const eligibleCount = disciplineKey
+      ? sourceRows.filter(row => row[disciplineKey] && row[disciplineKey].eligible !== false).length
+      : (data?.overall || []).length;
     count.textContent = showIneligible
       ? `Showing ${rows.length} players, including ${Math.max(0, rows.length - eligibleCount)} below the 75% threshold.`
-      : `Showing all ${rows.length} qualifying players.`;
+      : `Showing all ${rows.length} qualifying ${disciplineKey === "batting" ? "batters" : disciplineKey === "bowling" ? "bowlers" : "players"}.`;
   }
-  for (const row of rows) {
+  for (const [index, row] of rows.entries()) {
+    const discipline = disciplineKey ? row[disciplineKey] : null;
+    const eligible = disciplineKey ? discipline.eligible !== false : row.eligible !== false;
+    const figures = disciplineKey === "batting"
+      ? `${discipline.runs ?? "—"} runs · Avg ${format(discipline.average)} · SR ${format(discipline.strike_rate)}`
+      : disciplineKey === "bowling"
+        ? `${discipline.wickets ?? "—"} wkts · Avg ${format(discipline.average)} · Econ ${format(discipline.economy)}`
+        : seasonFigures(row);
     const tr = document.createElement("tr");
-    if (row.eligible === false) tr.classList.add("ineligible-row");
+    if (!eligible) tr.classList.add("ineligible-row");
     const cells = [
-      el("td", "position", String(row.rank ?? "—")),
-      movementCell(row),
+      el("td", "position", String(disciplineKey ? index + 1 : row.rank ?? "—")),
+      disciplineKey ? el("td", "movement movement-same", "—") : movementCell(row),
       playerNameCell(row),
       el("td", "county", row.team),
-      el("td", "type", row.eligible === false ? `${row.player_type} · Below 75%` : row.player_type),
-      el("td", "figures", seasonFigures(row)),
-      el("td", "rating numeric", format(row.rating))
+      el("td", "type", !eligible ? `${row.player_type} · Below 75%` : row.player_type),
+      el("td", "figures", figures),
+      el("td", "rating numeric", format(disciplineKey ? discipline.rating : row.rating))
     ];
     cells.forEach(tr.appendChild.bind(tr));
     body.append(tr);
@@ -315,6 +334,14 @@ async function init() {
     if (toggle) { toggle.textContent = "Show players below 75%"; toggle.setAttribute("aria-pressed", "false"); }
     loadSeason();
   });
+  document.querySelectorAll(".view-button").forEach(button => button.addEventListener("click", () => {
+    leaderboardView = button.dataset.view;
+    document.querySelectorAll(".view-button").forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+    renderLeaderboard(seasonData);
+    document.querySelector("#leaderboard-note").textContent = leaderboardView === "overall"
+      ? (showIneligible ? "Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list." : "Rankings use the published eligibility and scoring rules.")
+      : `Ranked by ${leaderboardView === "batters" ? "batting" : "bowling"} rating. All-rounders are included where they have a qualifying ${leaderboardView === "batters" ? "batting" : "bowling"} record. Movement is not shown for discipline-only rankings.`;
+  }));
   const toggle = document.querySelector("#toggle-ineligible");
   if (toggle) toggle.addEventListener("click", () => {
     showIneligible = !showIneligible;
