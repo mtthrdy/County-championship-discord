@@ -51,7 +51,7 @@
 .competition-switch{display:flex;align-items:center;gap:5px;margin-left:auto;padding:5px;background:#14232d;border:1px solid var(--line);border-radius:5px}
 .competition-switch a{display:block;padding:11px 15px;border:1px solid transparent;border-radius:3px;color:var(--muted);font-size:12px;font-weight:750;letter-spacing:.015em;text-decoration:none;white-space:nowrap;transition:background .15s ease,color .15s ease,border-color .15s ease}
 .competition-switch a:hover{color:var(--ink);background:var(--panel2)}
-.competition-switch a.active{background:var(--green);border-color:var(--green);color:#14231c}
+.topbar nav.competition-switch a.active{background:var(--green);border-color:var(--green);color:#14231c}
 .site-links{display:flex;align-items:center;gap:clamp(12px,1.7vw,24px);margin-left:0}
 .site-links a{color:var(--muted);text-decoration:none;font-size:12px;white-space:nowrap}
 .site-links a:hover{color:var(--green)}
