@@ -30,7 +30,8 @@ def build_overall_leaderboard(batters, bowlers, include_ineligible=False):
         for row in rows:
             key = (row["player_id"], row["team"])
             record = records.setdefault(key, {
-                "player_id": row["player_id"], "player": row["player"], "team": row["team"]
+                "player_id": row["player_id"], "player": row["player"], "team": row["team"],
+                "division": row.get("division")
             })
             record[discipline] = row
 
@@ -105,6 +106,12 @@ def add_leaderboard_movement(rows, previous_ranks):
 def build_season(root, data_dir, register_dir=None):
     rounds = load_rounds(root / ".github/workflows/gameweek-threads.yml")
     archive = load_matches(data_dir)
+    division_by_team = {}
+    for _, _, divisions in rounds.values():
+        for division, fixtures in divisions:
+            for home, away in fixtures:
+                division_by_team[home] = division
+                division_by_team[away] = division
     names = (load_player_names(register_dir / "people.csv", register_dir / "names.csv")
              if register_dir else {})
 
@@ -140,6 +147,7 @@ def build_season(root, data_dir, register_dir=None):
 
     def enrich(rows):
         for row in rows.values():
+            row["division"] = division_by_team.get(row["team"])
             row["appearances"] = appearances[(row["player_id"], row["team"])]
             row["county_completed_matches"] = county_matches[row["team"]]
             row["appearance_threshold"] = appearance_threshold(row["county_completed_matches"])
@@ -213,7 +221,7 @@ def build_season(root, data_dir, register_dir=None):
         for row in snapshot_overall:
             snapshot_rows.append({
                 "player_id": row["player_id"], "player": row["player"],
-                "team": row["team"], "rank": row["rank"],
+                "team": row["team"], "division": row.get("division"), "rank": row["rank"],
                 "previous_rank": row["previous_rank"], "movement": row["movement"],
                 "rating": row["rating"], "player_type": row["player_type"],
             })
@@ -254,7 +262,7 @@ def build_season(root, data_dir, register_dir=None):
             record = search_records.setdefault(key, {
                 "player_id": row["player_id"],
                 "player": row["player"],
-                "team": row["team"],
+                "team": row["team"], "division": row.get("division"),
             })
             if discipline == "batting":
                 record["batting"] = {
