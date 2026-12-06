@@ -2,6 +2,7 @@ const DATA_ROOT = "data";
 let seasonData = null;
 let playerIndex = [];
 let awards = [];
+let gameweekDetails = {};
 let showIneligible = false;
 let leaderboardView = "overall";
 
@@ -59,6 +60,7 @@ function showAward(targetId, award, role) {
   stats.textContent = role === "batter"
     ? `${award.runs || 0} runs · Average ${format(award.average)} · SR ${format(award.strike_rate)}`
     : `${award.wickets || 0} wickets · Average ${format(award.average)} · Economy ${format(award.economy)}`;
+  makeAwardCardInteractive(card, award, role);
 }
 function renderAwards(rows) {
   const seasonRows = rows.filter(row => Number(row.season) === Number(document.querySelector("#season-select").value));
@@ -76,6 +78,90 @@ function renderAwards(rows) {
   }
   renderAwardHistory(seasonRows);
 }
+
+function makeAwardCardInteractive(card, award, role) {
+  if (!award || !award.player || award.status !== "Awarded") {
+    card.classList.remove("is-clickable");
+    card.removeAttribute("role");
+    card.removeAttribute("tabindex");
+    card.removeAttribute("aria-label");
+    card.onclick = null;
+    card.onkeydown = null;
+    return;
+  }
+  card.classList.add("is-clickable");
+  card.setAttribute("role", "button");
+  card.setAttribute("tabindex", "0");
+  card.setAttribute("aria-label", "View " + award.player + "'s " + role + " scorecard for gameweek " + award.gameweek);
+  card.onclick = () => openAwardDetails(award, role);
+  card.onkeydown = event => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openAwardDetails(award, role);
+    }
+  };
+}
+function scorecardMetric(label, value) {
+  const item = el("div", "scorecard-metric");
+  item.append(el("span", "scorecard-metric-label", label), el("strong", "", value));
+  return item;
+}
+function openAwardDetails(award, role) {
+  const dialog = document.querySelector("#scorecard-dialog");
+  const title = document.querySelector("#scorecard-title");
+  const subtitle = document.querySelector("#scorecard-subtitle");
+  const content = document.querySelector("#scorecard-content");
+  const season = String(award.season);
+  const week = String(award.gameweek);
+  const details = gameweekDetails && gameweekDetails[season] && gameweekDetails[season][week]
+    ? gameweekDetails[season][week][role] : null;
+  title.textContent = award.player + " · " + (role === "batter" ? "Batter" : "Bowler") + " of the Week";
+  subtitle.textContent = (award.team || "County not recorded") + " · Gameweek " + week + " · " + (award.data_status || "Data status unavailable");
+  content.replaceChildren();
+
+  if (award.data_status === "Provisional") {
+    content.append(el("p", "scorecard-notice", "Provisional gameweek: these figures cover the complete match data available and may not include every scheduled fixture."));
+  }
+  if (!details || details.player !== award.player || details.team !== award.team || !details.innings || !details.innings.length) {
+    content.append(el("p", "empty-cell", "The innings-by-innings scorecard is not available for this award yet. The award summary remains available above."));
+  } else {
+    for (const innings of details.innings) {
+      const card = el("section", "scorecard-innings");
+      const dateLabel = innings.date
+        ? new Date(innings.date + "T00:00:00Z").toLocaleDateString("en-GB", {day:"numeric",month:"short",year:"numeric",timeZone:"UTC"})
+        : "Date unavailable";
+      const heading = el("div", "scorecard-innings-heading");
+      heading.append(el("div", "", innings.team + " v " + innings.opposition));
+      heading.append(el("span", "", dateLabel + " · " + (innings.division || "County Championship") + " · Innings " + innings.innings));
+      card.append(heading);
+      const grid = el("div", "scorecard-metrics");
+      if (role === "batter" && innings.batting) {
+        const stats = innings.batting;
+        grid.append(
+          scorecardMetric("Runs", String(stats.runs)),
+          scorecardMetric("Balls", String(stats.balls)),
+          scorecardMetric("Fours", String(stats.fours)),
+          scorecardMetric("Sixes", String(stats.sixes))
+        );
+        card.append(grid, el("p", "scorecard-dismissal", "Dismissal: " + (stats.dismissal || "Not recorded")));
+      } else if (role === "bowler" && innings.bowling) {
+        const stats = innings.bowling;
+        grid.append(
+          scorecardMetric("Overs", stats.overs),
+          scorecardMetric("Maidens", String(stats.maidens)),
+          scorecardMetric("Runs", String(stats.runs)),
+          scorecardMetric("Wickets", String(stats.wickets)),
+          scorecardMetric("Economy", format(stats.economy)),
+          scorecardMetric("Wides / no-balls", stats.wides + " / " + stats.no_balls)
+        );
+        card.append(grid);
+      }
+      content.append(card);
+    }
+  }
+  if (typeof dialog.showModal === "function") dialog.showModal();
+}
+
 function renderAwardHistory(rows) {
   const container = document.querySelector("#award-history-list");
   const note = document.querySelector("#award-history-note");
@@ -121,6 +207,7 @@ function historyAwardCard(award, role) {
     ? (awarded ? `${award.runs || 0} runs · Average ${format(award.average)} · SR ${format(award.strike_rate)}` : "No award recorded for this gameweek.")
     : (awarded ? `${award.wickets || 0} wickets · Average ${format(award.average)} · Economy ${format(award.economy)}` : "No award recorded for this gameweek.");
   card.append(top, player, score, el("p", "award-stats", stats));
+  if (awarded) makeAwardCardInteractive(card, award, role);
   return card;
 }
 function playerTypeIcon(type) {
@@ -332,6 +419,17 @@ async function init() {
   } catch (error) {
     console.error(error);
   }
+  try {
+    gameweekDetails = await getJson("data/gameweek-details.json");
+  } catch (error) {
+    gameweekDetails = {};
+    console.warn("Weekly innings scorecards are not published yet.", error);
+  }
+  const scorecardDialog = document.querySelector("#scorecard-dialog");
+  document.querySelector("#scorecard-close").addEventListener("click", () => scorecardDialog.close());
+  scorecardDialog.addEventListener("click", event => {
+    if (event.target === scorecardDialog) scorecardDialog.close();
+  });
   await loadSeason();
   document.querySelector("#season-select").addEventListener("change", () => {
     showIneligible = false;
