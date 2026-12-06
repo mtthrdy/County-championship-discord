@@ -543,3 +543,63 @@ body[data-competition="one-day-cup"] .brand-mark.logo-one-day{display:block}
   .topbar nav.site-links a{font-size:clamp(11px,3vw,14px)}
   .topbar .season-picker select{width:53px;min-height:29px;font-size:13px;padding-right:13px}
 }
+
+
+/* Mobile navigation sizing: keep every label on one line and all page links in view. */
+@media(max-width:850px){
+  .topbar{
+    grid-template-columns:minmax(108px,37%) minmax(0,1fr);
+    column-gap:8px
+  }
+  .topbar .brand{gap:5px}
+  .topbar .brand-mark{flex:0 1 53%;width:53%}
+  .topbar .brand-descriptor{
+    flex:0 0 8ch;width:8ch;max-width:8ch;
+    font-size:clamp(8px,1.9vw,11px);letter-spacing:.08em
+  }
+  .topbar nav.competition-switch{
+    justify-content:space-between;gap:4px;min-width:0
+  }
+  .topbar nav.competition-switch a{
+    flex:0 1 auto;width:auto;min-width:0;white-space:nowrap;
+    padding:5px clamp(3px,.8vw,7px);
+    font-size:clamp(9px,2.35vw,14px);letter-spacing:-.02em;
+    line-height:1;overflow:visible
+  }
+  .topbar nav.site-links{
+    width:calc(100% - 49px);max-width:100%;min-width:0;
+    display:flex;justify-content:space-between;align-items:center;
+    gap:clamp(3px,1vw,8px);overflow:hidden;white-space:nowrap
+  }
+  .topbar nav.site-links a{
+    flex:0 1 auto;min-width:0;padding:5px 0 9px;
+    font-size:clamp(9px,2.55vw,14px);letter-spacing:-.025em;
+    white-space:nowrap;line-height:1
+  }
+  .topbar .season-picker select{
+    width:47px;min-height:27px;padding:3px 12px 3px 4px;
+    font-size:12px
+  }
+}
+@media(max-width:520px){
+  .topbar{
+    grid-template-columns:minmax(103px,36%) minmax(0,1fr);
+    grid-template-rows:42px 42px;column-gap:7px
+  }
+  .topbar nav.competition-switch{gap:3px}
+  .topbar nav.competition-switch a{
+    padding:4px 2px;font-size:clamp(8px,2.45vw,12px);
+    border-radius:6px
+  }
+  .topbar nav.site-links{
+    width:calc(100% - 43px);gap:3px;overflow:hidden
+  }
+  .topbar nav.site-links a{
+    font-size:clamp(8px,2.65vw,12px);letter-spacing:-.04em;
+    padding:4px 0 8px
+  }
+  .topbar nav.site-links a.active:after{height:2px}
+  .topbar .season-picker select{
+    width:41px;min-height:25px;font-size:11px;padding:2px 10px 2px 3px
+  }
+}
