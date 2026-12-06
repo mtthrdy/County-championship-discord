@@ -505,6 +505,8 @@ async function init() {
   if (brandTitle) brandTitle.textContent = competition.short;
   const introEyebrow = document.querySelector("#competition-eyebrow");
   if (introEyebrow) introEyebrow.textContent = competition.name.toUpperCase() + " · PLAYER PERFORMANCE";
+  const methodologyLink = document.querySelector("#methodology-link");
+  if (methodologyLink) methodologyLink.href = "how-it-works.html?competition=" + competitionKey;
   const footerTitle = document.querySelector("#footer-competition");
   if (footerTitle) footerTitle.textContent = competition.name.toUpperCase() + " · PLAYER RATINGS";
   document.querySelectorAll("[data-competition]").forEach(link => {
