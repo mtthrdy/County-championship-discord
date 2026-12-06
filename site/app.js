@@ -10,6 +10,7 @@ let seasonData = null;
 let playerIndex = [];
 let awards = [];
 let gameweekDetails = {};
+let achievementIndex = new Map();
 let showIneligible = false;
 let leaderboardView = "overall";
 
@@ -19,6 +20,46 @@ function el(tag, className, text) {
   if (text !== undefined && text !== null) node.textContent = text;
   return node;
 }
+
+function achievementIcon(type) {
+  const circle = (n) => `<svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="none" stroke="currentColor" stroke-width="1.7"/><text x="14" y="18" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="${n === 200 ? 8 : 10}" font-weight="700" fill="currentColor">${n}</text></svg>`;
+  const square = (n) => `<svg viewBox="0 0 28 28" aria-hidden="true"><rect x="3" y="3" width="22" height="22" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><text x="14" y="18" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="currentColor">${n}</text></svg>`;
+  const balls = (count) => `<svg viewBox="0 0 40 28" aria-hidden="true">${Array.from({length:count},(_,i)=>{const x=5+i*7.5;return `<circle cx="${x}" cy="14" r="3.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M${x-1.7} 11.4 Q${x+1.5} 14 ${x-1.7} 16.6" fill="none" stroke="var(--badge-seam,#a34a43)" stroke-width=".8"/>`;}).join("")}</svg>`;
+  if (type === "potw") return `<svg viewBox="0 0 32 28" aria-hidden="true"><path d="M3 21c5-1 7-4 9-8l2-7 3 5 7-2-3 5 7 2-8 2-3 6-4-4-6 3z" fill="currentColor"/><path d="M16 8l-1-5 4 4" fill="currentColor"/></svg>`;
+  if (type === "fifties") return circle(50);
+  if (type === "centuries") return circle(100);
+  if (type === "double_centuries") return circle(200);
+  if (type === "hat_tricks") return balls(3);
+  if (type === "five_wicket_hauls") return square(5);
+  if (type === "ten_wicket_hauls") return square(10);
+  return "";
+}
+function achievementStrip(row) {
+  const achievements = achievementIndex.get(`${row.player_id}|${row.team}`);
+  if (!achievements) return null;
+  const definitions = [
+    ["potw", "Player of the Week"],
+    ["double_centuries", "Double century"],
+    ["centuries", "Century"],
+    ["fifties", "Fifty"],
+    ["hat_tricks", "Hat-trick"],
+    ["five_wicket_hauls", "Five-wicket haul"],
+    ["ten_wicket_hauls", "Ten-wicket match haul"]
+  ];
+  const earned = definitions.filter(([key]) => Number(achievements[key]) > 0);
+  if (!earned.length) return null;
+  const strip = el("div", "achievement-strip");
+  strip.setAttribute("aria-label", "Player achievements");
+  for (const [key, label] of earned) {
+    const badge = el("span", "achievement-badge");
+    badge.title = `${label} · ${achievements[key]}`;
+    badge.setAttribute("aria-label", badge.title);
+    badge.innerHTML = achievementIcon(key) + `<span>${achievements[key]}</span>`;
+    strip.append(badge);
+  }
+  return strip;
+}
+
 function format(value, digits = 2) {
   if (value === null || value === undefined || value === "") return "—";
   const number = Number(value);
@@ -387,6 +428,8 @@ function openPlayerDetails(row) {
   title.textContent = row.player + " · Season statistics";
   subtitle.textContent = row.team + " · " + (row.player_type || "Player").replace("-", " ");
   content.replaceChildren();
+  const achievements = achievementStrip(row);
+  if (achievements) content.append(achievements);
 
   // The leaderboard summary contains overall ratings, while the player dataset
   // carries the separately calculated discipline ranks.
@@ -461,6 +504,8 @@ function renderSearch(query) {
     heading.append(playerTypeIcon(row.player_type || (row.batting && row.bowling ? "all-rounder" : row.batting ? "batter" : "bowler")), document.createTextNode(row.player));
     card.append(heading);
     card.append(el("p", "subline", `${row.team}`));
+    const achievements = achievementStrip(row);
+    if (achievements) card.append(achievements);
     const grid = el("div", "result-disciplines");
     const bowlerFirst = (row.player_type || "").toLowerCase().includes("bowler") && !(row.player_type || "").toLowerCase().includes("all-rounder");
     if (bowlerFirst) {
@@ -482,14 +527,16 @@ async function loadSeason() {
   gameweekDetails = {};
   setStatus(`Loading ${season} data`);
   try {
-    const [seasonJson, playersJson, awardsCsv, detailsJson] = await Promise.all([
+    const [seasonJson, playersJson, awardsCsv, detailsJson, achievementsJson] = await Promise.all([
       getJson(`${root}/season.json`), getJson(`${root}/players.json`),
-      getText(competition.awards), getJson(competition.details)
+      getText(competition.awards), getJson(competition.details),
+      getJson(`${root}/achievements.json`).catch(() => [])
     ]);
     awards = parseCsv(awardsCsv);
     gameweekDetails = detailsJson || {};
     seasonData = seasonJson;
     playerIndex = playersJson;
+    achievementIndex = new Map((achievementsJson || []).map(item => [`${item.player_id}|${item.team}`, item]));
     const disclaimer = document.querySelector("#season-disclaimer");
     if (disclaimer) disclaimer.hidden = competitionKey !== "county-championship" || season !== "2026";
     const types = new Map((seasonData.overall || []).map(row => [`${row.player_id}|${row.team}`, row.player_type]));
@@ -511,6 +558,7 @@ async function loadSeason() {
   } catch (error) {
     seasonData = null;
     playerIndex = [];
+    achievementIndex = new Map();
     const disclaimer = document.querySelector("#season-disclaimer");
     if (disclaimer) disclaimer.hidden = competitionKey !== "county-championship" || season !== "2026";
     renderLeaderboard(null);
