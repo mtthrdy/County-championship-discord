@@ -65,3 +65,12 @@ body[data-competition="t20-blast"]{--green:#102D50;--green2:#176DA6;--panel2:#EA
 /* Keep gameweek and data status compact beside the weekly awards heading. */
 .weekly-meta{display:flex;align-items:center;justify-content:flex-end;gap:18px;flex-wrap:wrap}
 @media(max-width:520px){.weekly-meta{width:100%;justify-content:flex-start;gap:8px 16px}.section[aria-labelledby="weekly-heading"]{padding-top:26px}}
+
+/* Align the gameweek label and season status on one baseline. */
+.weekly-meta{align-items:center}
+.weekly-meta .season-status{padding-bottom:0}
+/* Remove the empty space left by the former county badge and align rating with the player name. */
+#batter-award .award-player,#bowler-award .award-player{padding-left:0;min-height:0;max-width:calc(100% - 175px)}
+#batter-award .award-player h3,#bowler-award .award-player h3{max-width:100%}
+#batter-award .award-score,#bowler-award .award-score{top:82px;bottom:auto}
+@media(max-width:520px){#batter-award .award-player,#bowler-award .award-player{padding-left:0;min-height:0;max-width:calc(100% - 150px)}#batter-award .award-score,#bowler-award .award-score{top:82px;right:18px}}
