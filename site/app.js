@@ -86,6 +86,7 @@ function makeAwardCardInteractive(card, award, role) {
     card.removeAttribute("role");
     card.removeAttribute("tabindex");
     card.removeAttribute("aria-label");
+    card.querySelector(".award-card-action")?.remove();
     card.onclick = null;
     card.onkeydown = null;
     return;
@@ -94,6 +95,7 @@ function makeAwardCardInteractive(card, award, role) {
   card.setAttribute("role", "button");
   card.setAttribute("tabindex", "0");
   card.setAttribute("aria-label", "View " + award.player + "'s " + role + " scorecard for gameweek " + award.gameweek);
+  if (!card.querySelector(".award-card-action")) card.append(el("span", "award-card-action", "VIEW SCORECARD ↗"));
   card.onclick = () => openAwardDetails(award, role);
   card.onkeydown = event => {
     if (event.key === "Enter" || event.key === " ") {
