@@ -1,15 +1,11 @@
 const COMPETITIONS = {
   "county-championship": { name: "County Championship", short: "COUNTY CHAMPIONSHIP", root: season => `data/${season}`, awards: "data/awards.csv", details: "data/gameweek-details.json", source: "Cricsheet County Championship ball-by-ball data" },
   "t20-blast": { name: "T20 Blast", short: "T20 BLAST", root: season => `data/t20-blast/${season}`, awards: "data/t20-blast/awards.csv", details: "data/t20-blast/gameweek-details.json", source: "Cricsheet T20 Blast ball-by-ball data" },
-  "one-day-cup": { name: "One-Day Cup", short: "ONE-DAY CUP", root: season => `data/one-day-cup/${season}`, awards: "data/one-day-cup/awards.csv", details: "data/one-day-cup/gameweek-details.json", source: "Cricsheet One-Day Cup ball-by-ball data" }
+  "one-day-cup": { name: "One Day Cup", short: "ONE DAY CUP", root: season => `data/one-day-cup/${season}`, awards: "data/one-day-cup/awards.csv", details: "data/one-day-cup/gameweek-details.json", source: "Cricsheet One Day Cup ball-by-ball data" }
 };
 const requestedCompetition = new URLSearchParams(window.location.search).get("competition");
 let competitionKey = COMPETITIONS[requestedCompetition] ? requestedCompetition : "county-championship";
 let competition = COMPETITIONS[competitionKey];
-const CLUB_BADGES = {
-  Somerset: "https://a4.espncdn.com/combiner/i?img=%2Fi%2Fteamlogos%2Fcricket%2F500%2F1333.png",
-  Worcestershire: "https://cdn11.bigcommerce.com/s-24cajm/images/stencil/1280x1280/g/worcestershire%20ccc%20pathway%20web%20logo__55422.original.png"
-};
 let seasonData = null;
 let playerIndex = [];
 let awards = [];
@@ -58,20 +54,6 @@ function showAward(targetId, award, role) {
   const county = card.querySelector(".award-player p");
   const score = card.querySelector(".award-score strong");
   const stats = card.querySelector(".award-stats");
-  const badgeUrl = award && award.team ? CLUB_BADGES[award.team] : null;
-  let badge = card.querySelector(".award-club-badge");
-  if (badgeUrl) {
-    if (!badge) {
-      badge = el("img", "award-club-badge");
-      badge.loading = "eager";
-      badge.decoding = "async";
-      card.insertBefore(badge, card.querySelector(".award-player"));
-    }
-    badge.src = badgeUrl;
-    badge.alt = award.team + " cricket club badge";
-  } else if (badge) {
-    badge.remove();
-  }
   if (!award || !award.player) {
     name.textContent = "No qualifying performance";
     county.textContent = "—";
@@ -503,9 +485,10 @@ async function loadSeason() {
   }
 }
 async function init() {
-  document.title = competition.name + " | Player Ratings";
+  document.body.dataset.competition = competitionKey;
+  document.title = "Go Well | " + competition.name;
   const brandTitle = document.querySelector("#brand-title");
-  if (brandTitle) brandTitle.textContent = competition.short;
+  if (brandTitle) brandTitle.textContent = "Go Well";
   const introEyebrow = document.querySelector("#competition-eyebrow");
   if (introEyebrow) introEyebrow.textContent = competition.name.toUpperCase() + " · PLAYER PERFORMANCE";
   const methodologyLink = document.querySelector("#methodology-link");
