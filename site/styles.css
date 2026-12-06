@@ -115,41 +115,107 @@ body[data-competition="t20-blast"]{--green:#CC1E48;--green2:#A8173B;--panel2:#F8
 \n.award-justification{font-size:12px;line-height:1.55;color:var(--ink);margin:9px 0 0;max-width:760px}.history-award-card .award-justification{font-size:10px;line-height:1.5;margin:7px 0 0;color:var(--ink)}@media(max-width:520px){.award-justification{font-size:11px}.history-award-card .award-justification{font-size:9px}}\n
 
 
-/* Go Well competition-responsive identity: stacked boxed wordmark */
+/* Go Well header — faithful implementation of the approved wide mock-up */
 :root{--brand-accent:#B78B43;--brand-accent-soft:#E5D2AD}
 body[data-competition="t20-blast"]{--brand-accent:#F4A6B8;--brand-accent-soft:#F9D7E0}
 body[data-competition="one-day-cup"]{--brand-accent:#55BCEB;--brand-accent-soft:#BDE8FA}
-.topbar{min-height:112px;padding:14px clamp(18px,3.4vw,52px);gap:18px;align-items:center}
-.brand{display:flex;align-items:center;gap:17px;flex:0 0 auto;min-width:0;letter-spacing:0}
-.brand-mark{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:0;width:112px;height:82px;padding:7px 12px 8px 14px;border:0;border-radius:7px 7px 7px 7px;background:var(--green);color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:31px;font-weight:800;font-style:italic;line-height:.83;letter-spacing:-2.2px;transform:skew(-8deg);box-shadow:4px 0 0 var(--brand-accent)}
-.brand-mark span{display:block;transform:skew(8deg)}
-.brand-mark span+span{margin-top:3px}
-.brand-descriptor{display:block;max-width:145px;color:var(--green);font-family:Inter,Arial,sans-serif;font-size:12px;font-weight:800;line-height:1.45;letter-spacing:.19em}
-.topbar .competition-switch{margin-left:auto;flex:0 1 auto}
-.competition-switch{background:var(--switch-bg);border-radius:5px}
-.competition-switch a{padding:10px 13px;font-size:12px}
-.topbar nav.competition-switch a.active{background:var(--green);border-color:var(--green);color:#fff}
-.site-links{gap:clamp(10px,1.35vw,20px)}
-.site-links a{font-size:12px}
-.season-picker select{border-radius:5px}
-@media(max-width:1180px){
- .topbar{gap:12px}
- .topbar .competition-switch{order:3;flex:1 0 100%;margin:0;justify-content:center}
- .site-links{margin-left:auto}
+
+/* Desktop: one framed header, brand at left, competition above primary navigation. */
+.topbar{
+  width:calc(100% - 36px);min-height:224px;margin:80px 18px 0;padding:24px 34px;
+  display:grid;grid-template-columns:500px minmax(0,1fr) 132px;grid-template-rows:1fr 1fr;
+  align-items:center;column-gap:28px;row-gap:12px;
+  border:1px solid var(--green);border-radius:12px;background:var(--header-bg);
+  position:relative;top:auto;z-index:5
 }
-@media(max-width:680px){
- .topbar{position:relative;padding:12px 16px;gap:12px}
- .brand{gap:12px}
- .brand-mark{width:78px;height:61px;padding:6px 9px;font-size:23px;letter-spacing:-1.6px;box-shadow:3px 0 0 var(--brand-accent)}
- .brand-descriptor{max-width:125px;font-size:9px;letter-spacing:.14em;line-height:1.4}
- .topbar .competition-switch{width:100%;flex:1 0 100%;justify-content:flex-start;overflow-x:auto}
- .competition-switch a{padding:9px 11px;font-size:10px}
- .site-links{width:100%;margin:0;justify-content:space-between;gap:7px;overflow-x:auto}
- .site-links a{font-size:10px}
- .season-picker{margin-left:auto}
+.brand{
+  grid-column:1;grid-row:1 / 3;display:flex;align-items:center;gap:38px;
+  align-self:stretch;min-width:0;padding-right:24px;border-right:1px solid var(--green);
+  color:var(--green);text-decoration:none;letter-spacing:0
+}
+.brand-mark{
+  position:relative;isolation:isolate;display:flex;flex:0 0 260px;flex-direction:column;
+  justify-content:center;align-items:flex-start;gap:0;width:260px;height:172px;
+  padding:14px 28px 16px 30px;border:0;border-radius:13px;background:var(--green);
+  color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:68px;font-weight:800;
+  font-style:italic;line-height:.82;letter-spacing:-5px;transform:skew(-8deg);
+  box-shadow:12px 0 0 var(--brand-accent)
+}
+.brand-mark span{display:block;transform:skew(8deg)}
+.brand-mark span+span{margin-top:8px}
+.brand-descriptor{
+  display:block;max-width:160px;color:var(--green);font-family:"Barlow Condensed",Arial,sans-serif;
+  font-size:23px;font-weight:700;line-height:1.18;letter-spacing:.16em
+}
+.topbar nav{display:flex;align-items:center;margin:0}
+.topbar .competition-switch{
+  grid-column:2 / 4;grid-row:1;justify-self:start;align-self:end;
+  display:flex;align-items:center;gap:7px;margin:0;background:transparent;border-radius:0
+}
+.competition-switch a{
+  display:inline-flex;align-items:center;justify-content:center;min-height:60px;
+  padding:8px 25px;border:1px solid var(--green);border-radius:15px;
+  color:var(--green);background:transparent;text-decoration:none;
+  font-family:"Barlow Condensed",sans-serif;font-size:29px;font-weight:600;white-space:nowrap
+}
+.topbar nav.competition-switch a.active{background:var(--green);border-color:var(--green);color:#fff}
+.site-links{
+  grid-column:2;grid-row:2;align-self:start;justify-self:stretch;
+  display:flex;align-items:center;justify-content:space-between;gap:clamp(14px,2vw,32px);
+  margin:0;padding-top:8px
+}
+.site-links a{
+  position:relative;padding:0 4px 12px;color:var(--green);text-decoration:none;
+  font-family:"Barlow Condensed",sans-serif;font-size:28px;font-weight:600;white-space:nowrap
+}
+.site-links a:hover,.site-links a.active{color:var(--green)}
+.site-links a.active:after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--amber)
+}
+.season-picker{
+  grid-column:3;grid-row:2;align-self:start;justify-self:end;display:flex;align-items:center;
+  gap:0;margin:8px 0 0;color:var(--muted);font-size:0;letter-spacing:0
+}
+.season-picker select{
+  width:132px;min-height:50px;padding:8px 34px 8px 18px;border:1px solid var(--green);
+  border-radius:12px;background:transparent;color:var(--green);
+  font-family:"Barlow Condensed",sans-serif;font-size:27px;font-weight:600;letter-spacing:0
+}
+.season-picker .text-link{font-family:"Barlow Condensed",sans-serif;font-size:22px}
+
+/* Tablet: keep the approved hierarchy while allowing the header to stack. */
+@media(max-width:1180px){
+  .topbar{
+    width:calc(100% - 32px);min-height:0;margin:24px 16px 0;padding:18px;
+    grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto;
+    gap:16px 14px
+  }
+  .brand{grid-column:1;grid-row:1;border-right:0;padding:0;gap:18px}
+  .brand-mark{flex-basis:146px;width:146px;height:104px;padding:9px 16px 10px 17px;font-size:39px;letter-spacing:-2.8px;box-shadow:7px 0 0 var(--brand-accent)}
+  .brand-mark span+span{margin-top:5px}
+  .brand-descriptor{max-width:175px;font-size:16px;letter-spacing:.15em}
+  .season-picker{grid-column:2;grid-row:1;align-self:center;margin:0}
+  .season-picker select{width:112px;min-height:48px;font-size:23px}
+  .topbar .competition-switch{grid-column:1 / 3;grid-row:2;justify-self:stretch;align-self:auto;justify-content:space-between;gap:8px}
+  .competition-switch a{flex:1;min-height:52px;padding:8px 10px;font-size:23px}
+  .site-links{grid-column:1 / 3;grid-row:3;gap:12px;padding:0;overflow-x:auto;justify-content:space-between}
+  .site-links a{font-size:22px;padding-bottom:8px}
+  .site-links a.active:after{height:4px}
+}
+@media(max-width:600px){
+  .topbar{width:calc(100% - 24px);margin:12px 12px 0;padding:14px;gap:13px}
+  .brand{gap:13px}
+  .brand-mark{flex-basis:112px;width:112px;height:82px;padding:7px 12px 8px 13px;font-size:30px;letter-spacing:-2px;box-shadow:5px 0 0 var(--brand-accent)}
+  .brand-descriptor{max-width:138px;font-size:12px;letter-spacing:.13em}
+  .season-picker select{width:88px;min-height:42px;padding:6px 22px 6px 9px;font-size:19px}
+  .competition-switch a{min-height:44px;padding:6px 7px;border-radius:9px;font-size:17px}
+  .site-links{gap:16px;justify-content:flex-start}
+  .site-links a{font-size:18px}
 }
 @media(max-width:380px){
- .brand-mark{width:68px;height:56px;font-size:20px}
- .brand-descriptor{max-width:110px;font-size:8px}
- .season-picker select{padding:7px 18px 7px 8px}
+  .topbar{padding:11px}
+  .brand-mark{flex-basis:96px;width:96px;height:72px;font-size:26px}
+  .brand-descriptor{max-width:112px;font-size:10px}
+  .competition-switch a{font-size:15px;padding-inline:5px}
+  .site-links a{font-size:16px}
 }
