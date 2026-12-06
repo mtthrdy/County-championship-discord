@@ -31,9 +31,30 @@ function achievementIcon(type) {
   if (type === "centuries") return circle(100);
   if (type === "double_centuries") return circle(200);
   if (type === "hat_tricks") return balls(3);
-  if (type === "five_wicket_hauls") return square(5);
+  if (type === "five_wicket_hauls") return balls(5);
   if (type === "ten_wicket_hauls") return square(10);
   return "";
+}
+function achievementKey() {
+  const definitions = [
+    ["potw", "Player of the Week"],
+    ["double_centuries", "Double century"],
+    ["centuries", "Century"],
+    ["fifties", "Fifty"],
+    ["hat_tricks", "Hat-trick"],
+    ["five_wicket_hauls", "Five-wicket haul"],
+    ["ten_wicket_hauls", "Ten-wicket match haul"]
+  ];
+  const key = el("div", "achievement-key");
+  key.append(el("p", "achievement-key-title", "Achievement key"));
+  const items = el("div", "achievement-key-items");
+  for (const [type, label] of definitions) {
+    const item = el("span", "achievement-key-item");
+    item.innerHTML = achievementIcon(type) + "<span>" + label + "</span>";
+    items.append(item);
+  }
+  key.append(items);
+  return key;
 }
 function achievementStrip(row) {
   const achievements = achievementIndex.get(`${row.player_id}|${row.team}`);
@@ -480,6 +501,7 @@ function openPlayerDetails(row) {
   eligibility.textContent = `Eligibility: ${row.eligible === false ? "Below the 75% threshold" : "Meets the 75% threshold"} · ${appearances} appearances from ${completed ?? "—"} completed county matches (minimum ${threshold ?? "—"})`;
   content.append(eligibility);
   content.append(el("p", "scorecard-source", "Season figures from the published County Championship player ratings dataset."));
+  content.append(achievementKey());
   if (typeof dialog.showModal === "function") dialog.showModal();
 }
 
@@ -517,6 +539,7 @@ function renderSearch(query) {
       if (row.bowling) grid.append(disciplinePanel("BOWLING", row.bowling, "bowling"));
     }
     card.append(grid);
+    card.append(achievementKey());
     container.append(card);
   }
   if (matches.length === 20) container.append(el("p", "muted", "Showing the first 20 matches. Refine your search to narrow the results."));
