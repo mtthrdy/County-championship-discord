@@ -249,7 +249,12 @@ function movementCell(row) {
 }
 function playerNameCell(row) {
   const cell = el("td", "player-name");
-  cell.append(playerTypeIcon(row.player_type), document.createTextNode(row.player));
+  const button = el("button", "player-name-button");
+  button.type = "button";
+  button.append(playerTypeIcon(row.player_type), document.createTextNode(row.player));
+  button.setAttribute("aria-label", "View " + row.player + "'s season statistics");
+  button.addEventListener("click", () => openPlayerDetails(row));
+  cell.append(button);
   return cell;
 }
 function seasonFigures(row) {
@@ -346,6 +351,35 @@ function disciplinePanel(label, data, type) {
   panel.append(metricLine("Appearances", `${data.appearances ?? 0} / ${data.county_completed_matches ?? "—"} (need ${data.appearance_threshold ?? "—"})`));
   return panel;
 }
+function openPlayerDetails(row) {
+  const dialog = document.querySelector("#player-dialog");
+  const title = document.querySelector("#player-title");
+  const subtitle = document.querySelector("#player-subtitle");
+  const content = document.querySelector("#player-content");
+  title.textContent = row.player + " · Season statistics";
+  subtitle.textContent = row.team + " · " + (row.player_type || "Player").replace("-", " ");
+  content.replaceChildren();
+
+  const overview = el("div", "player-season-overview");
+  overview.append(
+    scorecardMetric("Season rating", format(row.rating) + " / 100"),
+    scorecardMetric("Overall rank", row.rank ? "#" + row.rank : "Not ranked"),
+    scorecardMetric("Eligibility", row.eligible === false ? "Below 75%" : "Eligible")
+  );
+  content.append(overview);
+
+  const disciplines = el("div", "player-season-disciplines");
+  disciplines.append(disciplinePanel("BATTING", row.batting, "batting"));
+  disciplines.append(disciplinePanel("BOWLING", row.bowling, "bowling"));
+  content.append(disciplines);
+
+  if (row.eligible === false) {
+    content.append(el("p", "scorecard-notice", "This player is below the 75% appearance threshold and is not included in the qualifying Player of the Season rankings."));
+  }
+  content.append(el("p", "scorecard-source", "Season figures from the published County Championship player ratings dataset."));
+  if (typeof dialog.showModal === "function") dialog.showModal();
+}
+
 function renderSearch(query) {
   const container = document.querySelector("#search-results");
   container.replaceChildren();
@@ -429,6 +463,11 @@ async function init() {
     gameweekDetails = {};
     console.warn("Weekly innings scorecards are not published yet.", error);
   }
+  const playerDialog = document.querySelector("#player-dialog");
+  document.querySelector("#player-close").addEventListener("click", () => playerDialog.close());
+  playerDialog.addEventListener("click", event => {
+    if (event.target === playerDialog) playerDialog.close();
+  });
   const scorecardDialog = document.querySelector("#scorecard-dialog");
   document.querySelector("#scorecard-close").addEventListener("click", () => scorecardDialog.close());
   scorecardDialog.addEventListener("click", event => {
