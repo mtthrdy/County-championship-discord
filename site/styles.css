@@ -74,3 +74,17 @@ body[data-competition="t20-blast"]{--green:#102D50;--green2:#176DA6;--panel2:#EA
 #batter-award .award-player h3,#bowler-award .award-player h3{max-width:100%}
 #batter-award .award-score,#bowler-award .award-score{top:82px;bottom:auto}
 @media(max-width:520px){#batter-award .award-player,#bowler-award .award-player{padding-left:0;min-height:0;max-width:calc(100% - 150px)}#batter-award .award-score,#bowler-award .award-score{top:82px;right:18px}}
+
+/* Historic award archive: compact gameweek tiles with a focused award pop-up. */
+.award-history-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.history-week-tile{display:flex;flex-direction:column;gap:12px;min-width:0;padding:15px 16px;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:3px;color:var(--ink);font:inherit;cursor:pointer;transition:border-color .15s ease,background .15s ease}
+.history-week-tile:hover,.history-week-tile:focus-visible{border-color:var(--green);background:var(--panel2);outline:none}
+.history-week-tile:focus-visible{box-shadow:0 0 0 2px rgba(183,215,165,.25)}
+.history-week-tile-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.history-week-tile-top strong{font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:700;letter-spacing:.015em}
+.history-week-winners{display:grid;gap:5px}
+.history-week-winner{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:10px;letter-spacing:.015em}
+.history-week-open{margin-top:1px;color:var(--green);font-size:9px;font-weight:800;letter-spacing:.12em}
+.history-dialog{width:min(900px,calc(100% - 28px))}
+.history-dialog .history-award-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:520px){.award-history-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.history-week-tile{padding:12px 10px;gap:9px}.history-week-tile-top{align-items:flex-start;flex-direction:column;gap:4px}.history-week-tile-top strong{font-size:17px}.history-week-winner{font-size:9px}.history-week-open{font-size:8px}.history-dialog .history-award-grid{grid-template-columns:1fr}}
