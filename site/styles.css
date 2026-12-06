@@ -31,3 +31,5 @@
 
 /* Historic award cards retain their original unshifted player layout */
 .history-award-card .award-player{padding-left:0;display:block;min-height:0}
+
+/* Historic cards intentionally keep zero left offset for player names. */
