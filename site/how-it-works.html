@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>How it works | County Championship Player Ratings</title>
+  <title>How it works | County Cricket Player Ratings</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./" aria-label="County Championship home"><span class="brand-mark">CC</span><span>COUNTY <strong>CHAMPIONSHIP</strong><small>PLAYER RATINGS</small></span></a>
-    <nav aria-label="Main navigation"><a href="./#overview">Overview</a><a href="./#season">Player of the Season</a><a href="./#search">Player search</a><a class="active" href="how-it-works.html">How it works</a></nav>
-    <label class="season-picker">SEASON <a href="./" class="text-link">Back to app</a></label>
+    <a class="brand" href="./" aria-label="County cricket player ratings home"><span class="brand-mark">CC</span><span><strong id="brand-title">COUNTY CHAMPIONSHIP</strong><small>PLAYER RATINGS</small></span></a>
+    <nav class="competition-switch" aria-label="Choose competition"><a data-competition="county-championship" href="./?competition=county-championship">County Championship</a><a data-competition="t20-blast" href="./?competition=t20-blast">T20 Blast</a><a data-competition="one-day-cup" href="./?competition=one-day-cup">One-Day Cup</a></nav><nav class="site-links" aria-label="Site navigation"><a id="overview-link" href="./#overview">Overview</a><a id="season-link" href="./#season">Player of the Season</a><a id="search-link" href="./#search">Player search</a><a class="active" href="how-it-works.html">How it works</a></nav>
+    <label class="season-picker"><a id="back-link" href="./" class="text-link">Back to app</a></label>
   </header>
   <main>
     <section class="intro"><div><p class="eyebrow">TRANSPARENT BY DESIGN</p><h1>How it <span>works.</span></h1><p class="intro-copy">The scoring, eligibility rules and data behind the rankings.</p></div></section>
-    <section class="section methodology">
+    <section class="section methodology" id="competition-methodology">
       <h2>Weekly awards</h2>
       <p>Each gameweek, players are rated against the other players who took part in that gameweek's complete matches. The rating is a weighted score out of 100, built from percentile scores for each measure.</p>
       <p>A percentile score shows how a player's performance compares with the other players in that gameweek. Higher is better for runs, batting average, strike rate, wickets and team contribution. Lower is better for bowling average and economy.</p>
@@ -77,6 +77,18 @@
       <p class="table-footnote">Weekly ratings compare players within a gameweek. Season ratings compare cumulative performances across the season.</p>
     </section>
   </main>
-  <footer><span>COUNTY CHAMPIONSHIP · PLAYER RATINGS</span><a href="./">Back to the app</a><span>Data: Cricsheet</span></footer>
+  <footer><span id="footer-competition">COUNTY CHAMPIONSHIP · PLAYER RATINGS</span><a href="./">Back to the app</a><span>Data: Cricsheet</span></footer>
+<script>
+const names={"county-championship":"County Championship","t20-blast":"T20 Blast","one-day-cup":"One-Day Cup"};
+const requested=new URLSearchParams(location.search).get("competition");
+const key=names[requested]?requested:"county-championship";
+document.title="How it works | "+names[key]+" Player Ratings";
+document.querySelector("#brand-title").textContent=names[key].toUpperCase();
+document.querySelector("#footer-competition").textContent=names[key].toUpperCase()+" · PLAYER RATINGS";
+document.querySelectorAll("[data-competition]").forEach(link=>{const active=link.dataset.competition===key;link.classList.toggle("active",active);link.setAttribute("aria-current",active?"page":"false");});
+for(const [id,anchor] of [["overview-link","#overview"],["season-link","#season"],["search-link","#search"]])document.querySelector("#"+id).href="./?competition="+key+anchor;
+document.querySelector("#back-link").href="./?competition="+key;
+if(key!=="county-championship"){const section=document.querySelector("#competition-methodology");section.replaceChildren();const heading=document.createElement("h2");heading.textContent=names[key]+" scoring methodology";const message=document.createElement("p");message.textContent="This competition has its own format-specific rating model. Its weekly award thresholds, percentile measures, season eligibility calculations and data validation rules will be published here alongside the verified 2026 historical dataset. County Championship rules are not applied to this competition.";section.append(heading,message);}
+</script>
 </body>
 </html>
