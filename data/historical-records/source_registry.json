@@ -40,13 +40,39 @@
       "county": "Hampshire",
       "page_title": "List of Hampshire County Cricket Club first-class cricket records",
       "url": "https://en.wikipedia.org/wiki/List_of_Hampshire_County_Cricket_Club_first-class_cricket_records",
-      "status": "page-listed"
+      "status": "page-listed",
+      "audit": {
+        "last_checked": "2026-12-06",
+        "observed_categories": [
+          "career_runs",
+          "career_wickets",
+          "wicketkeeping_victims",
+          "highest_score",
+          "season_runs",
+          "season_wickets",
+          "partnerships"
+        ],
+        "note": "Career runs and wickets tables include qualification thresholds. Partnership section states a 27 September 2026 correction date."
+      }
     },
     {
       "county": "Kent",
       "page_title": "List of Kent County Cricket Club first-class cricket records",
       "url": "https://en.wikipedia.org/wiki/List_of_Kent_County_Cricket_Club_first-class_cricket_records",
-      "status": "page-listed"
+      "status": "page-listed",
+      "audit": {
+        "last_checked": "2026-12-06",
+        "observed_categories": [
+          "career_runs",
+          "career_wickets",
+          "career_appearances",
+          "fielding",
+          "wicketkeeping",
+          "partnerships",
+          "team_records"
+        ],
+        "note": "Page states all records last updated 17 May 2025 and carries maintenance notices; verify before using."
+      }
     },
     {
       "county": "Lancashire",
@@ -87,7 +113,23 @@
       "county": "Somerset",
       "page_title": "List of Somerset first-class cricket records",
       "url": "https://en.wikipedia.org/wiki/List_of_Somerset_first-class_cricket_records",
-      "status": "page-listed"
+      "status": "page-listed",
+      "audit": {
+        "last_checked": "2026-12-06",
+        "observed_categories": [
+          "career_runs",
+          "career_hundreds",
+          "career_wickets",
+          "career_catches",
+          "career_appearances",
+          "season_runs",
+          "season_hundreds",
+          "season_wickets",
+          "innings_score",
+          "partnerships"
+        ],
+        "note": "Rich category coverage; article includes career qualification thresholds and current-player bolding. It is explicitly first-class."
+      }
     },
     {
       "county": "Surrey",
