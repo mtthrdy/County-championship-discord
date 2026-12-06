@@ -97,6 +97,19 @@
   </main>
   <p id="season-disclaimer" class="season-disclaimer" hidden>2026 season data notice: Derbyshire v Middlesex (Gameweek 12) is missing complete innings delivery data and is excluded from the calculations. The 2026 rankings are provisional and may change if the missing data becomes available.</p>
   <footer><span>COUNTY CHAMPIONSHIP · PLAYER RATINGS</span><a href="how-it-works.html">Scoring methodology</a><span>Data: Cricsheet</span></footer>
+  <dialog id="player-dialog" class="scorecard-dialog" aria-labelledby="player-title">
+    <div class="scorecard-shell">
+      <header class="scorecard-header">
+        <div>
+          <p class="eyebrow">PLAYER OF THE SEASON</p>
+          <h2 id="player-title">Season statistics</h2>
+          <p id="player-subtitle" class="scorecard-subtitle"></p>
+        </div>
+        <button id="player-close" class="scorecard-close" type="button" aria-label="Close player statistics">Close ×</button>
+      </header>
+      <div id="player-content" class="scorecard-content"></div>
+    </div>
+  </dialog>
   <dialog id="scorecard-dialog" class="scorecard-dialog" aria-labelledby="scorecard-title">
     <div class="scorecard-shell">
       <header class="scorecard-header">
