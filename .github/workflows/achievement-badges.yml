@@ -30,7 +30,7 @@ jobs:
 
       - name: Download Cricsheet archives
         run: |
-          curl --fail --location --retry 3 https://cricsheet.org/downloads/ms_json.zip --output /tmp/county.zip
+          curl --fail --location --retry 3 https://cricsheet.org/downloads/cch_json.zip --output /tmp/county.zip
           curl --fail --location --retry 3 https://cricsheet.org/downloads/ntb_json.zip --output /tmp/t20.zip
           curl --fail --location --retry 3 https://cricsheet.org/downloads/rlc_json.zip --output /tmp/one-day.zip
           mkdir -p /tmp/county /tmp/t20 /tmp/one-day
