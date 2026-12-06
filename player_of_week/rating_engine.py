@@ -640,7 +640,7 @@ def main():
         upsert_csv(base / "awards.csv", awards, ("season", "gameweek", "award"), columns)
     if gameweek_details:
         details_path.parent.mkdir(parents=True, exist_ok=True)
-        details_path.write_text(json.dumps(gameweek_details, ensure_ascii=False, separators=(",", ":")) + "\\n",
+        details_path.write_text(json.dumps(gameweek_details, ensure_ascii=False, separators=(",", ":")) + "\n",
                                 encoding="utf-8")
 
 
