@@ -38,7 +38,7 @@ def fetch_page(title: str) -> dict:
 
 
 def clean(text: str) -> str:
-    return re.sub(r"\\s+", " ", text).strip()
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def extract_tables(html: str) -> list[dict]:
@@ -104,7 +104,7 @@ def main() -> int:
                 "tables": tables,
             }
             target = output / (re.sub(r"[^a-z0-9]+", "-", county["county"].lower()).strip("-") + ".json")
-            target.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+            target.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             results.append({"county": county["county"], "tables": len(tables), "revision": page.get("revid")})
             time.sleep(1.0)
         except Exception as exc:  # report each county; do not silently skip failures
