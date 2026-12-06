@@ -404,8 +404,8 @@ function renderLeaderboard(data) {
     const tr = document.createElement("tr");
     if (!eligible) tr.classList.add("ineligible-row");
     const cells = [
-      el("td", "position", String(disciplineKey ? index + 1 : row.rank ?? "—")),
-      disciplineKey ? el("td", "movement movement-same", "—") : movementCell(row),
+       el("td", "position", String(disciplineKey || divisionFilter !== "all" ? index + 1 : row.rank ?? "—")),
+      disciplineKey || divisionFilter !== "all" ? el("td", "movement movement-same", "—") : movementCell(row),
       playerNameCell(row),
       el("td", "county", row.team),
       el("td", "type", !eligible ? `${row.player_type} · Below 75%` : row.player_type),
