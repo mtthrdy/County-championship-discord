@@ -492,14 +492,6 @@ async function init() {
     if (event.target === scorecardDialog) scorecardDialog.close();
   });
   await loadSeason();
-  const historyToggle = document.querySelector("#toggle-award-history");
-  const historyContent = document.querySelector("#award-history-content");
-  if (historyToggle && historyContent) historyToggle.addEventListener("click", () => {
-    const isExpanded = historyToggle.getAttribute("aria-expanded") === "true";
-    historyToggle.setAttribute("aria-expanded", String(!isExpanded));
-    historyContent.hidden = isExpanded;
-    historyToggle.textContent = isExpanded ? "Show history" : "Hide history";
-  });
   document.querySelector("#season-select").addEventListener("change", () => {
     showIneligible = false;
     const toggle = document.querySelector("#toggle-ineligible");
