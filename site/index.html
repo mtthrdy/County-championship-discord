@@ -63,12 +63,14 @@
     <section class="section" id="award-history" aria-labelledby="award-history-heading">
       <div class="section-heading">
         <div><p class="eyebrow">THE SEASON SO FAR</p><h2 id="award-history-heading">Historic Players of the Week</h2></div>
-        <span class="section-note">Every published gameweek</span>
+        <button id="toggle-award-history" class="toggle-button history-toggle" type="button" aria-expanded="true" aria-controls="award-history-content">Hide history</button>
       </div>
-      <div id="award-history-list" class="award-history-list">
-        <p class="empty-cell">Award history will appear here when data is available.</p>
+      <div id="award-history-content">
+        <div id="award-history-list" class="award-history-list">
+          <p class="empty-cell">Award history will appear here when data is available.</p>
+        </div>
+        <p class="table-footnote" id="award-history-note">Award history will appear here once gameweeks have been processed.</p>
       </div>
-      <p class="table-footnote" id="award-history-note">Award history will appear here once gameweeks have been processed.</p>
     </section>
 
     <section class="section" id="season" aria-labelledby="season-heading">
