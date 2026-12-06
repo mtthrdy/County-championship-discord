@@ -21,6 +21,7 @@ function el(tag, className, text) {
   return node;
 }
 
+// Achievement marks are season- and competition-scoped, with counts supplied by the verified Cricsheet build.
 function achievementIcon(type) {
   const circle = (n) => `<svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11.5" fill="none" stroke="currentColor" stroke-width="1.7"/><text x="14" y="18" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="${n === 200 ? 8 : 10}" font-weight="700" fill="currentColor">${n}</text></svg>`;
   const square = (n) => `<svg viewBox="0 0 28 28" aria-hidden="true"><rect x="3" y="3" width="22" height="22" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><text x="14" y="18" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="currentColor">${n}</text></svg>`;
