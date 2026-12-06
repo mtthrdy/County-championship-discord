@@ -1,6 +1,11 @@
 name: Refresh historical county records source snapshots
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "data/historical-records/**"
+      - ".github/workflows/historical-records-refresh.yml"
   workflow_dispatch:
   schedule:
     - cron: "17 5 1 * *"
