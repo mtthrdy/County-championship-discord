@@ -288,3 +288,56 @@ body[data-competition="one-day-cup"] .brand-mark.logo-one-day{display:block}
 @media(max-width:1180px){.brand-mark{flex-basis:146px;width:146px;height:auto}}
 @media(max-width:600px){.brand-mark{flex-basis:112px;width:112px;height:auto}}
 @media(max-width:380px){.brand-mark{flex-basis:82px;width:82px;height:auto}}
+
+
+/* Header navigation — match the approved desktop mock-up across all competition modes. */
+@media(min-width:1181px){
+  .topbar{
+    width:calc(100% - 32px);min-height:252px;margin:14px 16px 0;padding:25px 38px;
+    grid-template-columns:520px minmax(0,1fr) 148px;
+    grid-template-rows:1fr 1fr;column-gap:32px;row-gap:10px;
+    border:1.5px solid var(--green);border-radius:14px;
+  }
+  .brand{
+    grid-column:1;grid-row:1 / 3;gap:34px;padding-right:28px;
+    border-right:1.5px solid #9B9E91;
+  }
+  .brand-descriptor{
+    max-width:175px;font-family:"Barlow Condensed",Arial,sans-serif;
+    font-size:25px;line-height:1.18;letter-spacing:.15em;font-weight:700;
+  }
+  .topbar .competition-switch{
+    grid-column:2 / 4;grid-row:1;align-self:end;justify-self:start;
+    display:flex;gap:8px;margin:0;padding:0;border:0;background:transparent;
+  }
+  .competition-switch a{
+    min-height:66px;padding:8px 27px;border:1.5px solid var(--green);
+    border-radius:15px;font-family:"Barlow Condensed",sans-serif;
+    font-size:31px;font-weight:600;white-space:nowrap;
+  }
+  .site-links{
+    grid-column:2;grid-row:2;align-self:start;justify-content:space-between;
+    align-items:center;gap:clamp(18px,2vw,38px);padding:8px 0 0;margin:0;
+    overflow:visible;
+  }
+  .site-links a{
+    padding:0 5px 13px;font-family:"Barlow Condensed",sans-serif;
+    font-size:30px;font-weight:600;white-space:nowrap;
+  }
+  .site-links a.active:after{height:6px;bottom:0}
+  .season-picker{
+    grid-column:3;grid-row:2;align-self:start;justify-self:end;
+    margin:8px 0 0;display:flex;align-items:center;
+  }
+  .season-picker select{
+    width:148px;min-height:56px;padding:8px 35px 8px 18px;
+    border:1.5px solid var(--green);border-radius:13px;
+    font-family:"Barlow Condensed",sans-serif;font-size:29px;font-weight:600;
+  }
+}
+/* Keep the competition selector and primary navigation visually distinct on smaller screens. */
+@media(max-width:1180px){
+  .topbar .competition-switch{
+    padding:0;border:0;background:transparent;border-radius:0;
+  }
+}
