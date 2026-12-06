@@ -37,3 +37,11 @@
 /* Force historic award names back to the original left alignment. */
 #award-history-list .history-award-card .award-player{padding-left:0!important;margin-left:0!important;transform:none!important}
 
+
+/* Player details: separate season position from discipline-wide ranks and eligibility */
+.player-season-overview{grid-template-columns:repeat(2,minmax(0,1fr))}
+.player-season-overview .scorecard-metric-label{line-height:1.4}
+.player-eligibility{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 15px;background:var(--panel);border:1px solid var(--line)}
+.player-eligibility-label{color:var(--muted);font-size:9px;font-weight:750;letter-spacing:.13em}
+.player-eligibility strong{font-size:12px;color:var(--green2);text-align:right}
+@media(max-width:520px){.player-eligibility{align-items:flex-start;flex-direction:column;gap:4px}.player-eligibility strong{text-align:left}}
