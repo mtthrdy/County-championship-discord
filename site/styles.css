@@ -1427,3 +1427,35 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
 .deck-small{font-size:9px;color:var(--muted);margin:11px 0 0}
 @media(max-width:850px){.deck-check-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.deck-check-grid{grid-template-columns:1fr}.deck-card{padding:15px}.deck-card-header{min-height:0}.deck-metric strong{font-size:16px}}
+
+
+/* Global upcoming-fixtures ticker. Each fixture retains its own competition identity. */
+.fixture-ticker{width:calc(100% - 64px);max-width:1600px;margin:12px auto 0;background:var(--panel,#fff);border:1px solid var(--line,#d9ddd3);border-radius:9px;overflow:hidden}
+.fixture-ticker-heading{min-height:34px;padding:5px 12px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f1f2ec;border-bottom:1px solid var(--line,#d9ddd3)}
+.fixture-ticker-title{display:flex;align-items:center;gap:8px;min-width:0;font-family:"Barlow Condensed",sans-serif;font-size:13px;letter-spacing:.07em;color:var(--green,#173f32)}
+.fixture-ticker-title strong{font-weight:800}
+.fixture-ticker-title span:last-child{font-weight:700}
+.fixture-live-dot{width:7px;height:7px;border-radius:50%;background:#b68b3c;flex:none}
+.fixture-ticker-controls{display:flex;align-items:center;gap:10px;flex:none}
+.fixture-ticker-controls button{border:0;background:transparent;color:var(--green,#173f32);font-family:"Barlow Condensed",sans-serif;font-size:10px;font-weight:700;letter-spacing:.04em;cursor:pointer;padding:3px}
+.fixture-ticker-controls button:disabled{opacity:.3;cursor:default}
+.fixture-page-count{font-family:"IBM Plex Mono",monospace;font-size:9px;color:var(--muted,#6c746b);font-variant-numeric:tabular-nums}
+.fixture-ticker-window{overflow:hidden}
+.fixture-ticker-track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));min-height:120px}
+.fixture-card{position:relative;display:flex;flex-direction:column;gap:4px;min-width:0;padding:10px 11px 9px;border-right:1px solid var(--line,#d9ddd3);border-top:3px solid var(--fixture-colour,#173f32)}
+.fixture-card:last-child{border-right:0}
+.fixture-card--county-championship{--fixture-colour:#245b43}
+.fixture-card--t20-blast{--fixture-colour:#b93632}
+.fixture-card--one-day-cup{--fixture-colour:#356b9a}
+.fixture-card-competition{font-family:"Barlow Condensed",sans-serif;font-size:8px;font-weight:800;letter-spacing:.09em;color:var(--fixture-colour);line-height:1.1}
+.fixture-card-date{font-family:"IBM Plex Mono",monospace;font-size:9px;color:var(--muted,#6c746b);white-space:nowrap}
+.fixture-card-teams{display:flex;flex-direction:column;gap:1px;font-family:"Barlow Condensed",sans-serif;font-size:14px;font-weight:700;line-height:1.02;color:var(--ink,#202820);min-height:29px}
+.fixture-card-vs{font-family:"IBM Plex Mono",monospace;font-size:8px;font-weight:500;color:var(--muted,#6c746b)}
+.fixture-card-venue{font-size:9px;color:var(--muted,#6c746b);line-height:1.25;min-height:22px;margin:0}
+.fixture-card-watch{margin-top:auto;padding-top:5px;border-top:1px solid var(--line,#d9ddd3)}
+.fixture-watch-label{display:block;font-family:"Barlow Condensed",sans-serif;font-size:8px;font-weight:800;letter-spacing:.08em;color:var(--fixture-colour)}
+.fixture-watch-players{display:flex;flex-direction:column;gap:2px;margin-top:3px}
+.fixture-watch-player{font-size:9px;line-height:1.2;color:var(--ink,#202820);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fixture-ticker-loading,.fixture-ticker-empty{grid-column:1/-1;margin:0;padding:18px 14px;color:var(--muted,#6c746b);font-size:11px}
+@media(max-width:1100px){.fixture-ticker{width:calc(100% - 40px)}.fixture-ticker-track{grid-template-columns:repeat(3,minmax(0,1fr))}.fixture-card:nth-child(3){border-right:0}.fixture-card:nth-child(n+4){display:none}}
+@media(max-width:650px){.fixture-ticker{width:calc(100% - 24px);margin-top:8px}.fixture-ticker-heading{padding:5px 8px}.fixture-ticker-title{font-size:11px;gap:6px}.fixture-ticker-controls{gap:5px}.fixture-ticker-controls button{font-size:9px}.fixture-ticker-controls button span{display:none}.fixture-ticker-track{grid-template-columns:repeat(2,minmax(0,1fr))}.fixture-card{padding:9px 8px}.fixture-card:nth-child(2){border-right:0}.fixture-card:nth-child(n+3){display:none}}
