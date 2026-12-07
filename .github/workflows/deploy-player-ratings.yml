@@ -7,6 +7,7 @@ on:
     paths:
       - 'site/**'
       - 'data/player-of-the-week/awards.csv'
+      - 'data/player-of-the-week/ratings.csv'
       - '.github/workflows/deploy-player-ratings.yml'
   workflow_dispatch:
 
@@ -53,6 +54,9 @@ jobs:
               raise SystemExit("Missing weekly innings scorecards: " + "; ".join(missing))
           print(f"Validated {len(expected)} weekly award scorecards.")
           PY
+
+      - name: Include weekly ratings for divisional awards
+        run: cp data/player-of-the-week/ratings.csv site/data/weekly-ratings.csv
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
