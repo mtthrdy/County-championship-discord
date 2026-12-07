@@ -146,6 +146,11 @@ def write_csv(path, rows, columns):
 def build(competition, data_dir, register_dir, output_dir):
     config = CONFIG[competition]
     matches, source_issues = load_valid_matches(data_dir, competition)
+    if len(matches) != config["expected_ball_matches"]:
+        source_issues.append(
+            f"Expected {config['expected_ball_matches']} playable 2025 matches; "
+            f"found {len(matches)} valid Cricsheet match files."
+        )
     rounds = make_rounds(matches, config["period_label"])
     names = rating_engine.load_player_names(
         register_dir / "people.csv", register_dir / "names.csv"
