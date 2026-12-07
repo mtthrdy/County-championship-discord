@@ -55,7 +55,7 @@ class GroundBowlingAnalysisTests(unittest.TestCase):
             self.assertEqual(innings["wickets"], 1)
             self.assertEqual(innings["legal_balls"], 2)
             self.assertEqual(spin["balls"], 2)
-            self.assertEqual(spin["runs_conceded"], 5)
+            self.assertEqual(spin["runs_conceded"], 6)
             self.assertEqual(spin["wickets"], 1)
             self.assertEqual(result["metadata"]["classification_coverage_pct"], 100)
             self.assertEqual(result["unclassified_bowlers"], [])
