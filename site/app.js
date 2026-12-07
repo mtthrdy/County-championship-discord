@@ -1,7 +1,7 @@
 const COMPETITIONS = {
-  "county-championship": { name: "County Championship", short: "COUNTY CHAMPIONSHIP", root: season => `data/${season}`, awards: "data/awards.csv", details: "data/gameweek-details.json", source: "Cricsheet County Championship ball-by-ball data" },
-  "t20-blast": { name: "T20 Blast", short: "T20 BLAST", root: season => `data/t20-blast/${season}`, awards: "data/t20-blast/awards.csv", details: "data/t20-blast/gameweek-details.json", source: "Cricsheet T20 Blast ball-by-ball data" },
-  "one-day-cup": { name: "One Day Cup", short: "ONE DAY CUP", root: season => `data/one-day-cup/${season}`, awards: "data/one-day-cup/awards.csv", details: "data/one-day-cup/gameweek-details.json", source: "Cricsheet One Day Cup ball-by-ball data" }
+  "county-championship": { name: "County Championship", short: "COUNTY CHAMPIONSHIP", root: season => `data/${season}`, awards: season => season === "2025" ? "data/2025/awards.csv" : "data/awards.csv", details: season => season === "2025" ? "data/2025/gameweek-details.json" : "data/gameweek-details.json", source: "Cricsheet County Championship ball-by-ball data" },
+  "t20-blast": { name: "T20 Blast", short: "T20 BLAST", root: season => `data/t20-blast/${season}`, awards: season => season === "2025" ? `data/t20-blast/${season}/awards.csv` : "data/t20-blast/awards.csv", details: season => season === "2025" ? `data/t20-blast/${season}/gameweek-details.json` : "data/t20-blast/gameweek-details.json", source: "Cricsheet T20 Blast ball-by-ball data" },
+  "one-day-cup": { name: "One Day Cup", short: "ONE DAY CUP", root: season => `data/one-day-cup/${season}`, awards: season => season === "2025" ? `data/one-day-cup/${season}/awards.csv` : "data/one-day-cup/awards.csv", details: season => season === "2025" ? `data/one-day-cup/${season}/gameweek-details.json` : "data/one-day-cup/gameweek-details.json", source: "Cricsheet One Day Cup ball-by-ball data" }
 };
 const requestedCompetition = new URLSearchParams(window.location.search).get("competition");
 let competitionKey = COMPETITIONS[requestedCompetition] ? requestedCompetition : "county-championship";
@@ -620,7 +620,7 @@ async function loadSeason() {
   try {
     const [seasonJson, playersJson, awardsCsv, detailsJson, achievementsJson] = await Promise.all([
       getJson(`${root}/season.json`), getJson(`${root}/players.json`),
-      getText(competition.awards), getJson(competition.details),
+      getText(typeof competition.awards === "function" ? competition.awards(season) : competition.awards), getJson(typeof competition.details === "function" ? competition.details(season) : competition.details),
       getJson(`${root}/achievements.json`).catch(() => [])
     ]);
     awards = parseCsv(awardsCsv);
