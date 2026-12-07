@@ -18,6 +18,7 @@ let achievementIndex = new Map();
 let showIneligible = false;
 let leaderboardView = "overall";
 let divisionFilter = "all";
+let groundSummary = null;
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -729,6 +730,75 @@ function renderSearch(query) {
   }
   if (matches.length === 20) container.append(el("p", "muted", "Showing the first 20 matches. Refine your search to narrow the results."));
 }
+
+const GROUND_HOME_COUNTIES = {
+  "College Ground, Cheltenham": "Gloucestershire",
+  "County Ground, Bristol": "Gloucestershire",
+  "County Ground, Northampton": "Northamptonshire",
+  "Edgbaston": "Warwickshire",
+  "Grace Road, Leicester": "Leicestershire",
+  "Headingley": "Yorkshire",
+  "Lord's": "Middlesex",
+  "Merchant Taylors' School Ground, Northwood": "Middlesex",
+  "New Road, Worcester": "Worcestershire",
+  "North Marine Road Ground, Scarborough": "Yorkshire",
+  "Old Trafford": "Lancashire",
+  "Queen's Park, Chesterfield": "Derbyshire",
+  "Riverside Ground, Chester-le-Street": "Durham",
+  "Sophia Gardens, Cardiff": "Glamorgan",
+  "St Lawrence Ground, Canterbury": "Kent",
+  "Stanley Park, Blackpool": "Lancashire",
+  "The County Ground, Beckenham": "Kent",
+  "The County Ground, Chelmsford": "Essex",
+  "The County Ground, Derby": "Derbyshire",
+  "The County Ground, Hove": "Sussex",
+  "The County Ground, Taunton": "Somerset",
+  "The Oval": "Surrey",
+  "The Rose Bowl, Southampton": "Hampshire",
+  "Trafalgar Road Ground, Southport": "Lancashire",
+  "Trent Bridge": "Nottinghamshire",
+  "York Cricket Club": "Yorkshire"
+};
+function renderDeckCheck(data, season) {
+  const section = document.querySelector("#deck-check");
+  const grid = document.querySelector("#deck-check-grid");
+  const meta = document.querySelector("#deck-check-meta");
+  if (!section || !grid) return;
+  const enabled = competitionKey === "county-championship";
+  section.hidden = !enabled;
+  if (!enabled) return;
+  grid.replaceChildren();
+  if (!data || !Array.isArray(data.grounds) || !data.grounds.length) {
+    meta.textContent = season + " · data unavailable";
+    grid.append(el("p", "muted", "Ground analysis is not available for this season yet."));
+    return;
+  }
+  meta.textContent = season + " · " + data.grounds.length + " grounds";
+  const grounds = [...data.grounds].sort((a, b) => a.venue.localeCompare(b.venue));
+  for (const ground of grounds) {
+    const card = el("article", "deck-card");
+    const header = el("div", "deck-card-header");
+    const identity = el("div", "deck-card-identity");
+    identity.append(el("h3", "", ground.venue), el("p", "deck-county", GROUND_HOME_COUNTIES[ground.venue] || "County not confirmed"));
+    header.append(identity, el("span", "deck-sample", `${ground.matches} ${ground.matches === 1 ? "match" : "matches"} · ${ground.innings} innings`));
+    card.append(header);
+    const metrics = el("div", "deck-metrics");
+    const values = [
+      ["AVG. INNINGS", format(ground.average_innings_score, 1)],
+      ["RUN RATE", format(ground.average_run_rate, 2)],
+      ["WICKETS / INN.", format(ground.average_wickets_per_innings, 1)]
+    ];
+    for (const [label, value] of values) {
+      const metric = el("div", "deck-metric");
+      metric.append(el("span", "", label), el("strong", "", value));
+      metrics.append(metric);
+    }
+    card.append(metrics);
+    if (Number(ground.matches) < 5) card.append(el("p", "deck-small-sample", "Smaller sample · interpret with care"));
+    grid.append(card);
+  }
+}
+
 async function loadSeason() {
   const season = document.querySelector("#season-select").value;
   const root = competition.root(season);
@@ -742,9 +812,14 @@ async function loadSeason() {
       getJson(`${root}/achievements.json`).catch(() => []),
       competitionKey === "county-championship" && season === "2026"
         ? getText("data/weekly-ratings.csv").catch(() => "")
-        : getText(`${root}/ratings.csv`).catch(() => "")
+        : getText(`${root}/ratings.csv`).catch(() => ""),
+      competitionKey === "county-championship"
+        ? getJson(`data/analysis/county-championship/${season}/ground-summary.json`).catch(() => null)
+        : Promise.resolve(null)
     ]);
     awards = parseCsv(awardsCsv);
+    groundSummary = groundJson || null;
+    renderDeckCheck(groundSummary, season);
     weeklyRatings = parseCsv(weeklyRatingsCsv);
     gameweekDetails = detailsJson || {};
     seasonData = seasonJson;
@@ -781,6 +856,8 @@ async function loadSeason() {
     renderSearch(document.querySelector("#player-query").value);
   } catch (error) {
     seasonData = null;
+    groundSummary = null;
+    renderDeckCheck(null, season);
     playerIndex = [];
     weeklyRatings = [];
     achievementIndex = new Map();
