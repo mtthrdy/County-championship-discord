@@ -684,6 +684,9 @@ async function loadSeason() {
     const playerDivisions = new Map(
       playerIndex.map(player => [`${player.player_id}|${player.team}`, player.division])
     );
+    for (const row of weeklyRatings) {
+      row.division = playerDivisions.get(`${row.player_id}|${row.team}`) || null;
+    }
     for (const row of [...(seasonData.overall || []), ...(seasonData.overall_all || [])]) {
       row.division = playerDivisions.get(`${row.player_id}|${row.team}`) || null;
     }
