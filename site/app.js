@@ -509,16 +509,22 @@ function playerFormCell(row) {
   const scores = [...scoresByWeek.entries()].sort((a, b) => a[0] - b[0]).slice(-5);
   const cell = el("td", "form-cell");
   if (!scores.length) { cell.append(el("span", "form-empty", "—")); return cell; }
-  const strip = el("div", "form-strip");
+  const strip = el("div", "form-strip" + (scores.length < 5 ? " form-strip--short" : ""));
   strip.setAttribute("aria-label", "Last five weekly player ratings, oldest to newest. Select a score to view the match scorecard.");
   for (const [week, rating] of scores) {
     const score = Number(rating.rating);
     const marker = el("button", "form-score", format(score));
     marker.type = "button";
     const intensity = Math.max(0, Math.min(100, score)) / 100;
-    const lightness = 94 - intensity * 57;
-    marker.style.backgroundColor = "hsl(112 27% " + lightness + "%)";
-    marker.style.color = intensity >= 0.58 ? "#ffffff" : "#243a2b";
+    const lightness = 95 - intensity * 57;
+    const palette = competitionKey === "t20-blast"
+      ? { hue: 342, saturation: 78, text: "#ffffff" }
+      : competitionKey === "one-day-cup"
+        ? { hue: 210, saturation: 70, text: "#ffffff" }
+        : { hue: 112, saturation: 27, text: "#243a2b" };
+    marker.style.backgroundColor = "hsl(" + palette.hue + " " + palette.saturation + "% " + lightness + "%)";
+    marker.style.color = intensity >= 0.58 && competitionKey !== "county-championship" ? "#ffffff"
+      : competitionKey === "county-championship" && intensity >= 0.58 ? "#ffffff" : palette.text;
     const stageLabel = rating.stage_label || (competitionKey === "county-championship" ? "Gameweek " + week : "Match period " + week);
     marker.title = "View " + row.player + "'s " + stageLabel + " scorecard · " + format(score);
     marker.setAttribute("aria-label", marker.title);
