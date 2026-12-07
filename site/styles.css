@@ -1349,3 +1349,5 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
  .award-card--division{min-height:205px}
  .award-card--division .award-player{padding-right:100px}
 }
+
+.award-grid--standard{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(220px,auto)}
