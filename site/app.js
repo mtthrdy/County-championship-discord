@@ -3,7 +3,10 @@ const COMPETITIONS = {
   "t20-blast": { name: "T20 Blast", short: "T20 BLAST", root: season => `data/t20-blast/${season}`, awards: season => season === "2025" ? `data/t20-blast/${season}/awards.csv` : "data/t20-blast/awards.csv", details: season => season === "2025" ? `data/t20-blast/${season}/gameweek-details.json` : "data/t20-blast/gameweek-details.json", source: "Cricsheet T20 Blast ball-by-ball data" },
   "one-day-cup": { name: "One Day Cup", short: "ONE DAY CUP", root: season => `data/one-day-cup/${season}`, awards: season => season === "2025" ? `data/one-day-cup/${season}/awards.csv` : "data/one-day-cup/awards.csv", details: season => season === "2025" ? `data/one-day-cup/${season}/gameweek-details.json` : "data/one-day-cup/gameweek-details.json", source: "Cricsheet One Day Cup ball-by-ball data" }
 };
-const requestedCompetition = new URLSearchParams(window.location.search).get("competition");
+const pageParams = new URLSearchParams(window.location.search);
+const requestedCompetition = pageParams.get("competition");
+const requestedSeason = pageParams.get("season");
+const VALID_SEASONS = new Set(["2025", "2026", "2027"]);
 let competitionKey = COMPETITIONS[requestedCompetition] ? requestedCompetition : "county-championship";
 let competition = COMPETITIONS[competitionKey];
 let seasonData = null;
@@ -668,7 +671,25 @@ async function loadSeason() {
     console.error(error);
   }
 }
+function syncCompetitionLinks() {
+  const season = document.querySelector("#season-select").value;
+  document.querySelectorAll("[data-competition]").forEach(link => {
+    const params = new URLSearchParams({ competition: link.dataset.competition, season });
+    link.href = "?" + params.toString();
+  });
+}
+function syncSeasonInUrl() {
+  const params = new URLSearchParams(window.location.search);
+  params.set("season", document.querySelector("#season-select").value);
+  if (competitionKey !== "county-championship") params.set("competition", competitionKey);
+  else params.delete("competition");
+  const query = params.toString();
+  window.history.replaceState({}, "", window.location.pathname + (query ? "?" + query : "") + window.location.hash);
+  syncCompetitionLinks();
+}
 async function init() {
+  const seasonSelect = document.querySelector("#season-select");
+  seasonSelect.value = VALID_SEASONS.has(requestedSeason) ? requestedSeason : "2026";
   document.body.dataset.competition = competitionKey;
   document.title = "Go Well | " + competition.name;
   const brandTitle = document.querySelector("#brand-title");
@@ -684,6 +705,7 @@ async function init() {
     link.classList.toggle("active", selected);
     link.setAttribute("aria-current", selected ? "page" : "false");
   });
+  syncCompetitionLinks();
   const playerDialog = document.querySelector("#player-dialog");
   document.querySelector("#player-close").addEventListener("click", () => playerDialog.close());
   playerDialog.addEventListener("click", event => {
@@ -696,6 +718,7 @@ async function init() {
   });
   await loadSeason();
   document.querySelector("#season-select").addEventListener("change", () => {
+    syncSeasonInUrl();
     showIneligible = false;
     const toggle = document.querySelector("#toggle-ineligible");
     if (toggle) { toggle.textContent = "Show players below 75%"; toggle.setAttribute("aria-pressed", "false"); }
