@@ -503,21 +503,34 @@ function playerFormCell(row) {
     const week = Number(rating.gameweek);
     const score = Number(rating.rating);
     if (!Number.isFinite(week) || !Number.isFinite(score)) continue;
-    scoresByWeek.set(week, Math.max(scoresByWeek.get(week) ?? -Infinity, score));
+    const previous = scoresByWeek.get(week);
+    if (!previous || score > Number(previous.rating)) scoresByWeek.set(week, rating);
   }
   const scores = [...scoresByWeek.entries()].sort((a, b) => a[0] - b[0]).slice(-5);
   const cell = el("td", "form-cell");
   if (!scores.length) { cell.append(el("span", "form-empty", "—")); return cell; }
   const strip = el("div", "form-strip");
-  strip.setAttribute("aria-label", "Last five weekly player ratings, oldest to newest");
-  for (const [week, score] of scores) {
-    const marker = el("span", "form-score", format(score));
+  strip.setAttribute("aria-label", "Last five weekly player ratings, oldest to newest. Select a score to view the match scorecard.");
+  for (const [week, rating] of scores) {
+    const score = Number(rating.rating);
+    const marker = el("button", "form-score", format(score));
+    marker.type = "button";
     const intensity = Math.max(0, Math.min(100, score)) / 100;
     const lightness = 94 - intensity * 57;
     marker.style.backgroundColor = "hsl(112 27% " + lightness + "%)";
     marker.style.color = intensity >= 0.58 ? "#ffffff" : "#243a2b";
-    marker.title = "Gameweek " + week + ": " + format(score);
+    marker.title = "View " + row.player + "'s Gameweek " + week + " scorecard · " + format(score);
     marker.setAttribute("aria-label", marker.title);
+    marker.addEventListener("click", () => {
+      const award = {
+        ...rating,
+        season: Number(rating.season),
+        gameweek: week,
+        status: "Awarded",
+        stage_label: "Gameweek " + week
+      };
+      openAwardDetails(award, rating.role);
+    });
     strip.append(marker);
   }
   cell.append(strip);
