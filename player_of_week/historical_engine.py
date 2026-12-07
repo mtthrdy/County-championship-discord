@@ -23,15 +23,14 @@ CONFIG = {
         "period_label": "Gameweek",
         "divisions": {
             "Essex": "Division One", "Hampshire": "Division One",
-            "Kent": "Division One", "Lancashire": "Division One",
             "Nottinghamshire": "Division One", "Somerset": "Division One",
             "Surrey": "Division One", "Sussex": "Division One",
-            "Warwickshire": "Division One",
-            "Derbyshire": "Division Two", "Durham": "Division Two",
-            "Glamorgan": "Division Two", "Gloucestershire": "Division Two",
-            "Leicestershire": "Division Two", "Middlesex": "Division Two",
-            "Northamptonshire": "Division Two", "Worcestershire": "Division Two",
-            "Yorkshire": "Division Two",
+            "Warwickshire": "Division One", "Durham": "Division One",
+            "Worcestershire": "Division One", "Yorkshire": "Division One",
+            "Derbyshire": "Division Two", "Glamorgan": "Division Two",
+            "Gloucestershire": "Division Two", "Kent": "Division Two",
+            "Lancashire": "Division Two", "Leicestershire": "Division Two",
+            "Middlesex": "Division Two", "Northamptonshire": "Division Two",
         },
     },
     "t20-blast": {
@@ -83,9 +82,9 @@ def load_valid_matches(data_dir, competition):
         if len(teams) != 2 or not info.get("outcome"):
             issues.append(f"{path.stem} ({day}): missing teams or final outcome")
             continue
-        if len(innings) < 2 or innings_teams != teams:
-            issues.append(f"{path.stem} ({day}): innings do not cover both teams")
-            continue
+        # Some completed matches have only one recorded innings (for example,
+        # a result reached before the second innings began). Keep the recorded
+        # delivery data when an official outcome exists; do not invent an innings.
         if not innings or not has_deliveries:
             issues.append(f"{path.stem} ({day}): missing delivery data")
             continue
