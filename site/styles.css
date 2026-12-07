@@ -1238,3 +1238,84 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
     font-size:clamp(8px,2vw,10px)!important
   }
 }
+
+
+/* Desktop header refinement: full-width competition row and consistent 16px navigation type. */
+@media (min-width:1101px){
+  .topbar{
+    display:grid;
+    grid-template-columns:minmax(330px,34%) minmax(0,1fr);
+    grid-template-rows:minmax(0,1fr);
+    align-items:stretch;
+    column-gap:clamp(22px,2.5vw,38px);
+    padding:14px clamp(24px,3vw,48px);
+    min-height:132px
+  }
+  .topbar>.brand{
+    grid-column:1;grid-row:1;
+    display:flex;flex-direction:row;align-items:center;
+    justify-content:flex-start;gap:16px;min-width:0;
+    margin:0;padding:0 22px 0 0;
+    border:0;border-right:1px solid #9B9E91
+  }
+  .topbar>.brand .brand-mark{
+    display:block;flex:0 1 172px;width:172px;max-width:58%;
+    height:auto;min-width:0;padding:0;border:0;border-radius:0;
+    background:transparent;box-shadow:none;transform:none
+  }
+  .topbar>.brand .brand-descriptor{
+    display:block;flex:0 0 8ch;width:8ch;max-width:8ch;
+    font-family:"Barlow Condensed",Arial,sans-serif;
+    font-size:16px;line-height:1.25;letter-spacing:.12em;font-weight:700
+  }
+  .topbar>.header-controls{
+    grid-column:2;grid-row:1;min-width:0;min-height:0;
+    display:grid;grid-template-columns:minmax(0,1fr);
+    grid-template-rows:1fr 1fr;align-items:stretch;gap:9px
+  }
+  .topbar>.header-controls>.competition-switch{
+    grid-column:1;grid-row:1;align-self:stretch;justify-self:stretch;
+    width:100%;min-width:0;margin:0;padding:0;
+    display:flex;flex-flow:row nowrap;align-items:stretch;
+    justify-content:stretch;gap:8px;overflow:visible;
+    background:transparent;border:0;border-radius:0
+  }
+  .topbar>.header-controls>.competition-switch a{
+    display:flex;flex:1 1 0;min-width:0;min-height:0;
+    align-items:center;justify-content:center;
+    padding:7px 12px;border:1px solid var(--green);border-radius:8px;
+    font-family:"Barlow Condensed",sans-serif;font-size:16px;
+    font-weight:600;line-height:1.05;white-space:nowrap;text-align:center
+  }
+  .topbar .header-lower{
+    grid-column:1;grid-row:2;display:flex;flex-flow:row nowrap;
+    align-items:center;gap:clamp(14px,1.8vw,24px);min-width:0
+  }
+  .topbar .header-lower>.site-links{
+    flex:1 1 auto;width:auto;min-width:0;
+    display:flex;flex-flow:row nowrap;align-items:center;
+    justify-content:space-between;gap:clamp(12px,1.4vw,20px);
+    margin:0;padding:0;overflow:visible;
+    background:transparent;border:0;border-radius:0
+  }
+  .topbar .header-lower>.site-links a{
+    flex:0 1 auto;min-width:0;position:relative;
+    padding:5px 0 8px;color:var(--green);
+    font-family:"Barlow Condensed",sans-serif;font-size:16px;
+    font-weight:600;line-height:1.05;letter-spacing:0;white-space:nowrap
+  }
+  .topbar .header-lower>.site-links a.active:after{
+    content:"";position:absolute;left:0;right:0;bottom:2px;
+    height:3px;background:var(--amber)
+  }
+  .topbar .header-lower>.season-picker{
+    flex:0 0 auto;display:flex;align-items:center;
+    margin:0;padding:0;font-size:0;letter-spacing:0
+  }
+  .topbar .header-lower>.season-picker select{
+    width:82px;min-width:82px;min-height:34px;
+    padding:5px 20px 5px 9px;border:1px solid var(--green);
+    border-radius:7px;font-family:"Barlow Condensed",sans-serif;
+    font-size:16px;font-weight:600;line-height:1
+  }
+}
