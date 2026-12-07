@@ -389,6 +389,7 @@ function renderAwardHistory(rows) {
     tile.setAttribute("aria-label", overall
       ? `View ${overall.player}, ${overall.team}, Player of the Week score ${format(overall.rating)}`
       : "View awards for " + stageLabel);
+    tile.append(el("span", "history-week-reference", stageLabel));
     const summary = el("span", "history-week-summary");
     summary.append(el("strong", "history-week-player", overall?.player || "No overall award recorded"));
     summary.append(el("span", "history-week-county", overall?.team || "—"));
