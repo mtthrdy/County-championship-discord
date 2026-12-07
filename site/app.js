@@ -519,7 +519,8 @@ function playerFormCell(row) {
     const lightness = 94 - intensity * 57;
     marker.style.backgroundColor = "hsl(112 27% " + lightness + "%)";
     marker.style.color = intensity >= 0.58 ? "#ffffff" : "#243a2b";
-    marker.title = "View " + row.player + "'s Gameweek " + week + " scorecard · " + format(score);
+    const stageLabel = rating.stage_label || (competitionKey === "county-championship" ? "Gameweek " + week : "Match period " + week);
+    marker.title = "View " + row.player + "'s " + stageLabel + " scorecard · " + format(score);
     marker.setAttribute("aria-label", marker.title);
     marker.addEventListener("click", () => {
       const award = {
@@ -527,7 +528,7 @@ function playerFormCell(row) {
         season: Number(rating.season),
         gameweek: week,
         status: "Awarded",
-        stage_label: "Gameweek " + week
+        stage_label: stageLabel
       };
       openAwardDetails(award, rating.role);
     });
@@ -733,7 +734,9 @@ async function loadSeason() {
       getJson(`${root}/season.json`), getJson(`${root}/players.json`),
       getText(typeof competition.awards === "function" ? competition.awards(season) : competition.awards), getJson(typeof competition.details === "function" ? competition.details(season) : competition.details),
       getJson(`${root}/achievements.json`).catch(() => []),
-      competitionKey === "county-championship" && season === "2026" ? getText("data/weekly-ratings.csv").catch(() => "") : Promise.resolve("")
+      competitionKey === "county-championship" && season === "2026"
+        ? getText("data/weekly-ratings.csv").catch(() => "")
+        : getText(`${root}/ratings.csv`).catch(() => "")
     ]);
     awards = parseCsv(awardsCsv);
     weeklyRatings = parseCsv(weeklyRatingsCsv);
