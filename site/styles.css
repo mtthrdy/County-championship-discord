@@ -1157,3 +1157,45 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
     border-radius:0 6px 6px 0!important
   }
 }
+
+
+/* Lower navigation row: five equal-width controls spanning the complete right-hand column. */
+@media(max-width:520px){
+  .topbar .header-lower{
+    grid-column:2!important;grid-row:2!important;
+    display:grid!important;
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    align-items:stretch!important;justify-items:stretch!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    gap:0!important;margin:0!important;padding:0!important
+  }
+  .topbar .header-lower nav.site-links{
+    display:contents!important
+  }
+  .topbar .header-lower nav.site-links a{
+    display:flex!important;box-sizing:border-box!important;
+    width:100%!important;min-width:0!important;max-width:none!important;
+    min-height:29px!important;align-items:center!important;justify-content:center!important;
+    margin:0!important;padding:3px 1px 6px!important;
+    text-align:center!important;white-space:nowrap!important;
+    font-size:clamp(7px,2vw,10px)!important;letter-spacing:-.055em!important
+  }
+  .topbar .header-lower nav.site-links a.active:after{
+    left:8%!important;right:8%!important;bottom:2px!important;height:2px!important
+  }
+  .topbar .header-lower>.season-picker{
+    grid-column:auto!important;grid-row:auto!important;
+    display:flex!important;box-sizing:border-box!important;
+    width:100%!important;min-width:0!important;max-width:none!important;
+    flex:initial!important;justify-self:stretch!important;align-self:stretch!important;
+    align-items:center!important;justify-content:stretch!important;
+    margin:0!important;padding:0!important
+  }
+  .topbar .header-lower>.season-picker select{
+    box-sizing:border-box!important;display:block!important;
+    width:100%!important;min-width:0!important;max-width:none!important;
+    min-height:29px!important;height:29px!important;
+    padding:3px 12px 3px 3px!important;text-align:center!important;
+    font-size:clamp(8px,2vw,10px)!important
+  }
+}
