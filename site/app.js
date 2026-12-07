@@ -496,6 +496,33 @@ function seasonFigures(row) {
   }
   return parts.join(" · ") || "—";
 }
+function playerFormCell(row) {
+  const scoresByWeek = new Map();
+  for (const rating of weeklyRatings) {
+    if (rating.player_id !== row.player_id || rating.team !== row.team) continue;
+    const week = Number(rating.gameweek);
+    const score = Number(rating.rating);
+    if (!Number.isFinite(week) || !Number.isFinite(score)) continue;
+    scoresByWeek.set(week, Math.max(scoresByWeek.get(week) ?? -Infinity, score));
+  }
+  const scores = [...scoresByWeek.entries()].sort((a, b) => a[0] - b[0]).slice(-5);
+  const cell = el("td", "form-cell");
+  if (!scores.length) { cell.append(el("span", "form-empty", "—")); return cell; }
+  const strip = el("div", "form-strip");
+  strip.setAttribute("aria-label", "Last five weekly player ratings, oldest to newest");
+  for (const [week, score] of scores) {
+    const marker = el("span", "form-score", format(score));
+    const intensity = Math.max(0, Math.min(100, score)) / 100;
+    const lightness = 94 - intensity * 57;
+    marker.style.backgroundColor = "hsl(112 27% " + lightness + "%)";
+    marker.style.color = intensity >= 0.58 ? "#ffffff" : "#243a2b";
+    marker.title = "Gameweek " + week + ": " + format(score);
+    marker.setAttribute("aria-label", marker.title);
+    strip.append(marker);
+  }
+  cell.append(strip);
+  return cell;
+}
 function renderLeaderboard(data) {
   const body = document.querySelector("#leaderboard-body");
   body.replaceChildren();
@@ -513,7 +540,7 @@ function renderLeaderboard(data) {
   if (divisionFilter !== "all") rows = rows.filter(row => row.division === divisionFilter);
   if (!rows.length) {
     const tr = el("tr"), td = el("td", "empty-cell", "No qualifying players are available in this view.");
-    td.colSpan = 7; tr.append(td); body.append(tr);
+    td.colSpan = 8; tr.append(td); body.append(tr);
     const count = document.querySelector("#leaderboard-count");
     if (count) count.textContent = "No players match the selected view and eligibility settings.";
     return;
@@ -547,7 +574,8 @@ function renderLeaderboard(data) {
       el("td", "county", row.team),
       el("td", "type", !eligible ? `${row.player_type} · Below 75%` : row.player_type),
       el("td", "figures", figures),
-      el("td", "rating numeric", format(disciplineKey ? discipline.rating : row.rating))
+      el("td", "rating numeric", format(disciplineKey ? discipline.rating : row.rating)),
+      playerFormCell(row)
     ];
     cells.forEach(tr.appendChild.bind(tr));
     body.append(tr);
