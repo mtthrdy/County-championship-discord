@@ -222,18 +222,20 @@ function renderAwards(rows) {
   const seasonRows = rows.filter(row => Number(row.season) === season);
   const completed = seasonRows.filter(row => row.status === "Awarded");
   const isCounty = competitionKey === "county-championship";
-  document.getElementById("overall-award").hidden = !isCounty;
-  document.getElementById("div2-batter-award").hidden = !isCounty;
-  document.getElementById("div2-bowler-award").hidden = !isCounty;
-  document.querySelector("#batter-award .award-label").textContent = isCounty ? "DIVISION 1 BATTER OF THE WEEK" : "BATTER OF THE WEEK";
-  document.querySelector("#bowler-award .award-label").textContent = isCounty ? "DIVISION 1 BOWLER OF THE WEEK" : "BOWLER OF THE WEEK";
+  const showDivisionAwards = isCounty && weeklyRatings.length > 0;
+  document.querySelector(".award-grid").classList.toggle("award-grid--standard", !showDivisionAwards);
+  document.getElementById("overall-award").hidden = !showDivisionAwards;
+  document.getElementById("div2-batter-award").hidden = !showDivisionAwards;
+  document.getElementById("div2-bowler-award").hidden = !showDivisionAwards;
+  document.querySelector("#batter-award .award-label").textContent = showDivisionAwards ? "DIVISION 1 BATTER OF THE WEEK" : "BATTER OF THE WEEK";
+  document.querySelector("#bowler-award .award-label").textContent = showDivisionAwards ? "DIVISION 1 BOWLER OF THE WEEK" : "BOWLER OF THE WEEK";
 
   if (!completed.length) {
     document.querySelector("#gameweek-label").textContent = "No awards published yet";
-    if (isCounty) showAward("overall-award", null, "batter");
+    if (showDivisionAwards) showAward("overall-award", null, "batter");
     showAward("batter-award", null, "batter");
     showAward("bowler-award", null, "bowler");
-    if (isCounty) {
+    if (showDivisionAwards) {
       showAward("div2-batter-award", null, "batter", false);
       showAward("div2-bowler-award", null, "bowler", false);
     }
@@ -243,7 +245,7 @@ function renderAwards(rows) {
     document.querySelector("#gameweek-label").textContent = weekRows.find(row => row.stage_label)?.stage_label || (isCounty ? "Gameweek " + latestWeek : "Match period " + latestWeek);
     const batter = weekRows.find(row => row.award === "Batter of the Week");
     const bowler = weekRows.find(row => row.award === "Bowler of the Week");
-    if (isCounty) {
+    if (showDivisionAwards) {
       const overall = [batter, bowler].filter(row => row && row.player)
         .sort((a, b) => Number(b.rating) - Number(a.rating))[0] || null;
       const overallRole = overall?.award === "Bowler of the Week" ? "bowler" : "batter";
