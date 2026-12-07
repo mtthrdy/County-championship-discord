@@ -2,11 +2,16 @@ name: Build County Championship Ground and Bowling Analysis
 
 on:
   workflow_dispatch:
+  pull_request:
+    branches:
+      - main
   push:
     branches:
       - main
     paths:
       - 'player_of_week/ground_bowling_analysis.py'
+      - 'player_of_week/test_ground_bowling_analysis.py'
+      - 'data/ground-bowling-analysis/**'
       - 'data/bowling_styles.csv'
       - '.github/workflows/county-championship-analysis.yml'
 
