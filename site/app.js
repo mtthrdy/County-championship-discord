@@ -799,6 +799,140 @@ function renderDeckCheck(data, season) {
   }
 }
 
+
+const FIXTURE_RATING_SOURCES = {
+  "county-championship": ["data/2027/weekly-ratings.csv", "data/weekly-ratings.csv"],
+  "t20-blast": ["data/t20-blast/2027/ratings.csv", "data/t20-blast/2026/ratings.csv"],
+  "one-day-cup": ["data/one-day-cup/2027/ratings.csv", "data/one-day-cup/2026/ratings.csv"]
+};
+let fixtureRows = [];
+let fixtureRatingsByCompetition = {};
+
+function fixtureTeamKey(value) {
+  const raw = String(value || "").toLowerCase().trim();
+  const aliases = {
+    "bristol lions":"gloucestershire",
+    "derbyshire falcons":"derbyshire",
+    "durham":"durham",
+    "essex":"essex",
+    "glamorgan":"glamorgan",
+    "hampshire hawks":"hampshire",
+    "kent spitfires":"kent",
+    "lancashire lightning":"lancashire",
+    "leicestershire foxes":"leicestershire",
+    "middlesex":"middlesex",
+    "northamptonshire steelbacks":"northamptonshire",
+    "nottinghamshire outlaws":"nottinghamshire",
+    "somerset":"somerset",
+    "surrey":"surrey",
+    "sussex sharks":"sussex",
+    "warwickshire bears":"warwickshire",
+    "worcestershire rapids":"worcestershire",
+    "yorkshire":"yorkshire"
+  };
+  return aliases[raw] || raw.replace(/ (bears|sharks|outlaws|steelbacks|foxes|falcons|lightning|rapids|hawks|spitfires|lions)$/,"");
+}
+async function firstAvailableText(paths) {
+  for (const path of paths) {
+    try { return await getText(path); } catch (error) {}
+  }
+  return "";
+}
+function buildFixtureRatingIndex(rows) {
+  const latestWeekByTeam = new Map();
+  for (const row of rows) {
+    if (row.data_status && row.data_status !== "Complete") continue;
+    const team = fixtureTeamKey(row.team);
+    const week = Number(row.gameweek);
+    if (!team || !Number.isFinite(week) || !Number.isFinite(Number(row.rating))) continue;
+    latestWeekByTeam.set(team, Math.max(latestWeekByTeam.get(team) || 0, week));
+  }
+  const bestByTeam = new Map();
+  for (const row of rows) {
+    const team = fixtureTeamKey(row.team);
+    if (!team || Number(row.gameweek) !== latestWeekByTeam.get(team) || !Number.isFinite(Number(row.rating))) continue;
+    if (row.data_status && row.data_status !== "Complete") continue;
+    const current = bestByTeam.get(team);
+    if (!current || Number(row.rating) > Number(current.rating)) bestByTeam.set(team, row);
+  }
+  return bestByTeam;
+}
+function formatFixtureDate(value) {
+  const date = new Date(value + "T12:00:00");
+  return date.toLocaleDateString("en-GB", {weekday:"short", day:"numeric", month:"short"});
+}
+function fixtureCompetitionLabel(key) {
+  return key === "county-championship" ? "COUNTY CHAMPIONSHIP" : key === "t20-blast" ? "T20 BLAST" : "ONE DAY CUP";
+}
+function renderFixtureTicker() {
+  const track = document.querySelector("#fixture-ticker-track");
+  if (!track) return;
+  const today = new Date();
+  const upcoming = fixtureRows.filter(fixture => new Date(fixture.date + "T23:59:59") >= today)
+    .sort((a,b) => a.date.localeCompare(b.date) || a.competition.localeCompare(b.competition) || a.home.localeCompare(b.home));
+  const pageSize = 6;
+  const pageCount = Math.max(1, Math.ceil(upcoming.length / pageSize));
+  let page = 0;
+  const heading = document.querySelector("#fixture-ticker-competition");
+  const previous = document.querySelector("#fixtures-prev");
+  const next = document.querySelector("#fixtures-next");
+  const pageLabel = document.querySelector("#fixtures-page");
+  const renderPage = () => {
+    const visible = upcoming.slice(page * pageSize, (page + 1) * pageSize);
+    track.replaceChildren();
+    if (!visible.length) {
+      track.append(el("p","fixture-ticker-empty","The next season's fixtures will appear here once published."));
+      heading.textContent = "FIXTURES TO BE CONFIRMED";
+    } else {
+      heading.textContent = fixtureCompetitionLabel(visible[0].competition);
+      for (const fixture of visible) {
+        const card = el("article", "fixture-card fixture-card--" + fixture.competition);
+        const competitionName = el("span","fixture-card-competition",fixtureCompetitionLabel(fixture.competition));
+        const date = el("span","fixture-card-date",formatFixtureDate(fixture.date) + " · " + (fixture.time || "TIME TBC"));
+        const teams = el("div","fixture-card-teams");
+        teams.append(el("strong","",fixture.home),el("span","fixture-card-vs","v"),el("strong","",fixture.away));
+        const venue = el("p","fixture-card-venue",fixture.venue || "Ground TBC");
+        const watch = el("div","fixture-card-watch");
+        watch.append(el("span","fixture-watch-label","PLAYERS TO WATCH"));
+        const ratings = fixtureRatingsByCompetition[fixture.competition] || new Map();
+        const homePlayer = ratings.get(fixtureTeamKey(fixture.home));
+        const awayPlayer = ratings.get(fixtureTeamKey(fixture.away));
+        const watchRow = el("div","fixture-watch-players");
+        watchRow.append(
+          el("span","fixture-watch-player",homePlayer ? homePlayer.player + " · " + Number(homePlayer.rating).toFixed(1) : "No recent rating"),
+          el("span","fixture-watch-player",awayPlayer ? awayPlayer.player + " · " + Number(awayPlayer.rating).toFixed(1) : "No recent rating")
+        );
+        watch.append(watchRow);
+        card.append(competitionName,date,teams,venue,watch);
+        track.append(card);
+      }
+    }
+    previous.disabled = page === 0;
+    next.disabled = page >= pageCount - 1;
+    pageLabel.textContent = (page + 1) + " / " + pageCount;
+  };
+  previous.onclick = () => { if (page > 0) { page--; renderPage(); } };
+  next.onclick = () => { if (page < pageCount - 1) { page++; renderPage(); } };
+  renderPage();
+}
+async function initFixtureTicker() {
+  const track = document.querySelector("#fixture-ticker-track");
+  if (!track) return;
+  try {
+    const fixtureData = await getJson("data/fixtures-2027.json");
+    fixtureRows = Array.isArray(fixtureData.fixtures) ? fixtureData.fixtures : [];
+    const entries = await Promise.all(Object.entries(FIXTURE_RATING_SOURCES).map(async ([key,paths]) => {
+      const csv = await firstAvailableText(paths);
+      return [key, buildFixtureRatingIndex(parseCsv(csv))];
+    }));
+    fixtureRatingsByCompetition = Object.fromEntries(entries);
+    renderFixtureTicker();
+  } catch (error) {
+    track.replaceChildren(el("p","fixture-ticker-empty","Upcoming fixtures are temporarily unavailable."));
+    console.error("Fixture ticker:",error);
+  }
+}
+
 async function loadSeason() {
   const season = document.querySelector("#season-select").value;
   const root = competition.root(season);
@@ -906,6 +1040,7 @@ async function init() {
     link.setAttribute("aria-current", selected ? "page" : "false");
   });
   syncCompetitionLinks();
+  initFixtureTicker();
   const playerDialog = document.querySelector("#player-dialog");
   document.querySelector("#player-close").addEventListener("click", () => playerDialog.close());
   playerDialog.addEventListener("click", event => {
