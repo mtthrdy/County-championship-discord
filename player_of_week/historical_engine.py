@@ -117,6 +117,8 @@ def make_rounds(matches, period_label):
         buckets[monday].append(fixture)
 
     rounds = {}
+    fixtures_by_round = {}
+    labels = {}
     for number, (monday, fixtures) in enumerate(sorted(buckets.items()), start=1):
         label = f"{period_label} {number}"
         divisions = defaultdict(list)
@@ -124,15 +126,13 @@ def make_rounds(matches, period_label):
             fixture["stage_label"] = label
             teams = fixture["obj"]["info"]["teams"]
             divisions[fixture["division"]].append((teams[0], teams[1]))
-        # The exact validated fixtures are carried in slot 3. This avoids
-        # fuzzy team/date matching and preserves double-headers.
         divisions_list = [(name, pairs) for name, pairs in sorted(divisions.items())]
         start = min(item["date"] for item in fixtures)
         end = max(item["date"] for item in fixtures)
-        rounds[number] = (
-            start.isoformat(), end.isoformat(), divisions_list, fixtures, label
-        )
-    return rounds
+        rounds[number] = (start.isoformat(), end.isoformat(), divisions_list)
+        fixtures_by_round[number] = fixtures
+        labels[number] = label
+    return rounds, fixtures_by_round, labels
 
 
 def write_csv(path, rows, columns):
@@ -151,15 +151,15 @@ def build(competition, data_dir, register_dir, output_dir):
             f"Expected {config['expected_ball_matches']} playable 2025 matches; "
             f"found {len(matches)} valid Cricsheet match files."
         )
-    rounds = make_rounds(matches, config["period_label"])
+    rounds, fixtures_by_round, labels = make_rounds(matches, config["period_label"])
     names = rating_engine.load_player_names(
         register_dir / "people.csv", register_dir / "names.csv"
     )
 
     # Patch only the schedule/data loaders for this isolated historical build.
     # The underlying rating and statistical functions remain the production ones.
-    def direct_match_round(_number, round_data, _archive):
-        return round_data[3], []
+    def direct_match_round(number, _round_data, _archive):
+        return fixtures_by_round[number], []
 
     original = {
         "rating_match_round": rating_engine.match_round,
@@ -185,7 +185,7 @@ def build(competition, data_dir, register_dir, output_dir):
             if not result:
                 source_issues.extend(errors)
                 continue
-            stage_label = round_data[4]
+            stage_label = labels[number]
             data_status = "Provisional" if source_issues or errors else "Complete"
             for row in result["awards"]:
                 row["stage_label"] = stage_label
@@ -230,10 +230,10 @@ def build(competition, data_dir, register_dir, output_dir):
     season["gameweeks"] = [
         {
             "gameweek": number,
-            "scheduled": len(round_data[3]),
-            "complete": len(round_data[3]),
+            "scheduled": len(fixtures_by_round[number]),
+            "complete": len(fixtures_by_round[number]),
             "status": "Complete",
-            "label": round_data[4],
+            "label": labels[number],
         }
         for number, round_data in sorted(rounds.items())
     ]
