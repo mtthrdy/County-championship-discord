@@ -502,16 +502,26 @@ def build_week(number, round_data, archive, season, player_names=None):
                 "status": "No qualifying performance", "data_status": data_status,
             })
     innings_scorecards = collect_innings_scorecards(fixtures, player_names)
-    award_details = {}
+    award_details = {"players": {}}
+    # Store scorecards for every eligible player, including divisional winners.
+    for role, rows in (("batter", [r for r in batters if r["runs"] >= 50]),
+                       ("bowler", [r for r in bowlers if r["wickets"] >= 3])):
+        for row in rows:
+            innings = innings_scorecards.get((role, row["player_id"], row["team"]), [])
+            if innings:
+                key = f"{role}|{row['player_id']}|{row['team']}"
+                award_details["players"][key] = {
+                    "player": row["player"], "team": row["team"], "innings": innings
+                }
     for award, role in (("Batter of the Week", "batter"), ("Bowler of the Week", "bowler")):
         winner = next((row for row in (batters if role == "batter" else bowlers)
                        if row["player"] == next((a["player"] for a in awards if a["award"] == award), None)
                        and row["team"] == next((a["team"] for a in awards if a["award"] == award), None)), None)
         if winner:
-            award_details[role] = {
-                "player": winner["player"], "team": winner["team"],
-                "innings": innings_scorecards.get((role, winner["player_id"], winner["team"]), [])
-            }
+            award_details[role] = award_details["players"].get(
+                f"{role}|{winner['player_id']}|{winner['team']}",
+                {"player": winner["player"], "team": winner["team"], "innings": []}
+            )
     return {"fixtures": fixtures, "batters": batters, "bowlers": bowlers, "awards": awards,
             "award_details": award_details, "data_status": data_status,
             "incomplete_fixtures": errors}, []
