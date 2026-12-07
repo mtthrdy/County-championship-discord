@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Special+Elite&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=deck-check-1">
+  <link rel="stylesheet" href="styles.css?v=deck-check-2">
 </head>
 <body>
   <header class="topbar">
@@ -141,7 +141,20 @@
         <span class="section-note" id="deck-check-meta">Season ground averages</span>
       </div>
       <p class="deck-check-intro">A snapshot of how each County Championship ground played this season, based on completed innings in the Cricsheet ball-by-ball data.</p>
-      <div id="deck-check-grid" class="deck-check-grid" aria-live="polite"><p class="muted">Loading ground data…</p></div>
+      <div class="table-wrap deck-table-wrap">
+        <table class="deck-table" aria-label="County Championship ground statistics">
+          <thead><tr>
+            <th scope="col" aria-sort="none"><button type="button" class="deck-sort" data-sort="venue">GROUND</button></th>
+            <th scope="col" aria-sort="none"><button type="button" class="deck-sort" data-sort="county">HOME COUNTY</button></th>
+            <th scope="col" class="numeric" aria-sort="none"><button type="button" class="deck-sort" data-sort="matches">MATCHES</button></th>
+            <th scope="col" class="numeric" aria-sort="none"><button type="button" class="deck-sort" data-sort="innings">INNINGS</button></th>
+            <th scope="col" class="numeric" aria-sort="descending"><button type="button" class="deck-sort" data-sort="average_innings_score">AVG. INNINGS</button></th>
+            <th scope="col" class="numeric" aria-sort="none"><button type="button" class="deck-sort" data-sort="average_run_rate">RUN RATE</button></th>
+            <th scope="col" class="numeric" aria-sort="none"><button type="button" class="deck-sort" data-sort="average_wickets_per_innings">WICKETS / INN.</button></th>
+          </tr></thead>
+          <tbody id="deck-check-grid"><tr><td colspan="7" class="empty-cell">Loading ground data…</td></tr></tbody>
+        </table>
+      </div>
       <p class="table-footnote" id="deck-check-note">Figures are descriptive season averages, not a pitch rating. Grounds with fewer matches have a smaller sample size.</p>
     </section>
   </main>
@@ -173,6 +186,6 @@
       <div id="scorecard-content" class="scorecard-content"></div>
     </div>
   </dialog>
-  <script src="app.js?v=deck-check-1"></script>
+  <script src="app.js?v=deck-check-2"></script>
 </body>
 </html>
