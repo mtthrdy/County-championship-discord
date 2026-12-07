@@ -1,0 +1,129 @@
+name: Audit 2025 Cricsheet historical coverage
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/2025-historical-coverage-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Download 2025 competition source archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/cricsheet/{county,t20,one-day}
+          curl --fail --location --retry 3 https://cricsheet.org/downloads/cch_json.zip -o /tmp/county.zip
+          curl --fail --location --retry 3 https://cricsheet.org/downloads/ntb_json.zip -o /tmp/t20.zip
+          curl --fail --location --retry 3 https://cricsheet.org/downloads/rlc_json.zip -o /tmp/one-day.zip
+          unzip -q /tmp/county.zip -d /tmp/cricsheet/county
+          unzip -q /tmp/t20.zip -d /tmp/cricsheet/t20
+          unzip -q /tmp/one-day.zip -d /tmp/cricsheet/one-day
+
+      - name: Audit 2025 files and ball-by-ball completeness
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          sources = {
+              "county-championship": (Path("/tmp/cricsheet/county"), 126),
+              "t20-blast": (Path("/tmp/cricsheet/t20"), 133),
+              "one-day-cup": (Path("/tmp/cricsheet/one-day"), 77),
+          }
+          report = {
+              "season": 2025,
+              "source": "Cricsheet competition-specific JSON archives",
+              "expected_fixtures": {
+                  "county-championship": 126,
+                  "t20-blast": 133,
+                  "one-day-cup": 77,
+              },
+              "competitions": {},
+              "limitations": [
+                  "Archive counts are not by themselves proof of exact fixture reconciliation.",
+                  "The T20 Blast baseline includes one called-off fixture; a match with no ball-by-ball data is not expected in Cricsheet.",
+                  "Every file is checked for a 2025 date, two named teams, innings and delivery data, and a recorded outcome."
+              ],
+          }
+
+          for competition, (root, expected) in sources.items():
+              files = sorted(root.rglob("*.json"))
+              dated_2025 = []
+              unreadable = []
+              no_date = []
+              for path in files:
+                  try:
+                      obj = json.loads(path.read_text(encoding="utf-8"))
+                  except Exception as exc:
+                      unreadable.append({"file": path.name, "error": str(exc)})
+                      continue
+                  info = obj.get("info", {})
+                  dates = info.get("dates", [])
+                  if not dates:
+                      no_date.append(path.name)
+                      continue
+                  if str(dates[0])[:4] != "2025":
+                      continue
+                  teams = info.get("teams", [])
+                  innings = obj.get("innings", [])
+                  has_deliveries = [
+                      any(over.get("deliveries") for over in inn.get("overs", []))
+                      for inn in innings
+                  ]
+                  all_innings_have_deliveries = bool(innings) and all(has_deliveries)
+                  complete = (
+                      len(set(teams)) == 2
+                      and len(innings) >= 2
+                      and all_innings_have_deliveries
+                      and bool(info.get("outcome"))
+                  )
+                  dated_2025.append({
+                      "file": path.name,
+                      "date": str(dates[0])[:10],
+                      "teams": teams,
+                      "innings": len(innings),
+                      "has_ball_data": any(has_deliveries),
+                      "complete_ball_data": complete,
+                      "outcome_recorded": bool(info.get("outcome")),
+                  })
+
+              complete = [m for m in dated_2025 if m["complete_ball_data"]]
+              report["competitions"][competition] = {
+                  "expected_fixtures": expected,
+                  "archive_files_scanned": len(files),
+                  "2025_match_files": len(dated_2025),
+                  "complete_ball_by_ball_matches": len(complete),
+                  "files_with_2025_date_but_incomplete": len(dated_2025) - len(complete),
+                  "difference_vs_expected_fixture_count": len(dated_2025) - expected,
+                  "matches": dated_2025,
+                  "unreadable_json": unreadable,
+                  "files_without_dates": no_date,
+              }
+
+          out = Path("/tmp/2025-cricsheet-coverage-audit.json")
+          out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+          for name, data in report["competitions"].items():
+              print(
+                  f'{name}: {data["2025_match_files"]}/{data["expected_fixtures"]} '
+                  f'2025 files; {data["complete_ball_by_ball_matches"]} complete ball-by-ball; '
+                  f'{data["files_with_2025_date_but_incomplete"]} incomplete'
+              )
+          print(f"Report: {out}")
+          PY
+
+      - name: Save audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2025-cricsheet-coverage-audit
+          path: /tmp/2025-cricsheet-coverage-audit.json
+          if-no-files-found: error
