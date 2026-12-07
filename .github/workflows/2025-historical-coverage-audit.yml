@@ -28,7 +28,7 @@ jobs:
           unzip -q /tmp/t20.zip -d /tmp/cricsheet/t20
           unzip -q /tmp/one-day.zip -d /tmp/cricsheet/one-day
 
-      - name: Audit 2025 files and ball-by-ball completeness
+      - name: Audit 2025 files and verify known quarter-finals
         shell: bash
         run: |
           python3 - <<'PY'
@@ -36,43 +36,35 @@ jobs:
           from pathlib import Path
 
           sources = {
-              "county-championship": (Path("/tmp/cricsheet/county"), 126),
-              "t20-blast": (Path("/tmp/cricsheet/t20"), 133),
-              "one-day-cup": (Path("/tmp/cricsheet/one-day"), 77),
+              "county-championship": Path("/tmp/cricsheet/county"),
+              "t20-blast": Path("/tmp/cricsheet/t20"),
+              "one-day-cup": Path("/tmp/cricsheet/one-day"),
+          }
+          expected_one_day_matches = {
+              "1462028.json": {
+                  "date": "2025-08-28",
+                  "teams": {"Hampshire", "Middlesex"},
+                  "stage": "Quarter-final"
+              },
+              "1462029.json": {
+                  "date": "2025-08-28",
+                  "teams": {"Gloucestershire", "Somerset"},
+                  "stage": "Quarter-final"
+              }
           }
           report = {
               "season": 2025,
               "source": "Cricsheet competition-specific JSON archives",
-              "expected_fixtures": {
-                  "county-championship": 126,
-                  "t20-blast": 133,
-                  "one-day-cup": 77,
-              },
-              "known_fixture_reconciliation": {
-                  "one-day-cup": [
-                      {
-                          "date": "2025-08-28",
-                          "teams": ["Hampshire", "Middlesex"],
-                          "stage": "Quarter-final",
-                          "status": "Played; absent from Cricsheet archive"
-                      },
-                      {
-                          "date": "2025-08-28",
-                          "teams": ["Somerset", "Gloucestershire"],
-                          "stage": "Quarter-final",
-                          "status": "Played; absent from Cricsheet archive"
-                      }
-                  ]
-              },
               "competitions": {},
+              "specific_fixture_checks": {},
               "limitations": [
-                  "Archive counts are compared with published season fixture totals; a complete reconciliation requires matching every scheduled fixture.",
-                  "A match with only one innings can still have complete ball-by-ball data when that is all that was played and the official outcome is recorded.",
-                  "The T20 Blast baseline includes one called-off fixture; a match with no play is not expected in Cricsheet."
+                  "Archive file counts are not treated as scheduled fixture totals.",
+                  "A match with one recorded innings can still have complete ball-by-ball data where the match ended before a second innings.",
+                  "Matches abandoned without a ball are not expected to have a Cricsheet delivery file."
               ],
           }
 
-          for competition, (root, expected) in sources.items():
+          for competition, root in sources.items():
               files = sorted(root.rglob("*.json"))
               dated_2025 = []
               unreadable = []
@@ -96,10 +88,10 @@ jobs:
                       any(over.get("deliveries") for over in inn.get("overs", []))
                       for inn in innings
                   ]
-                  all_recorded_innings_have_deliveries = bool(innings) and all(has_deliveries)
                   complete = (
                       len(set(teams)) == 2
-                      and all_recorded_innings_have_deliveries
+                      and bool(innings)
+                      and all(has_deliveries)
                       and bool(info.get("outcome"))
                   )
                   dated_2025.append({
@@ -114,26 +106,57 @@ jobs:
 
               complete = [m for m in dated_2025 if m["complete_recorded_ball_data"]]
               report["competitions"][competition] = {
-                  "expected_fixtures": expected,
                   "archive_files_scanned": len(files),
                   "2025_match_files": len(dated_2025),
                   "matches_with_complete_recorded_ball_data": len(complete),
                   "files_with_2025_date_but_incomplete_recorded_ball_data": len(dated_2025) - len(complete),
-                  "difference_vs_expected_fixture_count": len(dated_2025) - expected,
                   "matches": dated_2025,
                   "unreadable_json": unreadable,
                   "files_without_dates": no_date,
               }
 
+          one_day_files = {p.name: p for p in sources["one-day-cup"].rglob("*.json")}
+          for filename, expected in expected_one_day_matches.items():
+              path = one_day_files.get(filename)
+              check = {
+                  "expected_date": expected["date"],
+                  "expected_teams": sorted(expected["teams"]),
+                  "stage": expected["stage"],
+                  "file_found": path is not None,
+                  "teams_and_date_match": False,
+                  "complete_recorded_ball_data": False,
+              }
+              if path:
+                  obj = json.loads(path.read_text(encoding="utf-8"))
+                  info = obj.get("info", {})
+                  dates = [str(x)[:10] for x in info.get("dates", [])]
+                  teams = set(info.get("teams", []))
+                  innings = obj.get("innings", [])
+                  has_deliveries = [
+                      any(over.get("deliveries") for over in inn.get("overs", []))
+                      for inn in innings
+                  ]
+                  check["actual_date"] = dates[0] if dates else None
+                  check["actual_teams"] = sorted(teams)
+                  check["teams_and_date_match"] = expected["date"] in dates and teams == expected["teams"]
+                  check["complete_recorded_ball_data"] = (
+                      check["teams_and_date_match"]
+                      and bool(innings)
+                      and all(has_deliveries)
+                      and bool(info.get("outcome"))
+                  )
+              report["specific_fixture_checks"][filename] = check
+
           out = Path("/tmp/2025-cricsheet-coverage-audit.json")
           out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
           for name, data in report["competitions"].items():
               print(
-                  f'{name}: {data["2025_match_files"]}/{data["expected_fixtures"]} '
-                  f'files; {data["matches_with_complete_recorded_ball_data"]} with complete recorded ball data; '
+                  f'{name}: {data["2025_match_files"]} 2025 files; '
+                  f'{data["matches_with_complete_recorded_ball_data"]} complete recorded ball-by-ball; '
                   f'{data["files_with_2025_date_but_incomplete_recorded_ball_data"]} incomplete'
               )
-          print(f"Report: {out}")
+          for filename, check in report["specific_fixture_checks"].items():
+              print(f'{filename}: found={check["file_found"]}, teams/date={check["teams_and_date_match"]}, complete={check["complete_recorded_ball_data"]}')
           PY
 
       - name: Save audit report
