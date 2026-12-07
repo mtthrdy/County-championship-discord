@@ -1403,3 +1403,7 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
 .form-score{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:27px;padding:0 4px;border-radius:3px;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:700;font-variant-numeric:tabular-nums}
 .form-empty{color:var(--muted);font-family:"IBM Plex Mono",monospace}
 @media(max-width:700px){.form-strip{gap:3px;min-width:150px}.form-score{min-width:27px;height:25px;font-size:9px}}
+
+.form-score{border:0;cursor:pointer;appearance:none;-webkit-appearance:none;transition:filter .15s ease,transform .15s ease}
+.form-score:hover{filter:brightness(.92);transform:translateY(-1px)}
+.form-score:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
