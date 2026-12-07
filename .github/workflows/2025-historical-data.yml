@@ -11,8 +11,6 @@ on:
       - 'player_of_week/achievement_engine.py'
       - 'player_of_week/test_*.py'
       - '.github/workflows/2025-historical-data.yml'
-      - 'site/app.js'
-      - 'site/index.html'
   workflow_dispatch:
 
 permissions:
