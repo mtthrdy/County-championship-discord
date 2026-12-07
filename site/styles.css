@@ -1319,3 +1319,33 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
     font-size:16px;font-weight:600;line-height:1
   }
 }
+
+/* Weekly awards: one overall feature card beside a two-by-two divisional grid. */
+.award-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(220px,auto);align-items:stretch}
+.award-card--overall{grid-row:span 2;min-height:456px;display:flex;flex-direction:column;padding:27px 28px}
+.award-card--overall .award-player{margin-top:34px}
+.award-card--overall .award-player h3{font-size:clamp(27px,2.5vw,36px);line-height:1.12;overflow-wrap:anywhere}
+.award-card--overall .award-score{position:static;margin-top:auto;padding-top:24px;align-self:flex-start}
+.award-card--overall .award-score strong{font-size:48px}
+.award-card--overall .award-stats{margin-top:15px}
+.award-card--overall .crown-icon{font-size:29px;line-height:1;color:var(--amber);opacity:1}
+.award-card--division{min-width:0;padding:21px 21px 18px;min-height:220px}
+.award-card--division .award-label{font-size:9px;letter-spacing:.12em;line-height:1.35}
+.award-card--division .award-player{margin-top:18px;padding-right:78px;min-height:52px}
+.award-card--division .award-player h3{font-size:clamp(18px,1.7vw,23px);line-height:1.12;overflow-wrap:anywhere}
+.award-card--division .award-score{right:20px;top:78px;bottom:auto}
+.award-card--division .award-score strong{font-size:29px}
+.award-card--division .award-stats{font-size:11px;line-height:1.45;margin-top:17px}
+.award-card--division .award-justification{font-size:10px;line-height:1.5;margin:8px 0 0}
+.award-card[hidden]{display:none!important}
+@media(max-width:900px){
+ .award-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(210px,auto)}
+ .award-card--overall{grid-column:1/-1;grid-row:auto;min-height:250px}
+ .award-card--overall .award-score{margin-top:20px}
+}
+@media(max-width:520px){
+ .award-grid{grid-template-columns:1fr;grid-auto-rows:auto}
+ .award-card--overall{grid-column:auto;min-height:260px;padding:22px}
+ .award-card--division{min-height:205px}
+ .award-card--division .award-player{padding-right:100px}
+}
