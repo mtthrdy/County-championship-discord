@@ -162,6 +162,48 @@ jobs:
                   )
               report["specific_fixture_checks"][filename] = check
 
+          one_day_matches = report["competitions"]["one-day-cup"]["matches"]
+          for fixture in no_ball_abandoned_fixtures:
+              matching_files = [
+                  match for match in one_day_matches
+                  if match["date"] == fixture["date"]
+                  and set(match["teams"]) == fixture["teams"]
+              ]
+              key = fixture["date"] + "-" + "-".join(sorted(fixture["teams"]))
+              report["no_ball_abandoned_fixture_checks"][key] = {
+                  "date": fixture["date"],
+                  "teams": sorted(fixture["teams"]),
+                  "official_status": fixture["status"],
+                  "no_cricsheet_delivery_file_expected": True,
+                  "archive_match_found": bool(matching_files),
+                  "correctly_absent": not matching_files
+              }
+
+          odc = report["competitions"]["one-day-cup"]
+          quarter_finals_ok = all(
+              item["file_found"] and item["teams_and_date_match"] and item["complete_recorded_ball_data"]
+              for item in report["specific_fixture_checks"].values()
+          )
+          abandoned_ok = all(
+              item["correctly_absent"]
+              for item in report["no_ball_abandoned_fixture_checks"].values()
+          )
+          report["one_day_cup_reconciliation"] = {
+              "official_scheduled_matches": 77,
+              "matches_abandoned_without_a_ball": 2,
+              "matches_expected_to_have_delivery_files": 75,
+              "cricsheet_2025_files": odc["2025_match_files"],
+              "complete_recorded_ball_matches": odc["matches_with_complete_recorded_ball_data"],
+              "quarter_finals_verified": quarter_finals_ok,
+              "no_ball_abandoned_fixtures_correctly_absent": abandoned_ok,
+              "coverage_reconciled": (
+                  odc["2025_match_files"] == 75
+                  and odc["matches_with_complete_recorded_ball_data"] == 75
+                  and quarter_finals_ok
+                  and abandoned_ok
+              )
+          }
+
           out = Path("/tmp/2025-cricsheet-coverage-audit.json")
           out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
           for name, data in report["competitions"].items():
