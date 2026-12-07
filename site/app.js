@@ -898,10 +898,19 @@ function renderFixtureTicker() {
         const homePlayer = ratings.get(fixtureTeamKey(fixture.home));
         const awayPlayer = ratings.get(fixtureTeamKey(fixture.away));
         const watchRow = el("div","fixture-watch-players");
-        watchRow.append(
-          el("span","fixture-watch-player",homePlayer ? homePlayer.player + " · " + Number(homePlayer.rating).toFixed(1) : "No recent rating"),
-          el("span","fixture-watch-player",awayPlayer ? awayPlayer.player + " · " + Number(awayPlayer.rating).toFixed(1) : "No recent rating")
-        );
+        const makeWatchPlayer = player => {
+          const item = el("div","fixture-watch-player");
+          if (!player) {
+            item.append(el("span","fixture-watch-player-name","No recent rating"));
+            return item;
+          }
+          item.append(
+            el("span","fixture-watch-player-name",player.player),
+            el("span","fixture-watch-player-club",(player.team || "Club TBC") + " · " + Number(player.rating).toFixed(1))
+          );
+          return item;
+        };
+        watchRow.append(makeWatchPlayer(homePlayer),makeWatchPlayer(awayPlayer));
         watch.append(watchRow);
         card.append(competitionName,date,teams,venue,watch);
         track.append(card);
