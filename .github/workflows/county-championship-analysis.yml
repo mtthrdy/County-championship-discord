@@ -21,7 +21,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: county-ground-bowling-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
