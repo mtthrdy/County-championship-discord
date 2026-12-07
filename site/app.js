@@ -806,7 +806,7 @@ async function loadSeason() {
   gameweekDetails = {};
   setStatus(`Loading ${season} data`);
   try {
-    const [seasonJson, playersJson, awardsCsv, detailsJson, achievementsJson, weeklyRatingsCsv] = await Promise.all([
+    const [seasonJson, playersJson, awardsCsv, detailsJson, achievementsJson, weeklyRatingsCsv, groundJson] = await Promise.all([
       getJson(`${root}/season.json`), getJson(`${root}/players.json`),
       getText(typeof competition.awards === "function" ? competition.awards(season) : competition.awards), getJson(typeof competition.details === "function" ? competition.details(season) : competition.details),
       getJson(`${root}/achievements.json`).catch(() => []),
