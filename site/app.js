@@ -19,6 +19,8 @@ let showIneligible = false;
 let leaderboardView = "overall";
 let divisionFilter = "all";
 let groundSummary = null;
+let deckSortKey = "average_innings_score";
+let deckSortDirection = "desc";
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -761,42 +763,66 @@ const GROUND_HOME_COUNTIES = {
 };
 function renderDeckCheck(data, season) {
   const section = document.querySelector("#deck-check");
-  const grid = document.querySelector("#deck-check-grid");
+  const body = document.querySelector("#deck-check-grid");
   const meta = document.querySelector("#deck-check-meta");
-  if (!section || !grid) return;
+  if (!section || !body) return;
   const enabled = competitionKey === "county-championship";
   section.hidden = !enabled;
   if (!enabled) return;
-  grid.replaceChildren();
+  body.replaceChildren();
   if (!data || !Array.isArray(data.grounds) || !data.grounds.length) {
     meta.textContent = season + " · data unavailable";
-    grid.append(el("p", "muted", "Ground analysis is not available for this season yet."));
+    const row = el("tr");
+    const cell = el("td", "empty-cell", "Ground analysis is not available for this season yet.");
+    cell.colSpan = 7;
+    row.append(cell);
+    body.append(row);
     return;
   }
   meta.textContent = season + " · " + data.grounds.length + " grounds";
-  const grounds = [...data.grounds].sort((a, b) => a.venue.localeCompare(b.venue));
+  const grounds = [...data.grounds];
+  const valueFor = ground => deckSortKey === "county"
+    ? (GROUND_HOME_COUNTIES[ground.venue] || "County not confirmed")
+    : deckSortKey === "venue" ? ground.venue : ground[deckSortKey];
+  grounds.sort((a, b) => {
+    const av = valueFor(a), bv = valueFor(b);
+    const comparison = typeof av === "string" ? av.localeCompare(bv) : Number(av) - Number(bv);
+    return comparison * (deckSortDirection === "asc" ? 1 : -1);
+  });
   for (const ground of grounds) {
-    const card = el("article", "deck-card");
-    const header = el("div", "deck-card-header");
-    const identity = el("div", "deck-card-identity");
-    identity.append(el("h3", "", ground.venue), el("p", "deck-county", GROUND_HOME_COUNTIES[ground.venue] || "County not confirmed"));
-    header.append(identity, el("span", "deck-sample", `${ground.matches} ${ground.matches === 1 ? "match" : "matches"} · ${ground.innings} innings`));
-    card.append(header);
-    const metrics = el("div", "deck-metrics");
-    const values = [
-      ["AVG. INNINGS", format(ground.average_innings_score, 1)],
-      ["RUN RATE", format(ground.average_run_rate, 2)],
-      ["WICKETS / INN.", format(ground.average_wickets_per_innings, 1)]
-    ];
-    for (const [label, value] of values) {
-      const metric = el("div", "deck-metric");
-      metric.append(el("span", "", label), el("strong", "", value));
-      metrics.append(metric);
-    }
-    card.append(metrics);
-    if (Number(ground.matches) < 5) card.append(el("p", "deck-small-sample", "Smaller sample · interpret with care"));
-    grid.append(card);
+    const row = el("tr", Number(ground.matches) < 5 ? "deck-small-sample-row" : "");
+    const venue = el("td", "deck-ground-name", ground.venue);
+    if (Number(ground.matches) < 5) venue.append(el("span", "deck-sample-flag", "Small sample"));
+    row.append(venue);
+    row.append(el("td", "", GROUND_HOME_COUNTIES[ground.venue] || "County not confirmed"));
+    row.append(el("td", "numeric", format(ground.matches, 0)));
+    row.append(el("td", "numeric", format(ground.innings, 0)));
+    row.append(el("td", "numeric deck-number", format(ground.average_innings_score, 1)));
+    row.append(el("td", "numeric deck-number", format(ground.average_run_rate, 2)));
+    row.append(el("td", "numeric deck-number", format(ground.average_wickets_per_innings, 1)));
+    body.append(row);
   }
+  document.querySelectorAll(".deck-table thead th").forEach(th => {
+    const button = th.querySelector("[data-sort]");
+    if (!button) return;
+    const active = button.dataset.sort === deckSortKey;
+    th.setAttribute("aria-sort", active ? (deckSortDirection === "asc" ? "ascending" : "descending") : "none");
+    button.querySelector(".deck-sort-indicator")?.remove();
+    const indicator = el("span", "deck-sort-indicator", active ? (deckSortDirection === "asc" ? " ↑" : " ↓") : " ↕");
+    indicator.setAttribute("aria-hidden", "true");
+    button.append(indicator);
+  });
+  document.querySelectorAll(".deck-sort").forEach(button => {
+    button.onclick = () => {
+      const key = button.dataset.sort;
+      if (key === deckSortKey) deckSortDirection = deckSortDirection === "asc" ? "desc" : "asc";
+      else {
+        deckSortKey = key;
+        deckSortDirection = key === "venue" || key === "county" ? "asc" : "desc";
+      }
+      renderDeckCheck(groundSummary, season);
+    };
+  });
 }
 
 async function loadSeason() {
