@@ -133,12 +133,17 @@ jobs:
         run: |
           set -euo pipefail
           for competition in county-championship t20-blast one-day-cup; do
-            mkdir -p "site/data/$competition/2025"
-            cp "/tmp/2025/output/$competition/"* "site/data/$competition/2025/"
+            if [ "$competition" = "county-championship" ]; then
+              mkdir -p site/data/2025
+              cp /tmp/2025/output/county-championship/* site/data/2025/
+            else
+              mkdir -p "site/data/$competition/2025"
+              cp "/tmp/2025/output/$competition/"* "site/data/$competition/2025/"
+            fi
           done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/county-championship/2025 site/data/t20-blast/2025 site/data/one-day-cup/2025
+          git add site/data/2025 site/data/t20-blast/2025 site/data/one-day-cup/2025
           if git diff --cached --quiet; then
             echo "2025 historical datasets are already up to date."
           else
