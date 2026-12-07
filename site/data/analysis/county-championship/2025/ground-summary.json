@@ -1,197 +1,366 @@
 {
+  "season": 2025,
   "competition": "County Championship",
   "grounds": [
     {
+      "season": 2025,
       "venue": "College Ground, Cheltenham",
       "matches": 2,
       "innings": 6,
+      "total_runs": 2183,
+      "total_wickets": 50,
+      "legal_balls": 3431,
       "average_innings_score": 363.83,
       "average_run_rate": 3.818,
-      "average_wickets_per_innings": 8.33
+      "average_wickets_per_innings": 8.33,
+      "median_innings_score": 392.5,
+      "highest_innings_score": 557,
+      "lowest_innings_score": 111
     },
     {
+      "season": 2025,
       "venue": "County Ground, Bristol",
       "matches": 5,
       "innings": 19,
+      "total_runs": 5590,
+      "total_wickets": 166,
+      "legal_balls": 9243,
       "average_innings_score": 294.21,
       "average_run_rate": 3.629,
-      "average_wickets_per_innings": 8.74
+      "average_wickets_per_innings": 8.74,
+      "median_innings_score": 253,
+      "highest_innings_score": 546,
+      "lowest_innings_score": 146
     },
     {
+      "season": 2025,
       "venue": "County Ground, Northampton",
       "matches": 7,
       "innings": 26,
+      "total_runs": 7869,
+      "total_wickets": 229,
+      "legal_balls": 12831,
       "average_innings_score": 302.65,
       "average_run_rate": 3.68,
-      "average_wickets_per_innings": 8.81
+      "average_wickets_per_innings": 8.81,
+      "median_innings_score": 274.5,
+      "highest_innings_score": 550,
+      "lowest_innings_score": 114
     },
     {
+      "season": 2025,
       "venue": "Edgbaston",
       "matches": 7,
       "innings": 23,
+      "total_runs": 6861,
+      "total_wickets": 182,
+      "legal_balls": 12000,
       "average_innings_score": 298.3,
       "average_run_rate": 3.43,
-      "average_wickets_per_innings": 7.91
+      "average_wickets_per_innings": 7.91,
+      "median_innings_score": 300,
+      "highest_innings_score": 665,
+      "lowest_innings_score": 15
     },
     {
+      "season": 2025,
       "venue": "Grace Road, Leicester",
       "matches": 7,
       "innings": 23,
+      "total_runs": 7056,
+      "total_wickets": 187,
+      "legal_balls": 11475,
       "average_innings_score": 306.78,
       "average_run_rate": 3.689,
-      "average_wickets_per_innings": 8.13
+      "average_wickets_per_innings": 8.13,
+      "median_innings_score": 305,
+      "highest_innings_score": 576,
+      "lowest_innings_score": 17
     },
     {
+      "season": 2025,
       "venue": "Headingley",
       "matches": 4,
       "innings": 15,
+      "total_runs": 3899,
+      "total_wickets": 137,
+      "legal_balls": 6733,
       "average_innings_score": 259.93,
       "average_run_rate": 3.475,
-      "average_wickets_per_innings": 9.13
+      "average_wickets_per_innings": 9.13,
+      "median_innings_score": 232,
+      "highest_innings_score": 475,
+      "lowest_innings_score": 85
     },
     {
+      "season": 2025,
       "venue": "Lord's",
       "matches": 6,
       "innings": 22,
+      "total_runs": 6237,
+      "total_wickets": 192,
+      "legal_balls": 11441,
       "average_innings_score": 283.5,
       "average_run_rate": 3.271,
-      "average_wickets_per_innings": 8.73
+      "average_wickets_per_innings": 8.73,
+      "median_innings_score": 277.5,
+      "highest_innings_score": 634,
+      "lowest_innings_score": 59
     },
     {
+      "season": 2025,
       "venue": "Merchant Taylors' School Ground, Northwood",
       "matches": 1,
       "innings": 3,
-      "average_innings_score": 381,
+      "total_runs": 1143,
+      "total_wickets": 28,
+      "legal_balls": 1905,
+      "average_innings_score": 381.0,
       "average_run_rate": 3.6,
-      "average_wickets_per_innings": 9.33
+      "average_wickets_per_innings": 9.33,
+      "median_innings_score": 261,
+      "highest_innings_score": 625,
+      "lowest_innings_score": 257
     },
     {
+      "season": 2025,
       "venue": "New Road, Worcester",
       "matches": 7,
       "innings": 28,
+      "total_runs": 5459,
+      "total_wickets": 252,
+      "legal_balls": 10167,
       "average_innings_score": 194.96,
       "average_run_rate": 3.222,
-      "average_wickets_per_innings": 9
+      "average_wickets_per_innings": 9.0,
+      "median_innings_score": 181.0,
+      "highest_innings_score": 358,
+      "lowest_innings_score": 53
     },
     {
+      "season": 2025,
       "venue": "North Marine Road Ground, Scarborough",
       "matches": 2,
       "innings": 6,
-      "average_innings_score": 356,
+      "total_runs": 2136,
+      "total_wickets": 50,
+      "legal_balls": 3858,
+      "average_innings_score": 356.0,
       "average_run_rate": 3.322,
-      "average_wickets_per_innings": 8.33
+      "average_wickets_per_innings": 8.33,
+      "median_innings_score": 369.5,
+      "highest_innings_score": 545,
+      "lowest_innings_score": 120
     },
     {
+      "season": 2025,
       "venue": "Old Trafford",
       "matches": 6,
       "innings": 20,
+      "total_runs": 6138,
+      "total_wickets": 167,
+      "legal_balls": 10986,
       "average_innings_score": 306.9,
       "average_run_rate": 3.352,
-      "average_wickets_per_innings": 8.35
+      "average_wickets_per_innings": 8.35,
+      "median_innings_score": 288.5,
+      "highest_innings_score": 589,
+      "lowest_innings_score": 90
     },
     {
+      "season": 2025,
       "venue": "Queen's Park, Chesterfield",
       "matches": 1,
       "innings": 4,
+      "total_runs": 1285,
+      "total_wickets": 36,
+      "legal_balls": 1907,
       "average_innings_score": 321.25,
       "average_run_rate": 4.043,
-      "average_wickets_per_innings": 9
+      "average_wickets_per_innings": 9.0,
+      "median_innings_score": 314.0,
+      "highest_innings_score": 406,
+      "lowest_innings_score": 251
     },
     {
+      "season": 2025,
       "venue": "Riverside Ground, Chester-le-Street",
       "matches": 7,
       "innings": 24,
+      "total_runs": 7774,
+      "total_wickets": 205,
+      "legal_balls": 12825,
       "average_innings_score": 323.92,
       "average_run_rate": 3.637,
-      "average_wickets_per_innings": 8.54
+      "average_wickets_per_innings": 8.54,
+      "median_innings_score": 323.5,
+      "highest_innings_score": 664,
+      "lowest_innings_score": 92
     },
     {
+      "season": 2025,
       "venue": "Sophia Gardens, Cardiff",
       "matches": 7,
       "innings": 27,
+      "total_runs": 7270,
+      "total_wickets": 223,
+      "legal_balls": 12810,
       "average_innings_score": 269.26,
       "average_run_rate": 3.405,
-      "average_wickets_per_innings": 8.26
+      "average_wickets_per_innings": 8.26,
+      "median_innings_score": 256,
+      "highest_innings_score": 528,
+      "lowest_innings_score": 8
     },
     {
+      "season": 2025,
       "venue": "St Lawrence Ground, Canterbury",
       "matches": 7,
       "innings": 23,
+      "total_runs": 7865,
+      "total_wickets": 191,
+      "legal_balls": 12385,
       "average_innings_score": 341.96,
       "average_run_rate": 3.81,
-      "average_wickets_per_innings": 8.3
+      "average_wickets_per_innings": 8.3,
+      "median_innings_score": 293,
+      "highest_innings_score": 722,
+      "lowest_innings_score": 124
     },
     {
+      "season": 2025,
       "venue": "Stanley Park, Blackpool",
       "matches": 1,
       "innings": 3,
-      "average_innings_score": 447,
+      "total_runs": 1341,
+      "total_wickets": 27,
+      "legal_balls": 2144,
+      "average_innings_score": 447.0,
       "average_run_rate": 3.753,
-      "average_wickets_per_innings": 9
+      "average_wickets_per_innings": 9.0,
+      "median_innings_score": 374,
+      "highest_innings_score": 639,
+      "lowest_innings_score": 328
     },
     {
+      "season": 2025,
       "venue": "The County Ground, Chelmsford",
       "matches": 7,
       "innings": 24,
+      "total_runs": 7490,
+      "total_wickets": 198,
+      "legal_balls": 13783,
       "average_innings_score": 312.08,
       "average_run_rate": 3.261,
-      "average_wickets_per_innings": 8.25
+      "average_wickets_per_innings": 8.25,
+      "median_innings_score": 306.5,
+      "highest_innings_score": 602,
+      "lowest_innings_score": 96
     },
     {
+      "season": 2025,
       "venue": "The County Ground, Derby",
       "matches": 6,
       "innings": 19,
+      "total_runs": 5583,
+      "total_wickets": 152,
+      "legal_balls": 9732,
       "average_innings_score": 293.84,
       "average_run_rate": 3.442,
-      "average_wickets_per_innings": 8
+      "average_wickets_per_innings": 8.0,
+      "median_innings_score": 259,
+      "highest_innings_score": 587,
+      "lowest_innings_score": 17
     },
     {
+      "season": 2025,
       "venue": "The County Ground, Hove",
       "matches": 7,
       "innings": 24,
+      "total_runs": 6755,
+      "total_wickets": 207,
+      "legal_balls": 11784,
       "average_innings_score": 281.46,
       "average_run_rate": 3.439,
-      "average_wickets_per_innings": 8.62
+      "average_wickets_per_innings": 8.62,
+      "median_innings_score": 258.0,
+      "highest_innings_score": 533,
+      "lowest_innings_score": 84
     },
     {
+      "season": 2025,
       "venue": "The County Ground, Taunton",
       "matches": 7,
       "innings": 23,
+      "total_runs": 6421,
+      "total_wickets": 198,
+      "legal_balls": 11727,
       "average_innings_score": 279.17,
       "average_run_rate": 3.285,
-      "average_wickets_per_innings": 8.61
+      "average_wickets_per_innings": 8.61,
+      "median_innings_score": 238,
+      "highest_innings_score": 670,
+      "lowest_innings_score": 89
     },
     {
+      "season": 2025,
       "venue": "The Oval",
       "matches": 7,
       "innings": 26,
+      "total_runs": 7567,
+      "total_wickets": 220,
+      "legal_balls": 12803,
       "average_innings_score": 291.04,
       "average_run_rate": 3.546,
-      "average_wickets_per_innings": 8.46
+      "average_wickets_per_innings": 8.46,
+      "median_innings_score": 259.0,
+      "highest_innings_score": 820,
+      "lowest_innings_score": 36
     },
     {
+      "season": 2025,
       "venue": "The Rose Bowl, Southampton",
       "matches": 7,
       "innings": 24,
+      "total_runs": 6327,
+      "total_wickets": 188,
+      "legal_balls": 11958,
       "average_innings_score": 263.62,
       "average_run_rate": 3.175,
-      "average_wickets_per_innings": 7.83
+      "average_wickets_per_innings": 7.83,
+      "median_innings_score": 234.5,
+      "highest_innings_score": 679,
+      "lowest_innings_score": 23
     },
     {
+      "season": 2025,
       "venue": "Trent Bridge",
       "matches": 7,
       "innings": 26,
+      "total_runs": 7537,
+      "total_wickets": 210,
+      "legal_balls": 13152,
       "average_innings_score": 289.88,
       "average_run_rate": 3.438,
-      "average_wickets_per_innings": 8.08
+      "average_wickets_per_innings": 8.08,
+      "median_innings_score": 294.5,
+      "highest_innings_score": 579,
+      "lowest_innings_score": 20
     },
     {
+      "season": 2025,
       "venue": "York Cricket Club",
       "matches": 1,
       "innings": 4,
+      "total_runs": 999,
+      "total_wickets": 30,
+      "legal_balls": 2013,
       "average_innings_score": 249.75,
       "average_run_rate": 2.978,
-      "average_wickets_per_innings": 7.5
+      "average_wickets_per_innings": 7.5,
+      "median_innings_score": 249.5,
+      "highest_innings_score": 459,
+      "lowest_innings_score": 41
     }
   ]
 }

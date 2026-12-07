@@ -1,0 +1,19 @@
+{
+  "season": 2026,
+  "competition": "County Championship",
+  "source": "Cricsheet County Championship JSON archive",
+  "matches_in_archive": 126,
+  "venues": 25,
+  "innings": 457,
+  "bowler_classifications": 0,
+  "classified_legal_balls": 0,
+  "total_legal_balls": 212396,
+  "classification_coverage_pct": 0.0,
+  "unclassified_bowlers": 277,
+  "notes": [
+    "Bowling type is only assigned from the reviewed bowling_styles.csv mapping; unknown is never guessed.",
+    "Bowler runs conceded include batter runs, wides and no-balls; byes and leg-byes are excluded.",
+    "Bowler wickets include bowled, caught, caught and bowled, lbw, stumped and hit wicket.",
+    "Innings totals include all batter runs and extras. Abandoned/no-ball fixtures are not present in the ball archive."
+  ]
+}
