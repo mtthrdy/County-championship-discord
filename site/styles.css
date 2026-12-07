@@ -1393,3 +1393,5 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
  .history-week-score strong{font-size:16px}
  .history-dialog .history-award-grid{grid-template-columns:1fr}
 }
+
+.history-week-reference{color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:9px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
