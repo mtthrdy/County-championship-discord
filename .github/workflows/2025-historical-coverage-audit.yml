@@ -52,15 +52,30 @@ jobs:
                   "stage": "Quarter-final"
               }
           }
+          no_ball_abandoned_fixtures = [
+              {
+                  "date": "2025-08-05",
+                  "teams": {"Lancashire", "Northamptonshire"},
+                  "status": "Abandoned without a ball bowled"
+              },
+              {
+                  "date": "2025-08-07",
+                  "teams": {"Glamorgan", "Derbyshire"},
+                  "status": "Abandoned without a ball bowled"
+              }
+          ]
           report = {
               "season": 2025,
               "source": "Cricsheet competition-specific JSON archives",
+              "official_scheduled_matches": 77,
+              "expected_played_matches_with_ball_data": 75,
+              "expected_matches_abandoned_without_a_ball": 2,
               "competitions": {},
               "specific_fixture_checks": {},
+              "no_ball_abandoned_fixture_checks": {},
               "limitations": [
-                  "Archive file counts are not treated as scheduled fixture totals.",
-                  "A match with one recorded innings can still have complete ball-by-ball data where the match ended before a second innings.",
-                  "Matches abandoned without a ball are not expected to have a Cricsheet delivery file."
+                  "The 77 scheduled One-Day Cup matches include two fixtures abandoned without a ball; those correctly have no delivery file.",
+                  "A match with one recorded innings can still have complete ball-by-ball data where the match ended before a second innings."
               ],
           }
 
