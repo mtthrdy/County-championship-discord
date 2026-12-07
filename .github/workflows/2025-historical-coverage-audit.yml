@@ -48,11 +48,27 @@ jobs:
                   "t20-blast": 133,
                   "one-day-cup": 77,
               },
+              "known_fixture_reconciliation": {
+                  "one-day-cup": [
+                      {
+                          "date": "2025-08-28",
+                          "teams": ["Hampshire", "Middlesex"],
+                          "stage": "Quarter-final",
+                          "status": "Played; absent from Cricsheet archive"
+                      },
+                      {
+                          "date": "2025-08-28",
+                          "teams": ["Somerset", "Gloucestershire"],
+                          "stage": "Quarter-final",
+                          "status": "Played; absent from Cricsheet archive"
+                      }
+                  ]
+              },
               "competitions": {},
               "limitations": [
-                  "Archive counts are not by themselves proof of exact fixture reconciliation.",
-                  "The T20 Blast baseline includes one called-off fixture; a match with no ball-by-ball data is not expected in Cricsheet.",
-                  "Every file is checked for a 2025 date, two named teams, innings and delivery data, and a recorded outcome."
+                  "Archive counts are compared with published season fixture totals; a complete reconciliation requires matching every scheduled fixture.",
+                  "A match with only one innings can still have complete ball-by-ball data when that is all that was played and the official outcome is recorded.",
+                  "The T20 Blast baseline includes one called-off fixture; a match with no play is not expected in Cricsheet."
               ],
           }
 
@@ -80,11 +96,10 @@ jobs:
                       any(over.get("deliveries") for over in inn.get("overs", []))
                       for inn in innings
                   ]
-                  all_innings_have_deliveries = bool(innings) and all(has_deliveries)
+                  all_recorded_innings_have_deliveries = bool(innings) and all(has_deliveries)
                   complete = (
                       len(set(teams)) == 2
-                      and len(innings) >= 2
-                      and all_innings_have_deliveries
+                      and all_recorded_innings_have_deliveries
                       and bool(info.get("outcome"))
                   )
                   dated_2025.append({
@@ -93,17 +108,17 @@ jobs:
                       "teams": teams,
                       "innings": len(innings),
                       "has_ball_data": any(has_deliveries),
-                      "complete_ball_data": complete,
+                      "complete_recorded_ball_data": complete,
                       "outcome_recorded": bool(info.get("outcome")),
                   })
 
-              complete = [m for m in dated_2025 if m["complete_ball_data"]]
+              complete = [m for m in dated_2025 if m["complete_recorded_ball_data"]]
               report["competitions"][competition] = {
                   "expected_fixtures": expected,
                   "archive_files_scanned": len(files),
                   "2025_match_files": len(dated_2025),
-                  "complete_ball_by_ball_matches": len(complete),
-                  "files_with_2025_date_but_incomplete": len(dated_2025) - len(complete),
+                  "matches_with_complete_recorded_ball_data": len(complete),
+                  "files_with_2025_date_but_incomplete_recorded_ball_data": len(dated_2025) - len(complete),
                   "difference_vs_expected_fixture_count": len(dated_2025) - expected,
                   "matches": dated_2025,
                   "unreadable_json": unreadable,
@@ -115,8 +130,8 @@ jobs:
           for name, data in report["competitions"].items():
               print(
                   f'{name}: {data["2025_match_files"]}/{data["expected_fixtures"]} '
-                  f'2025 files; {data["complete_ball_by_ball_matches"]} complete ball-by-ball; '
-                  f'{data["files_with_2025_date_but_incomplete"]} incomplete'
+                  f'files; {data["matches_with_complete_recorded_ball_data"]} with complete recorded ball data; '
+                  f'{data["files_with_2025_date_but_incomplete_recorded_ball_data"]} incomplete'
               )
           print(f"Report: {out}")
           PY
