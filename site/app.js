@@ -367,7 +367,8 @@ function renderAwardHistory(rows) {
     note.textContent = competitionKey === "county-championship" ? "Award history will appear here once gameweeks have been processed." : "Award history will appear here as group-stage periods and knockout rounds are processed.";
     return;
   }
-  note.textContent = `${weeks.length} ${competitionKey === "county-championship" ? "gameweeks" : "match periods and knockout stages"} in the archive. Select a period to view its batter and bowler awards. Provisional data is clearly marked.`;
+  const hasDivisionAwards = competitionKey === "county-championship" && weeklyRatings.length > 0;
+  note.textContent = `${weeks.length} ${competitionKey === "county-championship" ? "gameweeks" : "match periods and knockout stages"} in the archive. Select a winner to view the awards and scorecards. Provisional data is clearly marked.`;
   const dialog = document.querySelector("#history-dialog");
   const dialogTitle = document.querySelector("#history-dialog-title");
   const dialogSubtitle = document.querySelector("#history-dialog-subtitle");
@@ -379,37 +380,50 @@ function renderAwardHistory(rows) {
     const weekRows = rows.filter(row => Number(row.gameweek) === week);
     const batter = weekRows.find(row => row.award === "Batter of the Week");
     const bowler = weekRows.find(row => row.award === "Bowler of the Week");
+    const overall = [batter, bowler].filter(row => row && row.status === "Awarded" && row.player)
+      .sort((a, b) => Number(b.rating) - Number(a.rating))[0] || null;
     const provisional = weekRows.some(row => row.data_status === "Provisional");
     const stageLabel = weekRows.find(row => row.stage_label)?.stage_label || (competitionKey === "county-championship" ? "Gameweek " + week : "Match period " + week);
     const tile = el("button", "history-week-tile");
     tile.type = "button";
-    tile.setAttribute("aria-label", "View " + stageLabel + " batter and bowler awards");
-    const tileTop = el("span", "history-week-tile-top");
-    tileTop.append(el("strong", "", stageLabel));
-    tileTop.append(el("span", provisional ? "history-status provisional" : "history-status", provisional ? "PROVISIONAL" : "COMPLETE"));
-    const winners = el("span", "history-week-winners");
-    winners.append(
-      el("span", "history-week-winner", "BAT  " + (batter?.player || "Not awarded")),
-      el("span", "history-week-winner", "BOWL  " + (bowler?.player || "Not awarded"))
-    );
-    tile.append(tileTop, winners, el("span", "history-week-open", "VIEW AWARDS  ↗"));
+    tile.setAttribute("aria-label", overall
+      ? `View ${overall.player}, ${overall.team}, Player of the Week score ${format(overall.rating)}`
+      : "View awards for " + stageLabel);
+    const summary = el("span", "history-week-summary");
+    summary.append(el("strong", "history-week-player", overall?.player || "No overall award recorded"));
+    summary.append(el("span", "history-week-county", overall?.team || "—"));
+    const score = el("span", "history-week-score");
+    score.append(el("strong", "", overall ? format(overall.rating) : "—"), el("span", "", "/ 100"));
+    tile.append(summary, score);
+    if (provisional) tile.append(el("span", "history-status provisional", "PROVISIONAL"));
+    tile.append(el("span", "history-week-open", "VIEW AWARDS  ↗"));
     tile.onclick = () => {
       dialogTitle.textContent = stageLabel + " · Players of the Week";
       dialogSubtitle.textContent = provisional ? "Provisional data · figures may not include every scheduled fixture" : "Award winners and performance summaries";
       dialogContent.replaceChildren();
       const cards = el("div", "history-award-grid");
-      cards.append(historyAwardCard(batter, "batter"), historyAwardCard(bowler, "bowler"));
+      if (hasDivisionAwards) {
+        cards.append(
+          historyAwardCard(weeklyDivisionAward(week, "batter", "Division One"), "batter", "DIVISION 1 BATTER OF THE WEEK"),
+          historyAwardCard(weeklyDivisionAward(week, "bowler", "Division One"), "bowler", "DIVISION 1 BOWLER OF THE WEEK"),
+          historyAwardCard(weeklyDivisionAward(week, "batter", "Division Two"), "batter", "DIVISION 2 BATTER OF THE WEEK"),
+          historyAwardCard(weeklyDivisionAward(week, "bowler", "Division Two"), "bowler", "DIVISION 2 BOWLER OF THE WEEK")
+        );
+      } else {
+        cards.append(historyAwardCard(batter, "batter"), historyAwardCard(bowler, "bowler"));
+      }
       dialogContent.append(cards);
       if (typeof dialog.showModal === "function") dialog.showModal();
     };
     container.append(tile);
   }
 }
-function historyAwardCard(award, role) {
+
+function historyAwardCard(award, role, label) {
   const awarded = award && award.status === "Awarded" && award.player;
   const card = el("article", "award-card history-award-card");
   const top = el("div", "award-top");
-  top.append(el("span", "award-label", role === "batter" ? "BATTER OF THE WEEK" : "BOWLER OF THE WEEK"));
+  top.append(el("span", "award-label", label || (role === "batter" ? "BATTER OF THE WEEK" : "BOWLER OF THE WEEK")));
   top.append(el("span", role === "batter" ? "award-symbol bat-icon" : "award-symbol ball-icon"));
   const player = el("div", "award-player");
   player.append(el("h3", "", awarded ? award.player : "No qualifying performance"));
