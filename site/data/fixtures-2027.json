@@ -1,0 +1,286 @@
+{
+  "season": 2027,
+  "source": "ECB published men's domestic fixture schedules",
+  "fixtures": [
+    {
+      "date": "2027-04-02",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Essex",
+      "away": "Yorkshire",
+      "venue": "Ambassador Cruise Line Ground"
+    },
+    {
+      "date": "2027-04-02",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Glamorgan",
+      "away": "Surrey",
+      "venue": "Sophia Gardens"
+    },
+    {
+      "date": "2027-04-02",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Gloucestershire",
+      "away": "Lancashire",
+      "venue": "Seat Unique Stadium"
+    },
+    {
+      "date": "2027-04-02",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Leicestershire",
+      "away": "Hampshire",
+      "venue": "Uptonsteel Grace Road"
+    },
+    {
+      "date": "2027-04-02",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Middlesex",
+      "away": "Derbyshire",
+      "venue": "Lord's"
+    },
+    {
+      "date": "2027-04-02",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Northamptonshire",
+      "away": "Worcestershire",
+      "venue": "cinch County Ground"
+    },
+    {
+      "date": "2027-04-02",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Nottinghamshire",
+      "away": "Kent",
+      "venue": "Trent Bridge"
+    },
+    {
+      "date": "2027-04-02",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Somerset",
+      "away": "Warwickshire",
+      "venue": "The Cooper Associates County Ground"
+    },
+    {
+      "date": "2027-04-02",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Sussex",
+      "away": "Durham",
+      "venue": "The County Ground, Hove"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Derbyshire",
+      "away": "Gloucestershire",
+      "venue": "The OurCoop County Ground"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Durham",
+      "away": "Nottinghamshire",
+      "venue": "Banks Homes Riverside"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Hampshire",
+      "away": "Northamptonshire",
+      "venue": "Utilita Bowl"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Kent",
+      "away": "Somerset",
+      "venue": "The St Lawrence Ground"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Lancashire",
+      "away": "Worcestershire",
+      "venue": "Emirates Old Trafford Cricket Ground"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Middlesex",
+      "away": "Leicestershire",
+      "venue": "Lord's"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Surrey",
+      "away": "Sussex",
+      "venue": "The Kia Oval"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Warwickshire",
+      "away": "Essex",
+      "venue": "Edgbaston"
+    },
+    {
+      "date": "2027-04-09",
+      "time": "TIME TBC",
+      "competition": "county-championship",
+      "home": "Yorkshire",
+      "away": "Glamorgan",
+      "venue": "Headingley"
+    },
+    {
+      "date": "2027-05-21",
+      "time": "TIME TBC",
+      "competition": "t20-blast",
+      "home": "Bristol Lions",
+      "away": "Durham",
+      "venue": "Seat Unique Stadium"
+    },
+    {
+      "date": "2027-05-21",
+      "time": "TIME TBC",
+      "competition": "t20-blast",
+      "home": "Derbyshire Falcons",
+      "away": "Middlesex",
+      "venue": "The OurCoop County Ground"
+    },
+    {
+      "date": "2027-05-21",
+      "time": "TIME TBC",
+      "competition": "t20-blast",
+      "home": "Hampshire Hawks",
+      "away": "Northamptonshire Steelbacks",
+      "venue": "Utilita Bowl"
+    },
+    {
+      "date": "2027-05-21",
+      "time": "TIME TBC",
+      "competition": "t20-blast",
+      "home": "Kent Spitfires",
+      "away": "Surrey",
+      "venue": "The St Lawrence Ground"
+    },
+    {
+      "date": "2027-05-21",
+      "time": "TIME TBC",
+      "competition": "t20-blast",
+      "home": "Lancashire Lightning",
+      "away": "Leicestershire Foxes",
+      "venue": "Emirates Old Trafford Cricket Ground"
+    },
+    {
+      "date": "2027-05-21",
+      "time": "TIME TBC",
+      "competition": "t20-blast",
+      "home": "Nottinghamshire Outlaws",
+      "away": "Yorkshire",
+      "venue": "Trent Bridge"
+    },
+    {
+      "date": "2027-05-21",
+      "time": "TIME TBC",
+      "competition": "t20-blast",
+      "home": "Sussex Sharks",
+      "away": "Essex",
+      "venue": "The County Ground, Hove"
+    },
+    {
+      "date": "2027-05-21",
+      "time": "TIME TBC",
+      "competition": "t20-blast",
+      "home": "Warwickshire Bears",
+      "away": "Glamorgan",
+      "venue": "Edgbaston"
+    },
+    {
+      "date": "2027-05-21",
+      "time": "TIME TBC",
+      "competition": "t20-blast",
+      "home": "Worcestershire Rapids",
+      "away": "Somerset",
+      "venue": "New Road"
+    },
+    {
+      "date": "2027-08-03",
+      "time": "TIME TBC",
+      "competition": "one-day-cup",
+      "home": "Essex",
+      "away": "Yorkshire",
+      "venue": "Ambassador Cruise Line Ground"
+    },
+    {
+      "date": "2027-08-03",
+      "time": "TIME TBC",
+      "competition": "one-day-cup",
+      "home": "Gloucestershire",
+      "away": "Leicestershire",
+      "venue": "Cheltenham"
+    },
+    {
+      "date": "2027-08-03",
+      "time": "TIME TBC",
+      "competition": "one-day-cup",
+      "home": "Hampshire",
+      "away": "Derbyshire",
+      "venue": "Utilita Bowl"
+    },
+    {
+      "date": "2027-08-03",
+      "time": "TIME TBC",
+      "competition": "one-day-cup",
+      "home": "Somerset",
+      "away": "Nottinghamshire",
+      "venue": "The Cooper Associates County Ground"
+    },
+    {
+      "date": "2027-08-03",
+      "time": "TIME TBC",
+      "competition": "one-day-cup",
+      "home": "Worcestershire",
+      "away": "Lancashire",
+      "venue": "New Road"
+    },
+    {
+      "date": "2027-08-04",
+      "time": "TIME TBC",
+      "competition": "one-day-cup",
+      "home": "Glamorgan",
+      "away": "Kent",
+      "venue": "Neath"
+    },
+    {
+      "date": "2027-08-04",
+      "time": "TIME TBC",
+      "competition": "one-day-cup",
+      "home": "Surrey",
+      "away": "Middlesex",
+      "venue": "The Kia Oval"
+    },
+    {
+      "date": "2027-08-04",
+      "time": "TIME TBC",
+      "competition": "one-day-cup",
+      "home": "Warwickshire",
+      "away": "Durham",
+      "venue": "Rugby School"
+    }
+  ]
+}
