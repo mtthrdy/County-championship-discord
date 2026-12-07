@@ -1,0 +1,197 @@
+{
+  "competition": "County Championship",
+  "grounds": [
+    {
+      "venue": "College Ground, Cheltenham",
+      "matches": 2,
+      "innings": 6,
+      "average_innings_score": 363.83,
+      "average_run_rate": 3.818,
+      "average_wickets_per_innings": 8.33
+    },
+    {
+      "venue": "County Ground, Bristol",
+      "matches": 5,
+      "innings": 19,
+      "average_innings_score": 294.21,
+      "average_run_rate": 3.629,
+      "average_wickets_per_innings": 8.74
+    },
+    {
+      "venue": "County Ground, Northampton",
+      "matches": 7,
+      "innings": 26,
+      "average_innings_score": 302.65,
+      "average_run_rate": 3.68,
+      "average_wickets_per_innings": 8.81
+    },
+    {
+      "venue": "Edgbaston",
+      "matches": 7,
+      "innings": 23,
+      "average_innings_score": 298.3,
+      "average_run_rate": 3.43,
+      "average_wickets_per_innings": 7.91
+    },
+    {
+      "venue": "Grace Road, Leicester",
+      "matches": 7,
+      "innings": 23,
+      "average_innings_score": 306.78,
+      "average_run_rate": 3.689,
+      "average_wickets_per_innings": 8.13
+    },
+    {
+      "venue": "Headingley",
+      "matches": 4,
+      "innings": 15,
+      "average_innings_score": 259.93,
+      "average_run_rate": 3.475,
+      "average_wickets_per_innings": 9.13
+    },
+    {
+      "venue": "Lord's",
+      "matches": 6,
+      "innings": 22,
+      "average_innings_score": 283.5,
+      "average_run_rate": 3.271,
+      "average_wickets_per_innings": 8.73
+    },
+    {
+      "venue": "Merchant Taylors' School Ground, Northwood",
+      "matches": 1,
+      "innings": 3,
+      "average_innings_score": 381,
+      "average_run_rate": 3.6,
+      "average_wickets_per_innings": 9.33
+    },
+    {
+      "venue": "New Road, Worcester",
+      "matches": 7,
+      "innings": 28,
+      "average_innings_score": 194.96,
+      "average_run_rate": 3.222,
+      "average_wickets_per_innings": 9
+    },
+    {
+      "venue": "North Marine Road Ground, Scarborough",
+      "matches": 2,
+      "innings": 6,
+      "average_innings_score": 356,
+      "average_run_rate": 3.322,
+      "average_wickets_per_innings": 8.33
+    },
+    {
+      "venue": "Old Trafford",
+      "matches": 6,
+      "innings": 20,
+      "average_innings_score": 306.9,
+      "average_run_rate": 3.352,
+      "average_wickets_per_innings": 8.35
+    },
+    {
+      "venue": "Queen's Park, Chesterfield",
+      "matches": 1,
+      "innings": 4,
+      "average_innings_score": 321.25,
+      "average_run_rate": 4.043,
+      "average_wickets_per_innings": 9
+    },
+    {
+      "venue": "Riverside Ground, Chester-le-Street",
+      "matches": 7,
+      "innings": 24,
+      "average_innings_score": 323.92,
+      "average_run_rate": 3.637,
+      "average_wickets_per_innings": 8.54
+    },
+    {
+      "venue": "Sophia Gardens, Cardiff",
+      "matches": 7,
+      "innings": 27,
+      "average_innings_score": 269.26,
+      "average_run_rate": 3.405,
+      "average_wickets_per_innings": 8.26
+    },
+    {
+      "venue": "St Lawrence Ground, Canterbury",
+      "matches": 7,
+      "innings": 23,
+      "average_innings_score": 341.96,
+      "average_run_rate": 3.81,
+      "average_wickets_per_innings": 8.3
+    },
+    {
+      "venue": "Stanley Park, Blackpool",
+      "matches": 1,
+      "innings": 3,
+      "average_innings_score": 447,
+      "average_run_rate": 3.753,
+      "average_wickets_per_innings": 9
+    },
+    {
+      "venue": "The County Ground, Chelmsford",
+      "matches": 7,
+      "innings": 24,
+      "average_innings_score": 312.08,
+      "average_run_rate": 3.261,
+      "average_wickets_per_innings": 8.25
+    },
+    {
+      "venue": "The County Ground, Derby",
+      "matches": 6,
+      "innings": 19,
+      "average_innings_score": 293.84,
+      "average_run_rate": 3.442,
+      "average_wickets_per_innings": 8
+    },
+    {
+      "venue": "The County Ground, Hove",
+      "matches": 7,
+      "innings": 24,
+      "average_innings_score": 281.46,
+      "average_run_rate": 3.439,
+      "average_wickets_per_innings": 8.62
+    },
+    {
+      "venue": "The County Ground, Taunton",
+      "matches": 7,
+      "innings": 23,
+      "average_innings_score": 279.17,
+      "average_run_rate": 3.285,
+      "average_wickets_per_innings": 8.61
+    },
+    {
+      "venue": "The Oval",
+      "matches": 7,
+      "innings": 26,
+      "average_innings_score": 291.04,
+      "average_run_rate": 3.546,
+      "average_wickets_per_innings": 8.46
+    },
+    {
+      "venue": "The Rose Bowl, Southampton",
+      "matches": 7,
+      "innings": 24,
+      "average_innings_score": 263.62,
+      "average_run_rate": 3.175,
+      "average_wickets_per_innings": 7.83
+    },
+    {
+      "venue": "Trent Bridge",
+      "matches": 7,
+      "innings": 26,
+      "average_innings_score": 289.88,
+      "average_run_rate": 3.438,
+      "average_wickets_per_innings": 8.08
+    },
+    {
+      "venue": "York Cricket Club",
+      "matches": 1,
+      "innings": 4,
+      "average_innings_score": 249.75,
+      "average_run_rate": 2.978,
+      "average_wickets_per_innings": 7.5
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+name: Build County Championship Ground and Bowling Analysis
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+    paths:
+      - 'player_of_week/ground_bowling_analysis.py'
+      - 'player_of_week/test_ground_bowling_analysis.py'
+      - 'data/ground-bowling-analysis/**'
+      - 'data/bowling_styles.csv'
+      - '.github/workflows/county-championship-analysis.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: county-ground-bowling-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Validate analysis engine
+        run: |
+          python3 -m py_compile player_of_week/ground_bowling_analysis.py
+          python3 -m unittest player_of_week.test_ground_bowling_analysis -v
+          python3 - <<'PY'
+          import csv
+          from pathlib import Path
+          with Path("data/bowling_styles.csv").open(newline="", encoding="utf-8") as f:
+              reader = csv.DictReader(f)
+              required = {"player_id", "player_name", "type", "style", "source", "checked_on"}
+              if set(reader.fieldnames or []) != required:
+                  raise SystemExit("Bowling style mapping has an unexpected schema.")
+          PY
+
+      - name: Download Cricsheet County Championship archive
+        run: |
+          curl --fail --location --retry 3 --retry-delay 5 \
+            https://cricsheet.org/downloads/cch_json.zip \
+            --output /tmp/cch_json.zip
+          mkdir -p /tmp/cch_json
+          unzip -q /tmp/cch_json.zip -d /tmp/cch_json
+
+      - name: Build 2025 and 2026 analysis datasets
+        run: |
+          for season in 2025 2026; do
+            python3 player_of_week/ground_bowling_analysis.py \
+              --season "$season" \
+              --archive-dir /tmp/cch_json \
+              --styles data/bowling_styles.csv \
+              --output-dir "/tmp/county-analysis/$season"
+          done
+
+      - name: Save analysis datasets for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: county-championship-ground-bowling-analysis
+          path: /tmp/county-analysis/
+          if-no-files-found: error
+
+      - name: Publish analysis datasets
+        if: github.ref == 'refs/heads/main'
+        run: |
+          for season in 2025 2026; do
+            target="site/data/analysis/county-championship/$season"
+            mkdir -p "$target"
+            cp "/tmp/county-analysis/$season/ground-summary.json" "$target/"
+            cp "/tmp/county-analysis/$season/ground-innings.json" "$target/"
+            cp "/tmp/county-analysis/$season/bowling-types.json" "$target/"
+            cp "/tmp/county-analysis/$season/metadata.json" "$target/"
+            cp "/tmp/county-analysis/$season/unclassified-bowlers.csv" "$target/"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/analysis/county-championship/
+          if git diff --cached --quiet; then
+            echo "Analysis datasets are already up to date."
+          else
+            git commit -m "Publish County Championship ground and bowling analysis"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push
+          fi

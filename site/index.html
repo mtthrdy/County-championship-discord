@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Special+Elite&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=season-form-3">
+  <link rel="stylesheet" href="styles.css?v=deck-check-1">
 </head>
 <body>
   <header class="topbar">
@@ -133,6 +133,16 @@
       <div class="search-control"><span aria-hidden="true">⌕</span><input id="player-query" type="search" placeholder="e.g. Tom Abell or Somerset" autocomplete="off"><button id="clear-search" type="button">Clear</button></div>
       <div id="search-results" class="search-results" aria-live="polite"><p class="muted">Search the season's player records.</p></div>
     </section>
+
+    <section class="section deck-check-section" id="deck-check" aria-labelledby="deck-check-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE GROUNDS</p><h2 id="deck-check-heading">Deck Check</h2></div>
+        <span class="section-note" id="deck-check-meta">Season ground averages</span>
+      </div>
+      <p class="deck-check-intro">A snapshot of how each County Championship ground played this season, based on completed innings in the Cricsheet ball-by-ball data.</p>
+      <div id="deck-check-grid" class="deck-check-grid" aria-live="polite"><p class="muted">Loading ground data…</p></div>
+      <p class="table-footnote" id="deck-check-note">Figures are descriptive season averages, not a pitch rating. Grounds with fewer matches have a smaller sample size.</p>
+    </section>
   </main>
   <p id="season-disclaimer" class="season-disclaimer" hidden>2026 season data notice: Derbyshire v Middlesex (Gameweek 12) is missing complete innings delivery data and is excluded from the calculations. The 2026 rankings are provisional and may change if the missing data becomes available.</p>
   <footer><span id="footer-competition">COUNTY CHAMPIONSHIP · PLAYER RATINGS</span><a href="how-it-works.html">Scoring methodology</a><span>Data: Cricsheet</span></footer>
@@ -162,6 +172,6 @@
       <div id="scorecard-content" class="scorecard-content"></div>
     </div>
   </dialog>
-  <script src="app.js?v=season-form-3"></script>
+  <script src="app.js?v=deck-check-1"></script>
 </body>
 </html>

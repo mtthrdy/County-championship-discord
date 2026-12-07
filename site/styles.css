@@ -1408,3 +1408,22 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
 .form-score{border:0;cursor:pointer;appearance:none;-webkit-appearance:none;transition:filter .15s ease,transform .15s ease}
 .form-score:hover{filter:brightness(.92);transform:translateY(-1px)}
 .form-score:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+
+
+/* Deck Check: editorial ground cards, season-scoped County Championship data. */
+.deck-check-section{padding-bottom:64px}
+.deck-check-intro{max-width:720px;color:var(--muted);font-size:12px;line-height:1.65;margin:-5px 0 20px}
+.deck-check-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.deck-card{min-width:0;background:var(--panel);border:1px solid var(--line);padding:17px 17px 14px}
+.deck-card-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;min-height:58px}
+.deck-card-identity{min-width:0}
+.deck-card h3{font-family:"Barlow Condensed",sans-serif;font-size:21px;line-height:1.08;font-weight:700;margin:0;overflow-wrap:anywhere}
+.deck-county{font-size:11px;color:var(--muted);margin:5px 0 0}
+.deck-sample{flex:none;color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:9px;line-height:1.5;text-align:right}
+.deck-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.deck-metric{display:flex;flex-direction:column;gap:5px;min-width:0}
+.deck-metric span{font-size:8px;letter-spacing:.08em;color:var(--muted);line-height:1.2}
+.deck-metric strong{font-family:"IBM Plex Mono",monospace;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
+.deck-small{font-size:9px;color:var(--muted);margin:11px 0 0}
+@media(max-width:850px){.deck-check-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.deck-check-grid{grid-template-columns:1fr}.deck-card{padding:15px}.deck-card-header{min-height:0}.deck-metric strong{font-size:16px}}
