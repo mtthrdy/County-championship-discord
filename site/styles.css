@@ -1373,3 +1373,23 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
     hyphens:none;
   }
 }
+
+
+/* Historic award tiles lead with the overall Player of the Week. */
+.history-week-tile{position:relative;min-height:154px;padding:17px 17px 15px;gap:8px}
+.history-week-summary{display:flex;flex-direction:column;gap:3px;min-width:0;padding-right:54px}
+.history-week-player{font-family:"Barlow Condensed",sans-serif;font-size:21px;line-height:1.12;font-weight:700;overflow-wrap:anywhere}
+.history-week-county{font-size:11px;color:var(--muted)}
+.history-week-score{position:absolute;top:17px;right:16px;display:flex;flex-direction:column;align-items:flex-end;color:var(--green)}
+.history-week-score strong{font-family:"IBM Plex Mono",monospace;font-size:19px;line-height:1.1}
+.history-week-score span{font-size:8px;color:var(--muted)}
+.history-week-tile>.history-status{align-self:flex-start;margin-top:4px}
+.history-dialog .history-award-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.history-dialog .history-award-card{min-width:0}
+@media(max-width:520px){
+ .history-week-tile{min-height:138px;padding:13px 11px 12px;gap:7px}
+ .history-week-player{font-size:18px}
+ .history-week-score{top:14px;right:11px}
+ .history-week-score strong{font-size:16px}
+ .history-dialog .history-award-grid{grid-template-columns:1fr}
+}
