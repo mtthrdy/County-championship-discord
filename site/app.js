@@ -118,7 +118,8 @@ function awardJustification(award, role) {
   const surname = String(award.player).trim().split(/\s+/).pop();
   const season = String(award.season);
   const week = String(award.gameweek);
-  const details = gameweekDetails?.[season]?.[week]?.[role];
+  const weekDetails = gameweekDetails?.[season]?.[week];
+  const details = weekDetails?.players?.[`${role}|${award.player_id}|${award.team}`] || weekDetails?.[role];
   const innings = Array.isArray(details?.innings) ? details.innings : [];
   const score = Number(award.rating);
   const scoreText = Number.isFinite(score) ? score.toFixed(2) : null;
@@ -250,10 +251,10 @@ function renderAwards(rows) {
         .sort((a, b) => Number(b.rating) - Number(a.rating))[0] || null;
       const overallRole = overall?.award === "Bowler of the Week" ? "bowler" : "batter";
       showAward("overall-award", overall, overallRole);
-      showAward("batter-award", weeklyDivisionAward(latestWeek, "batter", "Division One"), "batter", false);
-      showAward("bowler-award", weeklyDivisionAward(latestWeek, "bowler", "Division One"), "bowler", false);
-      showAward("div2-batter-award", weeklyDivisionAward(latestWeek, "batter", "Division Two"), "batter", false);
-      showAward("div2-bowler-award", weeklyDivisionAward(latestWeek, "bowler", "Division Two"), "bowler", false);
+      showAward("batter-award", weeklyDivisionAward(latestWeek, "batter", "Division One"), "batter");
+      showAward("bowler-award", weeklyDivisionAward(latestWeek, "bowler", "Division One"), "bowler");
+      showAward("div2-batter-award", weeklyDivisionAward(latestWeek, "batter", "Division Two"), "batter");
+      showAward("div2-bowler-award", weeklyDivisionAward(latestWeek, "bowler", "Division Two"), "bowler");
     } else {
       showAward("batter-award", batter, "batter");
       showAward("bowler-award", bowler, "bowler");
@@ -301,7 +302,9 @@ function openAwardDetails(award, role) {
   const stageLabel = award.stage_label || (competitionKey === "county-championship" ? "Gameweek " + week : "Match period " + week);
   const detailRecord = gameweekDetails && gameweekDetails[season] && gameweekDetails[season][week]
     ? gameweekDetails[season][week] : null;
-  const details = detailRecord ? (detailRecord[role] || null) : null;
+  const details = detailRecord
+    ? (detailRecord.players?.[`${role}|${award.player_id}|${award.team}`] || detailRecord[role] || null)
+    : null;
   title.textContent = award.player + " · " + (role === "batter" ? "Batter" : "Bowler") + " of the Week";
   subtitle.textContent = (award.team || "County not recorded") + " · " + stageLabel + " · " + (award.data_status || "Data status unavailable");
   content.replaceChildren();
