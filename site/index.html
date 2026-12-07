@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Special+Elite&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=gowell-desktop-fullrow-16">
+  <link rel="stylesheet" href="styles.css?v=weekly-awards-grid-1">
 </head>
 <body>
   <header class="topbar">
@@ -52,14 +52,32 @@
         </div>
       </div>
       <div class="award-grid">
-        <article class="award-card" id="batter-award">
-          <div class="award-top"><span class="award-label">BATTER OF THE WEEK</span><span class="award-symbol bat-icon" aria-hidden="true"></span></div>
+        <article class="award-card award-card--overall" id="overall-award">
+          <div class="award-top"><span class="award-label">OVERALL PLAYER OF THE WEEK</span><span class="award-symbol crown-icon" aria-hidden="true">♛</span></div>
           <div class="award-player"><h3>—</h3><p>—</p></div>
           <div class="award-score"><strong>—</strong><span>/ 100</span></div>
           <p class="award-stats">Waiting for award data</p>
         </article>
-        <article class="award-card" id="bowler-award">
-          <div class="award-top"><span class="award-label">BOWLER OF THE WEEK</span><span class="award-symbol ball-icon" aria-hidden="true"></span></div>
+        <article class="award-card award-card--division" id="batter-award">
+          <div class="award-top"><span class="award-label">DIVISION 1 BATTER OF THE WEEK</span><span class="award-symbol bat-icon" aria-hidden="true"></span></div>
+          <div class="award-player"><h3>—</h3><p>—</p></div>
+          <div class="award-score"><strong>—</strong><span>/ 100</span></div>
+          <p class="award-stats">Waiting for award data</p>
+        </article>
+        <article class="award-card award-card--division" id="bowler-award">
+          <div class="award-top"><span class="award-label">DIVISION 1 BOWLER OF THE WEEK</span><span class="award-symbol ball-icon" aria-hidden="true"></span></div>
+          <div class="award-player"><h3>—</h3><p>—</p></div>
+          <div class="award-score"><strong>—</strong><span>/ 100</span></div>
+          <p class="award-stats">Waiting for award data</p>
+        </article>
+        <article class="award-card award-card--division award-card--division-two" id="div2-batter-award">
+          <div class="award-top"><span class="award-label">DIVISION 2 BATTER OF THE WEEK</span><span class="award-symbol bat-icon" aria-hidden="true"></span></div>
+          <div class="award-player"><h3>—</h3><p>—</p></div>
+          <div class="award-score"><strong>—</strong><span>/ 100</span></div>
+          <p class="award-stats">Waiting for award data</p>
+        </article>
+        <article class="award-card award-card--division award-card--division-two" id="div2-bowler-award">
+          <div class="award-top"><span class="award-label">DIVISION 2 BOWLER OF THE WEEK</span><span class="award-symbol ball-icon" aria-hidden="true"></span></div>
           <div class="award-player"><h3>—</h3><p>—</p></div>
           <div class="award-score"><strong>—</strong><span>/ 100</span></div>
           <p class="award-stats">Waiting for award data</p>
@@ -144,6 +162,6 @@
       <div id="scorecard-content" class="scorecard-content"></div>
     </div>
   </dialog>
-  <script src="app.js?v=season-navigation-2027-order-2"></script>
+  <script src="app.js?v=weekly-awards-grid-1"></script>
 </body>
 </html>
