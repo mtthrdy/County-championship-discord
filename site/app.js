@@ -12,6 +12,7 @@ let competition = COMPETITIONS[competitionKey];
 let seasonData = null;
 let playerIndex = [];
 let awards = [];
+let weeklyRatings = [];
 let gameweekDetails = {};
 let achievementIndex = new Map();
 let showIneligible = false;
@@ -171,7 +172,7 @@ function awardJustification(award, role) {
   return first + " " + second;
 }
 
-function showAward(targetId, award, role) {
+function showAward(targetId, award, role, interactive = true) {
   const card = document.getElementById(targetId);
   const name = card.querySelector(".award-player h3");
   const county = card.querySelector(".award-player p");
@@ -194,21 +195,67 @@ function showAward(targetId, award, role) {
     : `${award.wickets || 0} wickets · Average ${format(award.average)} · Economy ${format(award.economy)}`;
   const justification = awardJustification(award, role);
   if (justification) card.append(el("p", "award-justification", justification));
-  makeAwardCardInteractive(card, award, role);
+  makeAwardCardInteractive(card, interactive ? award : null, role);
+}
+function weeklyDivisionAward(gameweek, role, division) {
+  const season = Number(document.querySelector("#season-select").value);
+  const candidates = weeklyRatings.filter(row => Number(row.season) === season
+    && Number(row.gameweek) === Number(gameweek)
+    && row.role === role
+    && row.division === division
+    && (role === "batter" ? Number(row.runs) >= 50 : Number(row.wickets) >= 3));
+  candidates.sort((a, b) => {
+    const rating = Number(b.rating) - Number(a.rating);
+    if (rating) return rating;
+    if (role === "batter") return Number(b.runs) - Number(a.runs)
+      || Number(b.average || -1) - Number(a.average || -1)
+      || Number(b.strike_rate || -1) - Number(a.strike_rate || -1);
+    return Number(b.wickets) - Number(a.wickets)
+      || Number(a.average || Infinity) - Number(b.average || Infinity)
+      || Number(a.economy || Infinity) - Number(b.economy || Infinity);
+  });
+  const winner = candidates[0];
+  return winner ? {...winner, season, gameweek, status: "Awarded"} : null;
 }
 function renderAwards(rows) {
-  const seasonRows = rows.filter(row => Number(row.season) === Number(document.querySelector("#season-select").value));
+  const season = Number(document.querySelector("#season-select").value);
+  const seasonRows = rows.filter(row => Number(row.season) === season);
   const completed = seasonRows.filter(row => row.status === "Awarded");
+  const isCounty = competitionKey === "county-championship";
+  document.getElementById("overall-award").hidden = !isCounty;
+  document.getElementById("div2-batter-award").hidden = !isCounty;
+  document.getElementById("div2-bowler-award").hidden = !isCounty;
+  document.querySelector("#batter-award .award-label").textContent = isCounty ? "DIVISION 1 BATTER OF THE WEEK" : "BATTER OF THE WEEK";
+  document.querySelector("#bowler-award .award-label").textContent = isCounty ? "DIVISION 1 BOWLER OF THE WEEK" : "BOWLER OF THE WEEK";
+
   if (!completed.length) {
     document.querySelector("#gameweek-label").textContent = "No awards published yet";
+    if (isCounty) showAward("overall-award", null, "batter");
     showAward("batter-award", null, "batter");
     showAward("bowler-award", null, "bowler");
+    if (isCounty) {
+      showAward("div2-batter-award", null, "batter", false);
+      showAward("div2-bowler-award", null, "bowler", false);
+    }
   } else {
     const latestWeek = Math.max(...completed.map(row => Number(row.gameweek)));
     const weekRows = seasonRows.filter(row => Number(row.gameweek) === latestWeek);
-    document.querySelector("#gameweek-label").textContent = weekRows.find(row => row.stage_label)?.stage_label || (competitionKey === "county-championship" ? "Gameweek " + latestWeek : "Match period " + latestWeek);
-    showAward("batter-award", weekRows.find(row => row.award === "Batter of the Week"), "batter");
-    showAward("bowler-award", weekRows.find(row => row.award === "Bowler of the Week"), "bowler");
+    document.querySelector("#gameweek-label").textContent = weekRows.find(row => row.stage_label)?.stage_label || (isCounty ? "Gameweek " + latestWeek : "Match period " + latestWeek);
+    const batter = weekRows.find(row => row.award === "Batter of the Week");
+    const bowler = weekRows.find(row => row.award === "Bowler of the Week");
+    if (isCounty) {
+      const overall = [batter, bowler].filter(row => row && row.player)
+        .sort((a, b) => Number(b.rating) - Number(a.rating))[0] || null;
+      const overallRole = overall?.award === "Bowler of the Week" ? "bowler" : "batter";
+      showAward("overall-award", overall, overallRole);
+      showAward("batter-award", weeklyDivisionAward(latestWeek, "batter", "Division One"), "batter", false);
+      showAward("bowler-award", weeklyDivisionAward(latestWeek, "bowler", "Division One"), "bowler", false);
+      showAward("div2-batter-award", weeklyDivisionAward(latestWeek, "batter", "Division Two"), "batter", false);
+      showAward("div2-bowler-award", weeklyDivisionAward(latestWeek, "bowler", "Division Two"), "bowler", false);
+    } else {
+      showAward("batter-award", batter, "batter");
+      showAward("bowler-award", bowler, "bowler");
+    }
   }
   renderAwardHistory(seasonRows);
 }
@@ -621,12 +668,14 @@ async function loadSeason() {
   gameweekDetails = {};
   setStatus(`Loading ${season} data`);
   try {
-    const [seasonJson, playersJson, awardsCsv, detailsJson, achievementsJson] = await Promise.all([
+    const [seasonJson, playersJson, awardsCsv, detailsJson, achievementsJson, weeklyRatingsCsv] = await Promise.all([
       getJson(`${root}/season.json`), getJson(`${root}/players.json`),
       getText(typeof competition.awards === "function" ? competition.awards(season) : competition.awards), getJson(typeof competition.details === "function" ? competition.details(season) : competition.details),
-      getJson(`${root}/achievements.json`).catch(() => [])
+      getJson(`${root}/achievements.json`).catch(() => []),
+      competitionKey === "county-championship" && season === "2026" ? getText("data/weekly-ratings.csv").catch(() => "") : Promise.resolve("")
     ]);
     awards = parseCsv(awardsCsv);
+    weeklyRatings = parseCsv(weeklyRatingsCsv);
     gameweekDetails = detailsJson || {};
     seasonData = seasonJson;
     playerIndex = playersJson;
@@ -660,6 +709,7 @@ async function loadSeason() {
   } catch (error) {
     seasonData = null;
     playerIndex = [];
+    weeklyRatings = [];
     achievementIndex = new Map();
     const disclaimer = document.querySelector("#season-disclaimer");
     if (disclaimer) disclaimer.hidden = competitionKey !== "county-championship" || season !== "2026";
