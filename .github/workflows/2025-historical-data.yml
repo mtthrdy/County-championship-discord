@@ -1,0 +1,170 @@
+name: Build 2025 Historical Go Well Data
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'player_of_week/historical_engine.py'
+      - 'player_of_week/rating_engine.py'
+      - 'player_of_week/season_engine.py'
+      - 'player_of_week/achievement_engine.py'
+      - 'player_of_week/test_*.py'
+      - '.github/workflows/2025-historical-data.yml'
+      - 'site/app.js'
+      - 'site/index.html'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-historical-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Run established Go Well rating tests
+        run: python3 -m unittest discover -s player_of_week -p 'test_*.py' -v
+
+      - name: Download 2025 competition archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/2025/{county,t20,one-day,register}
+          curl --fail --location --retry 3 --retry-delay 5 https://cricsheet.org/downloads/cch_json.zip -o /tmp/2025/county.zip
+          curl --fail --location --retry 3 --retry-delay 5 https://cricsheet.org/downloads/ntb_json.zip -o /tmp/2025/t20.zip
+          curl --fail --location --retry 3 --retry-delay 5 https://cricsheet.org/downloads/rlc_json.zip -o /tmp/2025/one-day.zip
+          unzip -q /tmp/2025/county.zip -d /tmp/2025/county
+          unzip -q /tmp/2025/t20.zip -d /tmp/2025/t20
+          unzip -q /tmp/2025/one-day.zip -d /tmp/2025/one-day
+          curl --fail --location --retry 3 --retry-delay 5 https://cricsheet.org/register/people.csv -o /tmp/2025/register/people.csv
+          curl --fail --location --retry 3 --retry-delay 5 https://cricsheet.org/register/names.csv -o /tmp/2025/register/names.csv
+
+      - name: Build 2025 County Championship
+        run: |
+          python3 player_of_week/historical_engine.py \
+            --competition county-championship \
+            --data-dir /tmp/2025/county \
+            --register-dir /tmp/2025/register \
+            --output-dir /tmp/2025/output/county-championship
+
+      - name: Build 2025 T20 Blast
+        run: |
+          python3 player_of_week/historical_engine.py \
+            --competition t20-blast \
+            --data-dir /tmp/2025/t20 \
+            --register-dir /tmp/2025/register \
+            --output-dir /tmp/2025/output/t20-blast
+
+      - name: Build 2025 One-Day Cup
+        run: |
+          python3 player_of_week/historical_engine.py \
+            --competition one-day-cup \
+            --data-dir /tmp/2025/one-day \
+            --register-dir /tmp/2025/register \
+            --output-dir /tmp/2025/output/one-day-cup
+
+      - name: Calculate 2025 achievements
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 player_of_week/achievement_engine.py --archive /tmp/2025/county --players /tmp/2025/output/county-championship/players.json --awards /tmp/2025/output/county-championship/awards.csv --output /tmp/2025/output/county-championship/achievements.json --season 2025
+          python3 player_of_week/achievement_engine.py --archive /tmp/2025/t20 --players /tmp/2025/output/t20-blast/players.json --awards /tmp/2025/output/t20-blast/awards.csv --output /tmp/2025/output/t20-blast/achievements.json --season 2025
+          python3 player_of_week/achievement_engine.py --archive /tmp/2025/one-day --players /tmp/2025/output/one-day-cup/players.json --awards /tmp/2025/output/one-day-cup/awards.csv --output /tmp/2025/output/one-day-cup/achievements.json --season 2025
+
+      - name: Validate historical datasets and weekly award scorecards
+        run: |
+          python3 - <<'PY'
+          import csv, json
+          from pathlib import Path
+
+          expected = {
+              "county-championship": (126, 126),
+              "t20-blast": (133, 132),
+              "one-day-cup": (77, 75),
+          }
+          for competition, (scheduled, playable) in expected.items():
+              root = Path("/tmp/2025/output") / competition
+              season = json.loads((root / "season.json").read_text(encoding="utf-8"))
+              players = json.loads((root / "players.json").read_text(encoding="utf-8"))
+              details = json.loads((root / "gameweek-details.json").read_text(encoding="utf-8"))
+              achievements = json.loads((root / "achievements.json").read_text(encoding="utf-8"))
+              with (root / "awards.csv").open(encoding="utf-8", newline="") as f:
+                  awards = list(csv.DictReader(f))
+              if season.get("season") != 2025 or season.get("competition") is None:
+                  raise SystemExit(f"{competition}: incorrect season or competition identity")
+              if not players or not season.get("overall"):
+                  raise SystemExit(f"{competition}: empty player index or overall leaderboard")
+              if season.get("matches", {}).get("scheduled") != playable:
+                  raise SystemExit(f"{competition}: expected playable-match count not recorded")
+              if season.get("matches", {}).get("official_scheduled") != scheduled:
+                  raise SystemExit(f"{competition}: official fixture total not recorded")
+              if season.get("matches", {}).get("complete") != playable:
+                  raise SystemExit(f"{competition}: valid match count mismatch")
+              if len(achievements) != len(players):
+                  raise SystemExit(f"{competition}: achievement index does not cover all players")
+              for award in awards:
+                  if award.get("status") != "Awarded":
+                      continue
+                  role = "batter" if award["award"] == "Batter of the Week" else "bowler"
+                  card = details.get("2025", {}).get(award["gameweek"], {}).get(role)
+                  if not card or card.get("player") != award["player"] or card.get("team") != award["team"] or not card.get("innings"):
+                      raise SystemExit(f"{competition}: missing scorecard for {award['player']} ({award['stage_label']})")
+              print(f"{competition}: {season['status']} · {season['matches']['complete']}/{playable} playable matches · {len(players)} players · {len(awards)} weekly award rows · {len(achievements)} achievement records")
+          PY
+
+      - name: Save historical datasets for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: 2025-go-well-historical-datasets
+          path: /tmp/2025/output/
+          if-no-files-found: error
+
+      - name: Publish 2025 historical datasets
+        run: |
+          set -euo pipefail
+          for competition in county-championship t20-blast one-day-cup; do
+            mkdir -p "site/data/$competition/2025"
+            cp "/tmp/2025/output/$competition/"* "site/data/$competition/2025/"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/county-championship/2025 site/data/t20-blast/2025 site/data/one-day-cup/2025
+          if git diff --cached --quiet; then
+            echo "2025 historical datasets are already up to date."
+          else
+            git commit -m "Publish verified 2025 Go Well historical datasets"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site for deployment
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build-historical-data
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy Go Well
+        id: deployment
+        uses: actions/deploy-pages@v4
