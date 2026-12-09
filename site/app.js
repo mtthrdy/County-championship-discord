@@ -341,11 +341,11 @@ function openAwardDetails(award, role, titleContext = null) {
       } else if (role === "bowler" && innings.bowling) {
         const stats = innings.bowling;
         grid.append(
-          scorecardMetric("Overs", stats.overs),
-          scorecardMetric("Maidens", String(stats.maidens)),
-          scorecardMetric("Runs", String(stats.runs)),
           scorecardMetric("Wickets", String(stats.wickets)),
+          scorecardMetric("Runs", String(stats.runs)),
+          scorecardMetric("Overs", stats.overs),
           scorecardMetric("Economy", format(stats.economy)),
+          scorecardMetric("Maidens", String(stats.maidens)),
           scorecardMetric("Wides / no-balls", stats.wides + " / " + stats.no_balls)
         );
         card.append(grid);
