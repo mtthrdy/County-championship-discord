@@ -807,6 +807,7 @@ const FIXTURE_RATING_SOURCES = {
 };
 let fixtureRows = [];
 let fixtureRatingsByCompetition = {};
+const fixtureScorecardDetailsCache = new Map();
 
 function fixtureTeamKey(value) {
   const raw = String(value || "").toLowerCase().trim();
@@ -861,6 +862,48 @@ function formatFixtureDate(value) {
   const date = new Date(value + "T12:00:00");
   return date.toLocaleDateString("en-GB", {weekday:"short", day:"numeric", month:"short"});
 }
+async function openFixturePlayerScorecard(player, fixtureCompetition) {
+  if (!player) return;
+  const key = fixtureCompetition;
+  const season = String(player.season || (key === "county-championship" ? "2026" : "2026"));
+  const config = COMPETITIONS[key];
+  if (!config) return;
+  const cacheKey = key + "|" + season;
+  try {
+    if (!fixtureScorecardDetailsCache.has(cacheKey)) {
+      fixtureScorecardDetailsCache.set(cacheKey, getJson(config.details(season)));
+    }
+    const details = await fixtureScorecardDetailsCache.get(cacheKey);
+    const previous = { competitionKey, competition, gameweekDetails };
+    competitionKey = key;
+    competition = config;
+    gameweekDetails = details || {};
+    const role = player.role || "batter";
+    openAwardDetails({
+      ...player,
+      season: Number(season),
+      gameweek: Number(player.gameweek),
+      status: "Awarded",
+      data_status: player.data_status || "Complete",
+      stage_label: player.stage_label
+    }, role);
+    competitionKey = previous.competitionKey;
+    competition = previous.competition;
+    gameweekDetails = previous.gameweekDetails;
+  } catch (error) {
+    fixtureScorecardDetailsCache.delete(cacheKey);
+    console.error("Could not open fixture player scorecard:", error);
+    const content = document.querySelector("#scorecard-content");
+    const dialog = document.querySelector("#scorecard-dialog");
+    if (content && dialog && typeof dialog.showModal === "function") {
+      document.querySelector("#scorecard-title").textContent = player.player + " · Match scorecard";
+      document.querySelector("#scorecard-subtitle").textContent = player.team || "Player";
+      content.replaceChildren(el("p","empty-cell","The match scorecard is not available for this player yet."));
+      dialog.showModal();
+    }
+  }
+}
+
 function fixtureCompetitionLabel(key) {
   return key === "county-championship" ? "COUNTY CHAMPIONSHIP" : key === "t20-blast" ? "T20 BLAST" : "ONE DAY CUP";
 }
@@ -912,12 +955,17 @@ function renderFixtureTicker() {
             return item;
           }
           const playerInfo = el("div","fixture-watch-player-info");
+          const playerButton = el("button","fixture-watch-player-name fixture-watch-player-trigger",player.player);
+          playerButton.type = "button";
+          playerButton.addEventListener("click",() => openFixturePlayerScorecard(player,fixture.competition));
           playerInfo.append(
-            el("span","fixture-watch-player-name",player.player),
+            playerButton,
             el("span","fixture-watch-player-club",player.team || teamName)
           );
-          const recentScore = el("strong","fixture-watch-player-score",Number(player.rating).toFixed(1));
-          recentScore.setAttribute("aria-label","Most recent rating " + Number(player.rating).toFixed(1) + " out of 100");
+          const recentScore = el("button","fixture-watch-player-score fixture-watch-player-trigger",Number(player.rating).toFixed(1));
+          recentScore.type = "button";
+          recentScore.setAttribute("aria-label","Open " + player.player + "'s match scorecard · rating " + Number(player.rating).toFixed(1));
+          recentScore.addEventListener("click",() => openFixturePlayerScorecard(player,fixture.competition));
           item.append(playerInfo,recentScore);
           return item;
         };
