@@ -293,7 +293,7 @@ function scorecardMetric(label, value) {
   item.append(el("span", "scorecard-metric-label", label), el("strong", "", value));
   return item;
 }
-function openAwardDetails(award, role) {
+function openAwardDetails(award, role, titleContext = null) {
   const dialog = document.querySelector("#scorecard-dialog");
   const title = document.querySelector("#scorecard-title");
   const subtitle = document.querySelector("#scorecard-subtitle");
@@ -306,7 +306,7 @@ function openAwardDetails(award, role) {
   const details = detailRecord
     ? (detailRecord.players?.[`${role}|${award.player_id}|${award.team}`] || detailRecord[role] || null)
     : null;
-  title.textContent = award.player + " · " + (role === "batter" ? "Batter" : "Bowler") + " of the Week";
+  title.textContent = award.player + " · " + (titleContext || ((role === "batter" ? "Batter" : "Bowler") + " of the Week"));
   subtitle.textContent = (award.team || "County not recorded") + " · " + stageLabel + " · " + (award.data_status || "Data status unavailable");
   content.replaceChildren();
 
@@ -886,7 +886,7 @@ async function openFixturePlayerScorecard(player, fixtureCompetition) {
       status: "Awarded",
       data_status: player.data_status || "Complete",
       stage_label: player.stage_label
-    }, role);
+    }, role, "Last time out");
     competitionKey = previous.competitionKey;
     competition = previous.competition;
     gameweekDetails = previous.gameweekDetails;
