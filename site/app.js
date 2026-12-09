@@ -890,27 +890,34 @@ function renderFixtureTicker() {
         const competitionName = el("span","fixture-card-competition",fixtureCompetitionLabel(fixture.competition));
         const date = el("span","fixture-card-date",formatFixtureDate(fixture.date) + " · " + (fixture.time || "TIME TBC"));
         const teams = el("div","fixture-card-teams");
-        teams.append(el("strong","",fixture.home),el("span","fixture-card-vs","v"),el("strong","",fixture.away));
+        const homeRow = el("div","fixture-card-team-row");
+        homeRow.append(el("strong","fixture-card-team-name",fixture.home),el("span","fixture-card-vs","v"));
+        const awayRow = el("div","fixture-card-team-row");
+        awayRow.append(el("strong","fixture-card-team-name",fixture.away));
+        teams.append(homeRow,awayRow);
         const venue = el("p","fixture-card-venue",fixture.venue || "Ground TBC");
         const watch = el("div","fixture-card-watch");
-        watch.append(el("span","fixture-watch-label","PLAYERS TO WATCH"));
+        watch.append(el("span","fixture-watch-label","ONE TO WATCH FROM EACH TEAM"));
         const ratings = fixtureRatingsByCompetition[fixture.competition] || new Map();
         const homePlayer = ratings.get(fixtureTeamKey(fixture.home));
         const awayPlayer = ratings.get(fixtureTeamKey(fixture.away));
         const watchRow = el("div","fixture-watch-players");
-        const makeWatchPlayer = player => {
+        const makeWatchPlayer = (player, teamName) => {
           const item = el("div","fixture-watch-player");
           if (!player) {
-            item.append(el("span","fixture-watch-player-name","No recent rating"));
+            item.append(
+              el("span","fixture-watch-player-name","To be confirmed"),
+              el("span","fixture-watch-player-club",teamName)
+            );
             return item;
           }
           item.append(
             el("span","fixture-watch-player-name",player.player),
-            el("span","fixture-watch-player-club",(player.team || "Club TBC") + " · " + Number(player.rating).toFixed(1))
+            el("span","fixture-watch-player-club",player.team || teamName)
           );
           return item;
         };
-        watchRow.append(makeWatchPlayer(homePlayer),makeWatchPlayer(awayPlayer));
+        watchRow.append(makeWatchPlayer(homePlayer,fixture.home),makeWatchPlayer(awayPlayer,fixture.away));
         watch.append(watchRow);
         card.append(competitionName,date,teams,venue,watch);
         track.append(card);
