@@ -897,7 +897,7 @@ function renderFixtureTicker() {
         teams.append(homeRow,awayRow);
         const venue = el("p","fixture-card-venue",fixture.venue || "Ground TBC");
         const watch = el("div","fixture-card-watch");
-        watch.append(el("span","fixture-watch-label","ONE TO WATCH FROM EACH TEAM"));
+        watch.append(el("span","fixture-watch-label","ONES TO WATCH"));
         const ratings = fixtureRatingsByCompetition[fixture.competition] || new Map();
         const homePlayer = ratings.get(fixtureTeamKey(fixture.home));
         const awayPlayer = ratings.get(fixtureTeamKey(fixture.away));
@@ -911,10 +911,14 @@ function renderFixtureTicker() {
             );
             return item;
           }
-          item.append(
+          const playerInfo = el("div","fixture-watch-player-info");
+          playerInfo.append(
             el("span","fixture-watch-player-name",player.player),
             el("span","fixture-watch-player-club",player.team || teamName)
           );
+          const recentScore = el("strong","fixture-watch-player-score",Number(player.rating).toFixed(1));
+          recentScore.setAttribute("aria-label","Most recent rating " + Number(player.rating).toFixed(1) + " out of 100");
+          item.append(playerInfo,recentScore);
           return item;
         };
         watchRow.append(makeWatchPlayer(homePlayer,fixture.home),makeWatchPlayer(awayPlayer,fixture.away));
