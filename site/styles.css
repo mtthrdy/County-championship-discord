@@ -1468,3 +1468,9 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
 .fixture-watch-player-trigger{appearance:none;-webkit-appearance:none;border:0;padding:0;background:transparent;text-align:left;cursor:pointer;color:inherit}
 .fixture-watch-player-trigger:focus-visible{outline:2px solid var(--fixture-colour);outline-offset:2px;border-radius:2px}
 .fixture-watch-player-score.fixture-watch-player-trigger{background:#dfeadd;color:var(--green2,#315c4c)}
+
+
+/* Standard competition award cards follow the County Championship single-column mobile layout. */
+@media(max-width:520px){
+  .award-grid--standard{grid-template-columns:1fr}
+}
