@@ -2,6 +2,9 @@ name: County Website Watch
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/somerset-watch.yml"
   schedule:
     # Run at 09:00 Europe/London year-round; GitHub handles BST/GMT.
     - cron: "0 9 * * *"
