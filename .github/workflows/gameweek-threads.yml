@@ -8,10 +8,18 @@ on:
         required: false
         type: string
       force:
-        description: "Force a repost for testing (does not change posted-state)"
+        description: "Force a repost (publishes to Discord)"
         required: false
         default: false
         type: boolean
+      dry_run:
+        description: "Generate and validate the guide without publishing or changing posted-state"
+        required: false
+        default: false
+        type: boolean
+  push:
+    paths:
+      - ".github/workflows/gameweek-threads.yml"
   schedule:
     # Check each morning; the script only posts on the first day of a round.
     # 07:15 avoids the heavy load that can affect jobs at the top of the hour.
@@ -38,8 +46,9 @@ jobs:
       - name: Create gameweek thread
         env:
           GAMEWEEK_THREADS_WEBHOOK_URL: ${{ secrets.GAMEWEEK_THREADS_WEBHOOK_URL }}
-          GAMEWEEK_INPUT: ${{ inputs.gameweek }}
+          GAMEWEEK_INPUT: ${{ inputs.gameweek || (github.event_name == 'push' && '16') || '' }}
           FORCE_REPOST: ${{ inputs.force }}
+          DRY_RUN: ${{ inputs.dry_run || github.event_name == 'push' }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: |
           python3 - <<'PY'
@@ -51,7 +60,8 @@ jobs:
           from zoneinfo import ZoneInfo
 
           WEBHOOK = os.environ.get("GAMEWEEK_THREADS_WEBHOOK_URL", "").strip()
-          if not WEBHOOK:
+          DRY_RUN = os.environ.get("DRY_RUN", "").strip().lower() == "true"
+          if not WEBHOOK and not DRY_RUN:
               raise SystemExit("GAMEWEEK_THREADS_WEBHOOK_URL is not configured.")
 
           # 2026 Rothesay County Championship schedule, sourced from the ECB.
@@ -343,6 +353,15 @@ jobs:
           # Keep the useful-links section intact. Discord caps normal messages at 2,000 characters.
           if len(message) > 1900:
               raise SystemExit(f"Gameweek post is too long ({len(message)} characters). Shorten the body before posting.")
+
+          if DRY_RUN:
+              print("DRY RUN PASSED — guide generated and validated; nothing was sent to Discord.")
+              print(f"Gameweek: {gameweek} ({start} to {end})")
+              print(f"Character count: {len(message)}")
+              print("----- GENERATED GUIDE -----")
+              print(message)
+              print("----- END GENERATED GUIDE -----")
+              raise SystemExit(0)
 
           payload = json.dumps({
               "content": message,
