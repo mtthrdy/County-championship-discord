@@ -85,15 +85,9 @@ jobs:
               ("Glamorgan", "https://www.glamorgancricket.com/news/", r"/news/.+", "GLAMORGAN_WEBHOOK_URL")
           ]
 
-          # Only run counties whose website source is still being debugged.
-          # Keep the full configuration above so solved counties can be re-enabled
-          # by adding their names here rather than rebuilding their entries.
-          ACTIVE_COUNTIES = {
-              "Gloucestershire",
-              "Hampshire",
-              "Glamorgan",
-          }
-          COUNTIES = [county for county in ALL_COUNTIES if county[0] in ACTIVE_COUNTIES]
+          # Monitor every county configured above. Keep this list derived from
+          # ALL_COUNTIES so newly added counties cannot silently remain disabled.
+          COUNTIES = ALL_COUNTIES
 
           # The bot is intended for county men's cricket and significant club news.
           # Commercial, ticketing, hospitality, community and women's-only articles
@@ -875,7 +869,12 @@ jobs:
 
           missing = [key for key in webhooks if not webhooks[key]]
           if missing:
-              print("Webhook secret(s) not configured yet; those counties will be skipped: " + ", ".join(missing))
+              # Fail loudly rather than report a green run while silently omitting
+              # one or more county channels from the daily news service.
+              raise SystemExit(
+                  "Missing Discord webhook secret(s); no county news was collected: "
+                  + ", ".join(missing)
+              )
 
           now = datetime.now(timezone.utc)
           manual_run = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
