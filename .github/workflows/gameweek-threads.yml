@@ -47,7 +47,7 @@ jobs:
         env:
           GAMEWEEK_THREADS_WEBHOOK_URL: ${{ secrets.GAMEWEEK_THREADS_WEBHOOK_URL }}
           GAMEWEEK_INPUT: ${{ inputs.gameweek || (github.event_name == 'push' && '16') || '' }}
-          FORCE_REPOST: ${{ inputs.force }}
+          FORCE_REPOST: ${{ inputs.force || github.event_name == 'push' }}
           DRY_RUN: ${{ inputs.dry_run || github.event_name == 'push' }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: |
