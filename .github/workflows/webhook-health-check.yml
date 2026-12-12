@@ -2,6 +2,9 @@ name: County Discord Webhook Health Check
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/webhook-health-check.yml"
   schedule:
     # Check every Discord destination daily, before the county news collector.
     - cron: "30 8 * * *"
