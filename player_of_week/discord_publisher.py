@@ -96,34 +96,49 @@ def make_payload(gameweek):
     statuses = {r.get("data_status", "Unknown") for r in records}
     status = "Provisional" if "Provisional" in statuses else "Complete"
     labels = build_awards(gameweek)
-
     overall_label, overall_row, overall_role = labels[0]
-    sections = [
-        "# 🏏 PLAYERS OF THE WEEK",
-        f"**COUNTY CHAMPIONSHIP · GAMEWEEK {gameweek}**",
-        "---",
-        "## 👑 OVERALL PLAYER OF THE WEEK",
-        award_value(overall_row, overall_role),
-        "---",
-    ]
-    for label, row, role in labels[1:]:
-        sections.extend([
-            f"### {label.upper()}",
-            award_value(row, role),
-            "---",
-        ])
+    if not overall_row:
+        raise RuntimeError("No Overall Player of the Week is available.")
 
+    overall = award_value(overall_row, overall_role).replace("\\n", " · ")
+    content = (
+        f"# 🏏 PLAYERS OF THE WEEK · GAMEWEEK {gameweek}\\n"
+        f"## 👑 OVERALL PLAYER OF THE WEEK\\n{overall}\\n\\n"
+        "The four divisional award scorecards are shown below."
+    )
     if status == "Provisional":
-        footer = ("⚠️ **PROVISIONAL DATA** — some scheduled matches are missing or "
-                  "incomplete. These awards may change when the data is updated.")
+        content += "\\n\\n⚠️ **PROVISIONAL DATA** — these awards may change as match data is completed."
     else:
-        footer = "✅ **DATA COMPLETE** — all scheduled match data is complete for this gameweek."
+        content += "\\n\\n✅ **DATA COMPLETE** — all scheduled match data is complete for this gameweek."
+    content += "\\n*Go Well · County Championship player ratings · Cricsheet (ODC-BY 1.0)*"
 
-    sections.extend([footer, "*Go Well · County Championship player ratings · Data: Cricsheet (ODC-BY 1.0)*"])
-    content = "\n".join(sections)
+    screenshot_dir = Path(os.environ.get("POTW_SCREENSHOT_DIR", "/tmp/potw-scorecards"))
+    image_specs = [
+        ("division-1-batter.png", labels[1]),
+        ("division-1-bowler.png", labels[2]),
+        ("division-2-batter.png", labels[3]),
+        ("division-2-bowler.png", labels[4]),
+    ]
+    embeds = []
+    attachments = []
+    for index, (filename, (label, row, role)) in enumerate(image_specs):
+        path = screenshot_dir / filename
+        if not row or not path.is_file():
+            raise RuntimeError(f"Missing winner or Go Well scorecard screenshot: {filename}")
+        attachment_name = f"potw-{gameweek}-{filename}"
+        player = row.get("player", "Award winner")
+        embeds.append({
+            "title": f"{label} · {player}",
+            "image": {"url": f"attachment://{attachment_name}"},
+            "color": 0x315F4B,
+        })
+        attachments.append({"id": index, "filename": attachment_name, "description": f"{label}: {player}"})
     if len(content) > 2000:
         raise ValueError(f"Discord message exceeds 2,000 characters ({len(content)}).")
-    return {"content": content, "embeds": [], "allowed_mentions": {"parse": []}}, status
+    return {"content": content, "embeds": embeds, "attachments": attachments,
+            "allowed_mentions": {"parse": []}}, status
+
+
 
 
 def load_state():
@@ -137,23 +152,55 @@ def load_state():
 
 
 def deliver(payload, previous_message_id=None):
+    if not WEBHOOK:
+        raise SystemExit("DISCORD_POTW_WEBHOOK_URL is not configured.")
     base = WEBHOOK.split("?", 1)[0]
     if previous_message_id:
         url = base + "/messages/" + urllib.parse.quote(str(previous_message_id))
         method = "PATCH"
-        payload["allowed_mentions"] = {"parse": []}
     else:
         url = base + "?wait=true"
         method = "POST"
-    request = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json", "User-Agent": "GoWell-PlayerOfTheWeek/1.0"},
-        method=method)
-    with urllib.request.urlopen(request, timeout=25) as response:
-        body = response.read().decode("utf-8")
+
+    boundary = "----GoWellDiscordBoundary7MA4YWxkTrZu0gW"
+    parts = []
+    parts.append(
+        f"--{boundary}\\r\\n"
+        'Content-Disposition: form-data; name="payload_json"\\r\\n'
+        "Content-Type: application/json\\r\\n\\r\\n"
+        + json.dumps(payload).replace("\\r", "").replace("\\n", "") + "\\r\\n"
+    )
+    screenshot_dir = Path(os.environ.get("POTW_SCREENSHOT_DIR", "/tmp/potw-scorecards"))
+    for attachment in payload["attachments"]:
+        path = screenshot_dir / attachment["filename"].replace(
+            f'potw-{next(iter([x for x in ["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47","48","49","50"]))}-', ''
+        )
+        if not path.is_file():
+            # Resolve by the stable suffix in the attachment filename.
+            suffix = attachment["filename"].split("-", 2)[-1]
+            path = screenshot_dir / suffix
+        data = path.read_bytes()
+        parts.append(
+            f"--{boundary}\\r\\n"
+            f'Content-Disposition: form-data; name="files[{attachment["id"]}]"; filename="{attachment["filename"]}"\\r\\n'
+            "Content-Type: image/png\\r\\n\\r\\n"
+        )
+        parts.append(data)
+        parts.append("\\r\\n")
+    parts.append(f"--{boundary}--\\r\\n")
+    body = b""
+    for part in parts:
+        body += part if isinstance(part, bytes) else part.encode("utf-8")
+    request = urllib.request.Request(url, data=body, headers={
+        "Content-Type": f"multipart/form-data; boundary={boundary}",
+        "User-Agent": "GoWell-PlayerOfTheWeek/1.0"
+    }, method=method)
+    with urllib.request.urlopen(request, timeout=60) as response:
+        result = response.read().decode("utf-8")
         if response.status not in (200, 201, 204):
             raise RuntimeError(f"Discord returned HTTP {response.status}")
-        if body:
-            return json.loads(body).get("id") or previous_message_id
+        if result:
+            return json.loads(result).get("id") or previous_message_id
     return previous_message_id
 
 
@@ -170,7 +217,7 @@ def main():
     key = f"2026-{gameweek}"
     previous = state.get(key, {})
     print(f"Prepared five Go Well awards for 2026 Gameweek {gameweek} ({status}).")
-    print(payload["content"])
+    print(payload["content"])\n    print("Attaching four Go Well scorecard screenshots.")
     if DRY_RUN:
         print("DRY RUN — nothing sent to Discord.")
         return
