@@ -89,6 +89,17 @@ jobs:
             git push
           fi
 
+      - name: Prepare Go Well scorecard data
+        run: cp data/player-of-the-week/ratings.csv site/data/weekly-ratings.csv
+
+      - name: Install browser for Go Well scorecard capture
+        run: |
+          python3 -m pip install --upgrade playwright
+          python3 -m playwright install --with-deps chromium
+
+      - name: Capture the four divisional Go Well scorecards
+        run: python3 player_of_week/capture_scorecards.py
+
       - name: Publish or update the five Go Well awards in Discord
         env:
           DISCORD_POTW_WEBHOOK_URL: ${{ secrets.DISCORD_POTW_WEBHOOK_URL }}
