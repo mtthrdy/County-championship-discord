@@ -186,13 +186,19 @@ def deliver(payload, previous_message_id=None):
         "Content-Type": f"multipart/form-data; boundary={boundary}",
         "User-Agent": "GoWell-PlayerOfTheWeek/1.0"
     }, method=method)
-    with urllib.request.urlopen(request, timeout=60) as response:
-        result = response.read().decode("utf-8")
-        if response.status not in (200, 201, 204):
-            raise RuntimeError(f"Discord returned HTTP {response.status}")
-        if result:
-            return json.loads(result).get("id") or previous_message_id
-    return previous_message_id
+    try:
+        with urllib.request.urlopen(request, timeout=60) as response:
+            result = response.read().decode("utf-8")
+            if response.status not in (200, 201, 204):
+                raise RuntimeError(f"Discord returned HTTP {response.status}")
+            if result:
+                return json.loads(result).get("id") or previous_message_id
+        return previous_message_id
+    except urllib.error.HTTPError as error:
+        if method == "PATCH" and error.code == 404:
+            print("Stored Discord message no longer exists; creating a fresh Player of the Week post.")
+            return deliver(payload, None)
+        raise
 
 
 def main():
