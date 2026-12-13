@@ -208,7 +208,8 @@ def main():
     key = f"2026-{gameweek}"
     previous = state.get(key, {})
     print(f"Prepared five Go Well awards for 2026 Gameweek {gameweek} ({status}).")
-    print(payload["content"])\n    print("Attaching four Go Well scorecard screenshots.")
+    print(payload["content"])
+    print("Attaching four Go Well scorecard screenshots.")
     if DRY_RUN:
         print("DRY RUN — nothing sent to Discord.")
         return
