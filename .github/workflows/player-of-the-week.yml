@@ -88,3 +88,22 @@ jobs:
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push
           fi
+
+      - name: Publish or update the five Go Well awards in Discord
+        env:
+          DISCORD_POTW_WEBHOOK_URL: ${{ secrets.DISCORD_POTW_WEBHOOK_URL }}
+        run: |
+          python3 player_of_week/discord_publisher.py
+
+      - name: Save Discord post state
+        run: |
+          git add data/player-of-the-week/discord-post-state.json
+          if git diff --cached --quiet; then
+            echo "No Discord post state changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Track Discord Player of the Week post"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push
