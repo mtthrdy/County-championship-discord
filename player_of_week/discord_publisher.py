@@ -170,8 +170,7 @@ def main():
     key = f"2026-{gameweek}"
     previous = state.get(key, {})
     print(f"Prepared five Go Well awards for 2026 Gameweek {gameweek} ({status}).")
-    for field in payload["embeds"][0]["fields"]:
-        print(field["name"] + ": " + field["value"].replace("\n", " | "))
+    print(payload["content"])
     if DRY_RUN:
         print("DRY RUN — nothing sent to Discord.")
         return
