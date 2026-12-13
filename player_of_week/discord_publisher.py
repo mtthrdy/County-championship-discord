@@ -96,22 +96,34 @@ def make_payload(gameweek):
     statuses = {r.get("data_status", "Unknown") for r in records}
     status = "Provisional" if "Provisional" in statuses else "Complete"
     labels = build_awards(gameweek)
-    fields = []
-    for label, row, role in labels:
-        fields.append({"name": label, "value": award_value(row, role), "inline": True})
-    description = ("⚠️ **PROVISIONAL DATA** — some scheduled matches are missing or incomplete. "
-                   "These awards may change when the data is updated."
-                   if status == "Provisional" else
-                   "All scheduled match data is complete for this gameweek.")
-    return {
-        "embeds": [{
-            "title": f"🏏 Players of the Week · Gameweek {gameweek}",
-            "description": description,
-            "color": 0x315F4B if status == "Complete" else 0xC49A45,
-            "fields": fields,
-            "footer": {"text": "Go Well · County Championship player ratings · Data: Cricsheet (ODC-BY 1.0)"}
-        }]
-    }, status
+
+    overall_label, overall_row, overall_role = labels[0]
+    sections = [
+        "# 🏏 PLAYERS OF THE WEEK",
+        f"**COUNTY CHAMPIONSHIP · GAMEWEEK {gameweek}**",
+        "---",
+        "## 👑 OVERALL PLAYER OF THE WEEK",
+        award_value(overall_row, overall_role),
+        "---",
+    ]
+    for label, row, role in labels[1:]:
+        sections.extend([
+            f"### {label.upper()}",
+            award_value(row, role),
+            "---",
+        ])
+
+    if status == "Provisional":
+        footer = ("⚠️ **PROVISIONAL DATA** — some scheduled matches are missing or "
+                  "incomplete. These awards may change when the data is updated.")
+    else:
+        footer = "✅ **DATA COMPLETE** — all scheduled match data is complete for this gameweek."
+
+    sections.extend([footer, "*Go Well · County Championship player ratings · Data: Cricsheet (ODC-BY 1.0)*"])
+    content = "\\n".join(sections)
+    if len(content) > 2000:
+        raise ValueError(f"Discord message exceeds 2,000 characters ({len(content)}).")
+    return {"content": content, "allowed_mentions": {"parse": []}}, status
 
 
 def load_state():
