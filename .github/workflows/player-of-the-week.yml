@@ -85,7 +85,7 @@ jobs:
             echo "No new or changed player ratings to save."
           else
             git commit -m "Update County Championship player ratings"
-            git pull --rebase origin "$GITHUB_REF_NAME"
+            git pull --rebase -X theirs origin "$GITHUB_REF_NAME"
             git push
           fi
 
@@ -116,5 +116,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Track Discord Player of the Week post"
-          git pull --rebase origin "$GITHUB_REF_NAME"
+          git pull --rebase -X theirs origin "$GITHUB_REF_NAME"
           git push
