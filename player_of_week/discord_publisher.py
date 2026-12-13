@@ -120,10 +120,10 @@ def make_payload(gameweek):
         footer = "✅ **DATA COMPLETE** — all scheduled match data is complete for this gameweek."
 
     sections.extend([footer, "*Go Well · County Championship player ratings · Data: Cricsheet (ODC-BY 1.0)*"])
-    content = "\\n".join(sections)
+    content = "\n".join(sections)
     if len(content) > 2000:
         raise ValueError(f"Discord message exceeds 2,000 characters ({len(content)}).")
-    return {"content": content, "allowed_mentions": {"parse": []}}, status
+    return {"content": content, "embeds": [], "allowed_mentions": {"parse": []}}, status
 
 
 def load_state():
