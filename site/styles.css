@@ -1661,3 +1661,144 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
     letter-spacing:0!important;
   }
 }
+
+
+/* Mobile header: keep the brand and competition switch visible; nest secondary navigation. */
+.mobile-menu-toggle{display:none}
+@media(max-width:760px){
+  .topbar{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    grid-template-rows:auto auto!important;
+    align-items:stretch!important;
+    gap:10px!important;
+    padding:12px 14px!important;
+  }
+  .topbar>.brand{grid-column:1!important;grid-row:1!important;min-width:0!important}
+  .topbar>.header-controls{
+    grid-column:1!important;grid-row:2!important;
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) 44px!important;
+    grid-template-areas:"competitions toggle" "menu menu"!important;
+    grid-template-rows:auto auto!important;
+    align-items:center!important;
+    gap:8px!important;
+    min-width:0!important;
+  }
+  .topbar>.header-controls>.competition-switch{
+    grid-area:competitions!important;
+    display:flex!important;
+    flex-flow:row nowrap!important;
+    justify-content:stretch!important;
+    align-items:stretch!important;
+    width:100%!important;
+    min-width:0!important;
+    gap:6px!important;
+    margin:0!important;
+    padding:0!important;
+  }
+  .topbar>.header-controls>.competition-switch a{
+    display:flex!important;
+    flex:1 1 0!important;
+    min-width:0!important;
+    min-height:46px!important;
+    align-items:center!important;
+    justify-content:center!important;
+    padding:6px 4px!important;
+    font-family:"Barlow Condensed",sans-serif!important;
+    font-size:clamp(13px,3.7vw,16px)!important;
+    line-height:1.05!important;
+    text-align:center!important;
+    white-space:normal!important;
+  }
+  .mobile-menu-toggle{
+    grid-area:toggle!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    width:44px!important;
+    height:44px!important;
+    padding:0!important;
+    border:1px solid var(--green)!important;
+    border-radius:7px!important;
+    background:var(--panel)!important;
+    color:var(--green)!important;
+    font:700 23px/1 Inter,sans-serif!important;
+    cursor:pointer!important;
+  }
+  .mobile-menu-toggle:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+  .topbar .header-lower{
+    grid-area:menu!important;
+    display:none!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    gap:12px!important;
+    width:100%!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:12px!important;
+    border:1px solid var(--line)!important;
+    border-radius:8px!important;
+    background:var(--panel)!important;
+  }
+  .mobile-menu-toggle[aria-expanded="true"] + .header-lower{display:flex!important}
+  .topbar .header-lower>.site-links{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    justify-content:flex-start!important;
+    gap:0!important;
+    width:100%!important;
+    max-width:none!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:0!important;
+    overflow:visible!important;
+  }
+  .topbar .header-lower>.site-links a{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    min-height:46px!important;
+    width:100%!important;
+    padding:10px 4px!important;
+    border:0!important;
+    border-bottom:1px solid var(--line)!important;
+    border-radius:0!important;
+    font-family:"Barlow Condensed",sans-serif!important;
+    font-size:18px!important;
+    font-weight:600!important;
+    line-height:1.2!important;
+    white-space:normal!important;
+  }
+  .topbar .header-lower>.site-links a:last-child{border-bottom:0!important}
+  .topbar .header-lower>.site-links a.active{background:transparent!important;color:var(--green)!important}
+  .topbar .header-lower>.site-links a.active:after{display:none!important}
+  .topbar .header-lower>.season-picker{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    width:100%!important;
+    min-height:44px!important;
+    margin:0!important;
+    padding-top:10px!important;
+    border-top:1px solid var(--line)!important;
+    font-family:"Barlow Condensed",sans-serif!important;
+    font-size:13px!important;
+    font-weight:700!important;
+  }
+  .topbar .header-lower>.season-picker select{
+    flex:1 1 auto!important;
+    width:auto!important;
+    min-width:0!important;
+    min-height:42px!important;
+    margin-left:12px!important;
+    padding:7px 32px 7px 12px!important;
+    border:1px solid var(--green)!important;
+    border-radius:7px!important;
+    background:var(--panel)!important;
+    color:var(--green)!important;
+    font-family:"Barlow Condensed",sans-serif!important;
+    font-size:17px!important;
+  }
+}
