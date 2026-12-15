@@ -1814,3 +1814,16 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
     font-size:18px!important;
   }
 }
+
+
+/* Strong mobile refinements: clearly separate the fixtures ticker and enlarge nav labels. */
+@media(max-width:760px){
+  .fixture-ticker{margin-top:32px!important}
+  .topbar nav.competition-switch a,
+  .topbar .header-lower>.site-links a{font-size:20px!important}
+  .topbar .header-lower>.site-links a{
+    min-height:52px!important;
+    padding-top:12px!important;
+    padding-bottom:12px!important;
+  }
+}
