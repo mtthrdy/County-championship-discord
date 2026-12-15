@@ -566,8 +566,6 @@ function renderLeaderboard(data) {
   }
   const count = document.querySelector("#leaderboard-count");
   if (count) {
-    const wantedType = leaderboardView === "batters" ? "batter" : "bowler";
-    const divisionSource = divisionFilter === "all" ? sourceRows : sourceRows.filter(row => row.division === divisionFilter);
     const belowThreshold = disciplineKey
       ? rows.filter(row => row[disciplineKey].eligible === false).length
       : rows.filter(row => row.eligible === false).length;
@@ -1129,20 +1127,8 @@ async function init() {
     leaderboardView = button.dataset.view;
     document.querySelectorAll(".view-button").forEach(item => item.setAttribute("aria-pressed", String(item === button)));
     renderLeaderboard(seasonData);
-    document.querySelector("#leaderboard-note").textContent = leaderboardView === "overall"
-      ? (showIneligible ? "Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list." : "Rankings use the published eligibility and scoring rules.")
-      : `Ranked by ${leaderboardView === "batters" ? "batting" : "bowling"} rating. All-rounders are included where they have a qualifying ${leaderboardView === "batters" ? "batting" : "bowling"} record. Movement is not shown for discipline-only rankings.`;
+    document.querySelector("#leaderboard-note").textContent = "All players are shown, including those below the 75% appearance threshold. Eligibility is clearly marked; positions are recalculated across the full list.";
   }));
-  const toggle = document.querySelector("#toggle-ineligible");
-  if (toggle) toggle.addEventListener("click", () => {
-    showIneligible = !showIneligible;
-    toggle.textContent = showIneligible ? "Hide players below 75%" : "Show players below 75%";
-    toggle.setAttribute("aria-pressed", String(showIneligible));
-    renderLeaderboard(seasonData);
-    document.querySelector("#leaderboard-note").textContent = showIneligible
-      ? "Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list."
-      : "Rankings use the published scoring and eligibility rules.";
-  });
   document.querySelector("#player-query").addEventListener("input", event => renderSearch(event.target.value));
   document.querySelector("#clear-search").addEventListener("click", () => {
     const input = document.querySelector("#player-query");
