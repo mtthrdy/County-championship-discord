@@ -1802,3 +1802,15 @@ body[data-competition="one-day-cup"] .topbar>.brand .brand-mark.logo-one-day{dis
     font-size:17px!important;
   }
 }
+
+
+/* Mobile refinements: give the fixtures heading breathing room and match menu type to competition tabs. */
+@media(max-width:760px){
+  .fixture-ticker{margin-top:18px!important}
+  .topbar nav.competition-switch a{
+    font-size:18px!important;
+  }
+  .topbar .header-lower>.site-links a{
+    font-size:18px!important;
+  }
+}
