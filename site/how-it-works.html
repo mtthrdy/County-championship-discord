@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Special+Elite&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=gowell-desktop-fullrow-16">
+  <link rel="stylesheet" href="styles.css?v=mobile-nav-dropdown-1">
 </head>
 <body>
   <header class="topbar">
@@ -18,7 +18,8 @@
         <a data-competition="t20-blast" href="./?competition=t20-blast">T20 Blast</a>
         <a data-competition="one-day-cup" href="./?competition=one-day-cup">One Day Cup</a>
       </nav>
-      <div class="header-lower">
+      <button class="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu"><span aria-hidden="true">☰</span></button>
+      <div class="header-lower" id="mobile-menu">
         <nav class="site-links" aria-label="Site navigation">
           <a id="overview-link" href="./#overview">Overview</a>
           <a id="season-link" href="./#season">Player of the Season</a>
@@ -107,6 +108,22 @@ document.querySelectorAll("[data-competition]").forEach(link=>{const active=link
 for(const [id,anchor] of [["overview-link","#overview"],["season-link","#season"],["search-link","#search"]])document.querySelector("#"+id).href="./?competition="+key+anchor;
 document.querySelector("#back-link").href="./?competition="+key;
 if(key!=="county-championship"){const section=document.querySelector("#competition-methodology");section.replaceChildren();const heading=document.createElement("h2");heading.textContent=names[key]+" scoring methodology";const message=document.createElement("p");message.textContent="This competition has its own format-specific rating model. Its weekly award thresholds, percentile measures, season eligibility calculations and data validation rules will be published here alongside the verified 2026 historical dataset. County Championship rules are not applied to this competition.";const stages=document.createElement("p");stages.textContent=key==="t20-blast"?"Award periods are labelled by Group Stage week, followed by Quarter-finals and Finals Day: Semi-final 1, Semi-final 2 and Final.":"Award periods are labelled by Group Stage week, followed by Quarter-finals, Semi-finals and Final.";section.append(heading,message,stages);}
+</script>
+
+<script>
+(() => {
+  const toggle = document.querySelector('.mobile-menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  if (!toggle || !menu) return;
+  const closeMenu = () => { toggle.setAttribute('aria-expanded', 'false'); toggle.setAttribute('aria-label', 'Open navigation menu'); };
+  toggle.addEventListener('click', () => {
+    const open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    toggle.setAttribute('aria-label', open ? 'Open navigation menu' : 'Close navigation menu');
+  });
+  menu.addEventListener('click', event => { if (event.target.closest('a')) closeMenu(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
+})();
 </script>
 </body>
 </html>
