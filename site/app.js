@@ -15,7 +15,6 @@ let awards = [];
 let weeklyRatings = [];
 let gameweekDetails = {};
 let achievementIndex = new Map();
-let showIneligible = false;
 let leaderboardView = "overall";
 let divisionFilter = "all";
 let groundSummary = null;
@@ -547,15 +546,14 @@ function playerFormCell(row) {
 function renderLeaderboard(data) {
   const body = document.querySelector("#leaderboard-body");
   body.replaceChildren();
-  const sourceRows = showIneligible ? (data?.overall_all || data?.overall || []) : (data?.overall || []);
+  const sourceRows = data?.overall_all || data?.overall || [];
   const disciplineKey = leaderboardView === "batters" ? "batting" : leaderboardView === "bowlers" ? "bowling" : null;
   let rows = sourceRows;
   if (disciplineKey) {
     const wantedType = leaderboardView === "batters" ? "batter" : "bowler";
     rows = sourceRows
       .filter(row => (row.player_type === wantedType || row.player_type === "all-rounder")
-        && row[disciplineKey]
-        && (showIneligible || row[disciplineKey].eligible !== false))
+        && row[disciplineKey])
       .sort((a, b) => (Number(b[disciplineKey].rating) || 0) - (Number(a[disciplineKey].rating) || 0) || a.player.localeCompare(b.player));
   }
   if (divisionFilter !== "all") rows = rows.filter(row => row.division === divisionFilter);
@@ -570,13 +568,10 @@ function renderLeaderboard(data) {
   if (count) {
     const wantedType = leaderboardView === "batters" ? "batter" : "bowler";
     const divisionSource = divisionFilter === "all" ? sourceRows : sourceRows.filter(row => row.division === divisionFilter);
-    const eligibleCount = disciplineKey
-      ? divisionSource.filter(row => (row.player_type === wantedType || row.player_type === "all-rounder")
-        && row[disciplineKey] && row[disciplineKey].eligible !== false).length
-      : (divisionFilter === "all" ? (data?.overall || []).length : divisionSource.filter(row => row.eligible !== false).length);
-    count.textContent = showIneligible
-      ? `Showing ${rows.length} players, including ${Math.max(0, rows.length - eligibleCount)} below the 75% threshold.`
-      : `Showing all ${rows.length} qualifying ${disciplineKey === "batting" ? "batters" : disciplineKey === "bowling" ? "bowlers" : "players"}.`;
+    const belowThreshold = disciplineKey
+      ? rows.filter(row => row[disciplineKey].eligible === false).length
+      : rows.filter(row => row.eligible === false).length;
+    count.textContent = `Showing ${rows.length} ${disciplineKey === "batting" ? "batters" : disciplineKey === "bowling" ? "bowlers" : "players"}, including ${belowThreshold} below the 75% threshold.`;
   }
   for (const [index, row] of rows.entries()) {
     const discipline = disciplineKey ? row[disciplineKey] : null;
@@ -589,7 +584,7 @@ function renderLeaderboard(data) {
     const tr = document.createElement("tr");
     if (!eligible) tr.classList.add("ineligible-row");
     const cells = [
-       el("td", "position", String(disciplineKey || divisionFilter !== "all" ? index + 1 : row.rank ?? "—")),
+       el("td", "position", String(index + 1)),
       disciplineKey || divisionFilter !== "all" ? el("td", "movement movement-same", "—") : movementCell(row),
       playerNameCell(row),
       el("td", "county", row.team),
@@ -1051,14 +1046,10 @@ async function loadSeason() {
     renderAwards(awards);
     if (seasonData.status === "Provisional") {
       setStatus(`${season} season data is provisional · ${seasonData.matches.complete}/${seasonData.matches.scheduled} fixtures complete`, true);
-      document.querySelector("#leaderboard-note").textContent = showIneligible
-        ? "Provisional rankings. Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list."
-        : "Provisional rankings: incomplete fixtures are excluded and scores may change when data is updated.";
+      document.querySelector("#leaderboard-note").textContent = "Provisional rankings: all players are shown, including those below the 75% appearance threshold. Positions are recalculated across the full list; scores may change when data is updated.";
     } else {
       setStatus(`${season} season data complete`);
-      document.querySelector("#leaderboard-note").textContent = showIneligible
-        ? "Players below the 75% appearance threshold are included and highlighted; positions are recalculated across the full list."
-        : "Rankings use the published scoring and eligibility rules.";
+      document.querySelector("#leaderboard-note").textContent = "All players are shown, including those below the 75% appearance threshold. Positions are recalculated across the full list; eligibility remains clearly marked.";
     }
     renderSearch(document.querySelector("#player-query").value);
   } catch (error) {
@@ -1127,9 +1118,6 @@ async function init() {
   await loadSeason();
   document.querySelector("#season-select").addEventListener("change", () => {
     syncSeasonInUrl();
-    showIneligible = false;
-    const toggle = document.querySelector("#toggle-ineligible");
-    if (toggle) { toggle.textContent = "Show players below 75%"; toggle.setAttribute("aria-pressed", "false"); }
     loadSeason();
   });
   document.querySelectorAll("[data-division]").forEach(button => button.addEventListener("click", () => {
