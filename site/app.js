@@ -699,8 +699,13 @@ function renderSearch(query) {
     container.append(el("p", "muted", "Search the season's player records."));
     return;
   }
+  // Scorecard feeds sometimes provide initials rather than a player's
+  // commonly used name. Keep the source name/ID intact, but make key aliases
+  // searchable and use the familiar name in the search result.
+  const playerAliases = { "HC Brook": "Harry Brook" };
   const matches = playerIndex.filter(row =>
     (row.player || "").toLocaleLowerCase().includes(term) ||
+    (playerAliases[row.player] || "").toLocaleLowerCase().includes(term) ||
     (row.team || "").toLocaleLowerCase().includes(term)
   ).slice(0, 20);
   if (!matches.length) {
@@ -710,7 +715,7 @@ function renderSearch(query) {
   for (const row of matches) {
     const card = el("article", "player-result");
     const heading = el("h3", "search-player-heading");
-    heading.append(playerTypeIcon(row.player_type || (row.batting && row.bowling ? "all-rounder" : row.batting ? "batter" : "bowler")), document.createTextNode(row.player));
+    heading.append(playerTypeIcon(row.player_type || (row.batting && row.bowling ? "all-rounder" : row.batting ? "batter" : "bowler")), document.createTextNode(playerAliases[row.player] || row.player));
     card.append(heading);
     card.append(el("p", "subline", `${row.team}`));
     const achievements = achievementStrip(row);
