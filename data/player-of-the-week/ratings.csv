@@ -2540,7 +2540,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,11,batter,BBA Geddes,305c31f2,Middlesex,1,45,42,2,22.5,107.14285714285714,0.08064516129032258,,,,,,66.84,Complete
 2026,11,batter,BC Brown,8af86756,Hampshire,1,41,109,2,20.5,37.61467889908257,0.09425287356321839,,,,,,56.84,Complete
 2026,11,batter,BD Guest,8159d5fc,Derbyshire,1,13,17,2,6.5,76.47058823529412,0.05416666666666667,,,,,,37.84,Complete
-2026,11,batter,BG Randell,dbeb6733,Derbyshire,1,20,57,0,,35.08771929824562,0.08333333333333333,,,,,,40.9,Complete
 2026,11,batter,BI Kellaway,eafe8a94,Glamorgan,1,15,48,2,7.5,31.25,0.040983606557377046,,,,,,30.19,Complete
 2026,11,batter,BJR Martindale,a81cac82,Nottinghamshire,1,14,49,2,7.0,28.571428571428573,0.02857142857142857,,,,,,26.62,Complete
 2026,11,batter,BL D'Oliveira,9679838c,Worcestershire,1,83,183,1,83.0,45.3551912568306,0.31086142322097376,,,,,,87.07,Complete
@@ -2557,6 +2556,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,11,batter,Ben Sanderson,e871a7a1,Northamptonshire,1,0,3,1,0.0,0.0,0.0,,,,,,1.46,Complete
 2026,11,batter,Ben Stokes,e087956b,Durham,1,119,116,1,119.0,102.58620689655173,0.20588235294117646,,,,,,96.52,Complete
 2026,11,batter,Beyers Swanepoel,6e0a2209,Worcestershire,1,64,78,2,32.0,82.05128205128206,0.11678832116788321,,,,,,80.31,Complete
+2026,11,batter,Brett Randell,dbeb6733,Derbyshire,1,20,57,0,,35.08771929824562,0.08333333333333333,,,,,,40.9,Complete
 2026,11,batter,C Tear,7ffe4817,Sussex,1,12,50,2,6.0,24.0,0.03305785123966942,,,,,,23.05,Complete
 2026,11,batter,CB Cooke,6755cd5c,Glamorgan,1,35,132,2,17.5,26.515151515151516,0.09562841530054644,,,,,,51.92,Complete
 2026,11,batter,CF Parkinson,aa1210d8,Durham,1,1,9,1,1.0,11.11111111111111,0.0035335689045936395,,,,,,4.58,Complete
@@ -2676,9 +2676,9 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,11,batter,R Sai Kishore,c7a995d3,Gloucestershire,1,20,25,0,,80.0,0.03669724770642202,,,,,,46.58,Complete
 2026,11,batter,RF Higgins,ad212f96,Middlesex,1,46,64,2,23.0,71.875,0.08243727598566308,,,,,,66.26,Complete
 2026,11,batter,RK Patel,4531f249,Leicestershire,1,45,61,2,22.5,73.77049180327869,0.11029411764705882,,,,,,68.67,Complete
-2026,11,batter,RL Toole,2fef3b0c,Glamorgan,1,1,15,1,1.0,6.666666666666667,0.00273224043715847,,,,,,4.1,Complete
 2026,11,batter,RM Edavalath,766a651d,Worcestershire,1,63,133,1,63.0,47.36842105263158,0.23595505617977527,,,,,,82.47,Complete
 2026,11,batter,RM Yates,3581a798,Warwickshire,1,32,63,2,16.0,50.79365079365079,0.08719346049046321,,,,,,55.04,Complete
+2026,11,batter,Raymond Toole,2fef3b0c,Glamorgan,1,1,15,1,1.0,6.666666666666667,0.00273224043715847,,,,,,4.1,Complete
 2026,11,batter,Rehan Ahmed,0ecb4de6,Leicestershire,1,18,27,2,9.0,66.66666666666667,0.04411764705882353,,,,,,40.8,Complete
 2026,11,batter,Ricardo Vasconcelos,efe3fcc5,Northamptonshire,1,113,169,2,56.5,66.86390532544378,0.19415807560137457,,,,,,89.97,Complete
 2026,11,batter,Rory Burns,29e8a62e,Surrey,1,60,153,2,30.0,39.21568627450981,0.17391304347826086,,,,,,72.74,Complete
@@ -2732,7 +2732,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,11,bowler,Arav Shetty,d0bec581,Lancashire,1,,,,,,,80,96,0,5.0,0.0,11.53,Complete
 2026,11,bowler,BA Carse,cad40f5e,Durham,1,,,,41.0,,,82,120,2,4.1,0.10526315789473684,34.17,Complete
 2026,11,bowler,BA Hutton,b3544c5d,Nottinghamshire,1,,,,51.5,,,103,210,2,2.942857142857143,0.10526315789473684,36.46,Complete
-2026,11,bowler,BG Randell,dbeb6733,Derbyshire,1,,,,54.5,,,109,210,2,3.1142857142857143,0.125,36.12,Complete
 2026,11,bowler,BI Kellaway,eafe8a94,Glamorgan,1,,,,11.0,,,22,50,2,2.64,0.1111111111111111,59.5,Complete
 2026,11,bowler,BJR Martindale,a81cac82,Nottinghamshire,1,,,,,,,8,18,0,2.6666666666666665,0.0,19.55,Complete
 2026,11,bowler,BL D'Oliveira,9679838c,Worcestershire,1,,,,,,,26,48,0,3.25,0.0,16.79,Complete
@@ -2745,6 +2744,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,11,bowler,Ben Sanderson,e871a7a1,Northamptonshire,1,,,,11.833333333333334,,,71,180,6,2.3666666666666667,0.3157894736842105,87.13,Complete
 2026,11,bowler,Ben Stokes,e087956b,Durham,1,,,,4.428571428571429,,,31,69,7,2.6956521739130435,0.3684210526315789,93.42,Complete
 2026,11,bowler,Beyers Swanepoel,6e0a2209,Worcestershire,1,,,,15.166666666666666,,,91,192,6,2.84375,0.35294117647058826,81.98,Complete
+2026,11,bowler,Brett Randell,dbeb6733,Derbyshire,1,,,,54.5,,,109,210,2,3.1142857142857143,0.125,36.12,Complete
 2026,11,bowler,CF Parkinson,aa1210d8,Durham,1,,,,,,,0,6,0,0.0,0.0,24.37,Complete
 2026,11,bowler,CG Harrison,f655d740,Northamptonshire,1,,,,9.0,,,18,50,2,2.16,0.2222222222222222,67.82,Complete
 2026,11,bowler,Chris Woakes,4c5d73db,Warwickshire,1,,,,13.166666666666666,,,79,173,6,2.739884393063584,0.3,82.66,Complete
@@ -2811,7 +2811,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,11,bowler,Olly Stone,3f659464,Nottinghamshire,1,,,,9.4,,,94,213,10,2.647887323943662,0.5263157894736842,94.66,Complete
 2026,11,bowler,R Sai Kishore,c7a995d3,Gloucestershire,1,,,,38.75,,,155,290,4,3.206896551724138,0.3333333333333333,57.76,Complete
 2026,11,bowler,RF Higgins,ad212f96,Middlesex,1,,,,28.166666666666668,,,169,249,6,4.072289156626506,0.3,64.59,Complete
-2026,11,bowler,RL Toole,2fef3b0c,Glamorgan,1,,,,18.6,,,93,221,5,2.524886877828054,0.2777777777777778,72.44,Complete
+2026,11,bowler,Raymond Toole,2fef3b0c,Glamorgan,1,,,,18.6,,,93,221,5,2.524886877828054,0.2777777777777778,72.44,Complete
 2026,11,bowler,Rehan Ahmed,0ecb4de6,Leicestershire,1,,,,29.0,,,29,72,1,2.4166666666666665,0.05,34.94,Complete
 2026,11,bowler,S Snater,a790df98,Essex,1,,,,32.0,,,96,156,3,3.6923076923076925,0.3,51.27,Complete
 2026,11,bowler,Sam Cook,679cd31e,Essex,1,,,,27.25,,,109,186,4,3.5161290322580645,0.3333333333333333,60.9,Complete
@@ -3108,7 +3108,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,13,batter,BBA Geddes,305c31f2,Middlesex,1,56,82,2,28.0,68.29268292682927,0.12527964205816555,,,,,,77.05,Complete
 2026,13,batter,BC Brown,8af86756,Hampshire,1,42,83,1,42.0,50.602409638554214,0.15613382899628253,,,,,,71.37,Complete
 2026,13,batter,BD Guest,8159d5fc,Derbyshire,1,0,6,2,0.0,0.0,0.0,,,,,,1.8,Complete
-2026,13,batter,BG Randell,dbeb6733,Derbyshire,1,9,41,2,4.5,21.951219512195124,0.02349869451697128,,,,,,20.93,Complete
 2026,13,batter,BI Kellaway,eafe8a94,Glamorgan,1,57,99,2,28.5,57.57575757575758,0.15119363395225463,,,,,,76.75,Complete
 2026,13,batter,BL D'Oliveira,9679838c,Worcestershire,1,110,236,1,110.0,46.610169491525426,0.21484375,,,,,,88.47,Complete
 2026,13,batter,BL Walkden,c47a8b5c,Lancashire,1,29,32,2,14.5,90.625,0.10104529616724739,,,,,,60.25,Complete
@@ -3122,6 +3121,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,13,batter,Ben Sanderson,e871a7a1,Northamptonshire,1,24,49,1,24.0,48.97959183673469,0.07667731629392971,,,,,,52.84,Complete
 2026,13,batter,Ben Stokes,e087956b,Durham,1,51,92,2,25.5,55.43478260869565,0.10944206008583691,,,,,,69.49,Complete
 2026,13,batter,Beyers Swanepoel,6e0a2209,Worcestershire,1,6,7,2,3.0,85.71428571428571,0.01171875,,,,,,26.43,Complete
+2026,13,batter,Brett Randell,dbeb6733,Derbyshire,1,9,41,2,4.5,21.951219512195124,0.02349869451697128,,,,,,20.93,Complete
 2026,13,batter,C Tear,7ffe4817,Sussex,1,42,141,2,21.0,29.78723404255319,0.08316831683168317,,,,,,55.2,Complete
 2026,13,batter,CB Cooke,6755cd5c,Glamorgan,1,29,83,2,14.5,34.93975903614458,0.07692307692307693,,,,,,48.9,Complete
 2026,13,batter,CF Parkinson,aa1210d8,Durham,1,4,50,1,4.0,8.0,0.008583690987124463,,,,,,11.99,Complete
@@ -3295,7 +3295,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,13,bowler,Auqib Nabi,7c3c0337,Surrey,1,,,,25.0,,,50,120,2,2.5,0.1,46.8,Complete
 2026,13,bowler,BA Hutton,b3544c5d,Nottinghamshire,1,,,,,,,22,60,0,2.2,0.0,23.55,Complete
 2026,13,bowler,BA Mayes,f1541912,Hampshire,1,,,,,,,9,12,0,4.5,0.0,13.58,Complete
-2026,13,bowler,BG Randell,dbeb6733,Derbyshire,1,,,,14.333333333333334,,,86,194,6,2.6597938144329896,0.4,81.63,Complete
 2026,13,bowler,BI Kellaway,eafe8a94,Glamorgan,1,,,,35.5,,,71,108,2,3.9444444444444446,0.2,41.67,Complete
 2026,13,bowler,BL D'Oliveira,9679838c,Worcestershire,1,,,,,,,39,48,0,4.875,0.0,12.61,Complete
 2026,13,bowler,BL Walkden,c47a8b5c,Lancashire,1,,,,23.5,,,94,102,4,5.529411764705882,0.2,53.77,Complete
@@ -3306,6 +3305,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,13,bowler,Ben Sanderson,e871a7a1,Northamptonshire,1,,,,85.0,,,85,168,1,3.0357142857142856,0.058823529411764705,25.98,Complete
 2026,13,bowler,Ben Stokes,e087956b,Durham,1,,,,13.4,,,67,170,5,2.364705882352941,0.2631578947368421,77.12,Complete
 2026,13,bowler,Beyers Swanepoel,6e0a2209,Worcestershire,1,,,,36.0,,,108,193,3,3.3575129533678756,0.15789473684210525,46.16,Complete
+2026,13,bowler,Brett Randell,dbeb6733,Derbyshire,1,,,,14.333333333333334,,,86,194,6,2.6597938144329896,0.4,81.63,Complete
 2026,13,bowler,CE Bennett,2d69f222,Essex,1,,,,,,,10,18,0,3.3333333333333335,0.0,17.63,Complete
 2026,13,bowler,CF Parkinson,aa1210d8,Durham,1,,,,11.5,,,92,210,8,2.6285714285714286,0.42105263157894735,91.93,Complete
 2026,13,bowler,CG Harrison,f655d740,Northamptonshire,1,,,,27.666666666666668,,,83,186,3,2.6774193548387095,0.17647058823529413,53.79,Complete
@@ -3415,7 +3415,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,14,batter,BBA Geddes,305c31f2,Middlesex,1,61,94,2,30.5,64.8936170212766,0.11444652908067542,,,,,,77.69,Complete
 2026,14,batter,BC Brown,8af86756,Hampshire,1,22,52,2,11.0,42.30769230769231,0.05152224824355972,,,,,,41.95,Complete
 2026,14,batter,BD Guest,8159d5fc,Derbyshire,1,86,121,1,86.0,71.07438016528926,0.13190184049079753,,,,,,89.53,Complete
-2026,14,batter,BG Randell,dbeb6733,Derbyshire,1,31,64,2,15.5,48.4375,0.04754601226993865,,,,,,51.36,Complete
 2026,14,batter,BI Kellaway,eafe8a94,Glamorgan,1,3,25,2,1.5,12.0,0.022388059701492536,,,,,,12.96,Complete
 2026,14,batter,BL D'Oliveira,9679838c,Worcestershire,1,66,177,2,33.0,37.28813559322034,0.17277486910994763,,,,,,75.29,Complete
 2026,14,batter,BL Walkden,c47a8b5c,Lancashire,1,25,62,2,12.5,40.32258064516129,0.09057971014492754,,,,,,47.84,Complete
@@ -3429,6 +3428,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,14,batter,Ben McKinney,1db6e336,Durham,1,210,291,2,105.0,72.16494845360825,0.3354632587859425,,,,,,97.9,Complete
 2026,14,batter,Ben Raine,4c0f3806,Durham,1,60,78,1,60.0,76.92307692307692,0.09584664536741214,,,,,,81.65,Complete
 2026,14,batter,Ben Sanderson,e871a7a1,Northamptonshire,1,7,16,1,7.0,43.75,0.02422145328719723,,,,,,26.06,Complete
+2026,14,batter,Brett Randell,dbeb6733,Derbyshire,1,31,64,2,15.5,48.4375,0.04754601226993865,,,,,,51.36,Complete
 2026,14,batter,C Tear,7ffe4817,Sussex,1,128,300,2,64.0,42.666666666666664,0.22857142857142856,,,,,,86.94,Complete
 2026,14,batter,CB Cooke,6755cd5c,Glamorgan,1,14,42,2,7.0,33.333333333333336,0.1044776119402985,,,,,,39.23,Complete
 2026,14,batter,CF Parkinson,aa1210d8,Durham,1,26,64,1,26.0,40.625,0.04153354632587859,,,,,,50.55,Complete
@@ -3607,7 +3607,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,14,bowler,Ajaz Patel,fbd4f01f,Leicestershire,1,,,,45.25,,,181,252,4,4.309523809523809,0.2857142857142857,49.21,Complete
 2026,14,bowler,Arav Shetty,d0bec581,Lancashire,1,,,,15.0,,,15,24,1,3.75,0.05263157894736842,41.15,Complete
 2026,14,bowler,BA Carse,cad40f5e,Durham,1,,,,20.88888888888889,,,188,240,9,4.7,0.45,76.44,Complete
-2026,14,bowler,BG Randell,dbeb6733,Derbyshire,1,,,,12.5,,,75,189,6,2.380952380952381,0.3,82.85,Complete
 2026,14,bowler,BI Kellaway,eafe8a94,Glamorgan,1,,,,26.333333333333332,,,79,114,3,4.157894736842105,0.3,54.57,Complete
 2026,14,bowler,BL D'Oliveira,9679838c,Worcestershire,1,,,,,,,8,10,0,4.8,0.0,10.75,Complete
 2026,14,bowler,BL Walkden,c47a8b5c,Lancashire,1,,,,21.5,,,43,96,2,2.6875,0.10526315789473684,49.84,Complete
@@ -3617,6 +3616,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,14,bowler,Ben Allison,39e2c0fd,Worcestershire,1,,,,19.666666666666668,,,59,147,3,2.4081632653061225,0.21428571428571427,62.65,Complete
 2026,14,bowler,Ben Raine,4c0f3806,Durham,1,,,,45.666666666666664,,,137,240,3,3.425,0.15,39.95,Complete
 2026,14,bowler,Ben Sanderson,e871a7a1,Northamptonshire,1,,,,37.0,,,74,198,2,2.242424242424242,0.1,40.62,Complete
+2026,14,bowler,Brett Randell,dbeb6733,Derbyshire,1,,,,12.5,,,75,189,6,2.380952380952381,0.3,82.85,Complete
 2026,14,bowler,CF Parkinson,aa1210d8,Durham,1,,,,11.25,,,45,132,4,2.0454545454545454,0.4,81.9,Complete
 2026,14,bowler,CG Harrison,f655d740,Northamptonshire,1,,,,22.0,,,22,48,1,2.75,0.05,40.03,Complete
 2026,14,bowler,CJ White,5a74e559,Yorkshire,1,,,,,,,40,102,0,2.3529411764705883,0.0,20.97,Complete
@@ -3724,7 +3724,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,15,batter,BBA Geddes,305c31f2,Middlesex,1,95,225,2,47.5,42.22222222222222,0.13828238719068414,,,,,,78.53,Complete
 2026,15,batter,BC Brown,8af86756,Hampshire,1,80,129,1,80.0,62.01550387596899,0.1386481802426343,,,,,,84.78,Complete
 2026,15,batter,BD Guest,8159d5fc,Derbyshire,1,12,38,2,6.0,31.57894736842105,0.0182370820668693,,,,,,18.61,Complete
-2026,15,batter,BG Randell,dbeb6733,Derbyshire,1,81,121,2,40.5,66.94214876033058,0.12310030395136778,,,,,,81.73,Complete
 2026,15,batter,BGF Green,34b37279,Leicestershire,1,9,16,1,9.0,56.25,0.036885245901639344,,,,,,27.28,Complete
 2026,15,batter,BI Kellaway,eafe8a94,Glamorgan,1,65,113,2,32.5,57.52212389380531,0.08953168044077135,,,,,,71.46,Complete
 2026,15,batter,BL D'Oliveira,9679838c,Worcestershire,1,82,158,1,82.0,51.89873417721519,0.18303571428571427,,,,,,84.92,Complete
@@ -3739,6 +3738,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,15,batter,Ben Raine,4c0f3806,Durham,1,13,37,2,6.5,35.13513513513514,0.018571428571428572,,,,,,20.96,Complete
 2026,15,batter,Ben Sanderson,e871a7a1,Northamptonshire,1,27,26,1,27.0,103.84615384615384,0.08709677419354839,,,,,,58.51,Complete
 2026,15,batter,Ben Stokes,e087956b,Durham,1,62,58,2,31.0,106.89655172413794,0.08857142857142856,,,,,,74.57,Complete
+2026,15,batter,Brett Randell,dbeb6733,Derbyshire,1,81,121,2,40.5,66.94214876033058,0.12310030395136778,,,,,,81.73,Complete
 2026,15,batter,C Tear,7ffe4817,Sussex,1,65,167,2,32.5,38.92215568862275,0.1497695852534562,,,,,,71.58,Complete
 2026,15,batter,CB Cooke,6755cd5c,Glamorgan,1,35,125,2,17.5,28.0,0.048209366391184574,,,,,,42.15,Complete
 2026,15,batter,CF Parkinson,aa1210d8,Durham,1,20,45,0,,44.44444444444444,0.02857142857142857,,,,,,32.63,Complete
@@ -3863,10 +3863,10 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,15,batter,R Sai Kishore,c7a995d3,Gloucestershire,1,79,164,2,39.5,48.170731707317074,0.17913832199546487,,,,,,78.96,Complete
 2026,15,batter,RF Higgins,ad212f96,Middlesex,1,28,61,2,14.0,45.90163934426229,0.040756914119359534,,,,,,38.92,Complete
 2026,15,batter,RK Patel,4531f249,Leicestershire,1,46,82,2,23.0,56.09756097560975,0.07944732297063903,,,,,,59.76,Complete
-2026,15,batter,RL Toole,2fef3b0c,Glamorgan,1,1,13,1,1.0,7.6923076923076925,0.0013774104683195593,,,,,,7.1,Complete
 2026,15,batter,RM Edavalath,766a651d,Worcestershire,1,3,37,1,3.0,8.108108108108109,0.00625,,,,,,9.73,Complete
 2026,15,batter,RM Yates,3581a798,Warwickshire,1,36,43,2,18.0,83.72093023255815,0.1094224924012158,,,,,,61.59,Complete
 2026,15,batter,RS Patel,97905e64,Surrey,1,158,250,2,79.0,63.2,0.2915129151291513,,,,,,93.03,Complete
+2026,15,batter,Raymond Toole,2fef3b0c,Glamorgan,1,1,13,1,1.0,7.6923076923076925,0.0013774104683195593,,,,,,7.1,Complete
 2026,15,batter,Rehan Ahmed,0ecb4de6,Leicestershire,1,63,97,2,31.5,64.94845360824742,0.10880829015544041,,,,,,73.52,Complete
 2026,15,batter,Ricardo Vasconcelos,efe3fcc5,Northamptonshire,1,190,366,2,95.0,51.91256830601093,0.29874213836477986,,,,,,92.15,Complete
 2026,15,batter,Rory Burns,29e8a62e,Surrey,1,29,68,2,14.5,42.64705882352941,0.05350553505535055,,,,,,41.72,Complete
@@ -3916,7 +3916,6 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,15,bowler,Arav Shetty,d0bec581,Lancashire,1,,,,,,,11,6,0,11.0,0.0,7.59,Complete
 2026,15,bowler,Auqib Nabi,7c3c0337,Surrey,1,,,,23.5,,,141,252,6,3.357142857142857,0.3157894736842105,77.35,Complete
 2026,15,bowler,BA Hutton,b3544c5d,Nottinghamshire,1,,,,14.6,,,73,144,5,3.0416666666666665,0.38461538461538464,83.22,Complete
-2026,15,bowler,BG Randell,dbeb6733,Derbyshire,1,,,,17.0,,,102,210,6,2.914285714285714,0.375,84.97,Complete
 2026,15,bowler,BGF Green,34b37279,Leicestershire,1,,,,68.0,,,68,138,1,2.9565217391304346,0.05,22.6,Complete
 2026,15,bowler,BI Kellaway,eafe8a94,Glamorgan,1,,,,33.0,,,33,66,1,3.0,0.1,35.1,Complete
 2026,15,bowler,BJ Gibbon,0126ff20,Worcestershire,1,,,,30.666666666666668,,,92,120,3,4.6,0.3,54.72,Complete
@@ -3928,6 +3927,7 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,15,bowler,Ben Raine,4c0f3806,Durham,1,,,,25.666666666666668,,,77,210,3,2.2,0.2727272727272727,66.19,Complete
 2026,15,bowler,Ben Sanderson,e871a7a1,Northamptonshire,1,,,,29.5,,,118,222,4,3.189189189189189,0.2,60.8,Complete
 2026,15,bowler,Ben Stokes,e087956b,Durham,1,,,,15.833333333333334,,,95,192,6,2.96875,0.5454545454545454,86.61,Complete
+2026,15,bowler,Brett Randell,dbeb6733,Derbyshire,1,,,,17.0,,,102,210,6,2.914285714285714,0.375,84.97,Complete
 2026,15,bowler,CF Parkinson,aa1210d8,Durham,1,,,,,,,107,180,0,3.566666666666667,0.0,13.65,Complete
 2026,15,bowler,CG Harrison,f655d740,Northamptonshire,1,,,,48.0,,,144,211,3,4.0947867298578196,0.15,39.52,Complete
 2026,15,bowler,CN Ackermann,e734d090,Durham,1,,,,,,,8,6,0,8.0,0.0,7.71,Complete
@@ -3998,8 +3998,8 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,15,bowler,Olly Stone,3f659464,Nottinghamshire,1,,,,28.75,,,115,186,4,3.7096774193548385,0.3076923076923077,64.67,Complete
 2026,15,bowler,R Sai Kishore,c7a995d3,Gloucestershire,1,,,,44.666666666666664,,,134,336,3,2.392857142857143,0.16666666666666666,48.55,Complete
 2026,15,bowler,RF Higgins,ad212f96,Middlesex,1,,,,12.5,,,75,156,6,2.8846153846153846,0.3157894736842105,86.94,Complete
-2026,15,bowler,RL Toole,2fef3b0c,Glamorgan,1,,,,36.333333333333336,,,109,168,3,3.892857142857143,0.15,45.62,Complete
 2026,15,bowler,RM Yates,3581a798,Warwickshire,1,,,,,,,11,12,0,5.5,0.0,8.22,Complete
+2026,15,bowler,Raymond Toole,2fef3b0c,Glamorgan,1,,,,36.333333333333336,,,109,168,3,3.892857142857143,0.15,45.62,Complete
 2026,15,bowler,Rehan Ahmed,0ecb4de6,Leicestershire,1,,,,53.0,,,53,66,1,4.818181818181818,0.05,19.5,Complete
 2026,15,bowler,S Snater,a790df98,Essex,1,,,,5.666666666666667,,,17,39,3,2.6153846153846154,0.3,77.55,Complete
 2026,15,bowler,SA Zaib,ab01e323,Northamptonshire,1,,,,,,,18,42,0,2.5714285714285716,0.0,18.96,Complete
@@ -4173,11 +4173,11 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,16,batter,RF Higgins,ad212f96,Middlesex,1,115,124,1,115.0,92.74193548387096,0.45098039215686275,,,,,,96.36,Complete
 2026,16,batter,RJW Topley,8db7f47f,Surrey,1,7,4,1,7.0,175.0,0.016587677725118485,,,,,,35.92,Complete
 2026,16,batter,RK Patel,4531f249,Leicestershire,1,5,9,2,2.5,55.55555555555556,0.017064846416382253,,,,,,24.51,Complete
-2026,16,batter,RL Toole,2fef3b0c,Glamorgan,1,5,16,0,,31.25,0.009900990099009901,,,,,,17.7,Complete
 2026,16,batter,RM Edavalath,766a651d,Worcestershire,1,27,58,2,13.5,46.55172413793103,0.06428571428571428,,,,,,49.51,Complete
 2026,16,batter,RM Yates,3581a798,Warwickshire,1,0,7,1,0.0,0.0,0.0,,,,,,2.13,Complete
 2026,16,batter,RS Patel,97905e64,Surrey,1,26,61,2,13.0,42.622950819672134,0.04735883424408015,,,,,,45.79,Complete
 2026,16,batter,Rahul Chahar,2ed569a0,Surrey,1,3,13,1,3.0,23.076923076923077,0.0071090047393364926,,,,,,13.46,Complete
+2026,16,batter,Raymond Toole,2fef3b0c,Glamorgan,1,5,16,0,,31.25,0.009900990099009901,,,,,,17.7,Complete
 2026,16,batter,Ricardo Vasconcelos,efe3fcc5,Northamptonshire,1,95,223,2,47.5,42.600896860986545,0.24484536082474226,,,,,,83.87,Complete
 2026,16,batter,Rory Burns,29e8a62e,Surrey,1,56,127,2,28.0,44.09448818897638,0.10200364298724955,,,,,,68.26,Complete
 2026,16,batter,SA Northeast,7e4c8ba3,Kent,1,76,119,1,76.0,63.865546218487395,0.160676532769556,,,,,,86.71,Complete
@@ -4306,8 +4306,8 @@ season,gameweek,role,player,player_id,team,matches,runs,balls_faced,outs,average
 2026,16,bowler,RF Higgins,ad212f96,Middlesex,1,,,,17.0,,,68,180,4,2.2666666666666666,0.2,73.62,Complete
 2026,16,bowler,RJW Topley,8db7f47f,Surrey,1,,,,126.0,,,126,181,1,4.176795580110498,0.1,22.39,Complete
 2026,16,bowler,RK Patel,4531f249,Leicestershire,1,,,,,,,27,24,0,6.75,0.0,9.83,Complete
-2026,16,bowler,RL Toole,2fef3b0c,Glamorgan,1,,,,27.333333333333332,,,82,171,3,2.8771929824561404,0.1875,59.58,Complete
 2026,16,bowler,RS Patel,97905e64,Surrey,1,,,,,,,19,12,0,9.5,0.0,9.57,Complete
+2026,16,bowler,Raymond Toole,2fef3b0c,Glamorgan,1,,,,27.333333333333332,,,82,171,3,2.8771929824561404,0.1875,59.58,Complete
 2026,16,bowler,Sam Cook,679cd31e,Essex,1,,,,27.0,,,54,168,2,1.9285714285714286,0.2,58.46,Complete
 2026,16,bowler,Shafiqullah Ghafari,98d7059f,Durham,1,,,,,,,115,210,0,3.2857142857142856,0.0,15.79,Complete
 2026,16,bowler,Shoaib Bashir,e36e9dd3,Derbyshire,1,,,,,,,27,42,0,3.857142857142857,0.0,13.24,Complete

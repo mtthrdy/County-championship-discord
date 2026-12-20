@@ -36,7 +36,7 @@ Matches included: 9
 | 7 | Craig Overton | Somerset | 7 | 8.00 | 2.33 | 90.76 |
 | 8 | Kuldeep Yadav | Yorkshire | 10 | 12.00 | 3.08 | 90.26 |
 | 9 | GCH Hill | Yorkshire | 5 | 2.80 | 0.89 | 85.88 |
-| 10 | BG Randell | Derbyshire | 6 | 12.50 | 2.38 | 82.85 |
+| 10 | Brett Randell | Derbyshire | 6 | 12.50 | 2.38 | 82.85 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.

@@ -36,7 +36,7 @@ Matches included: 9
 | 7 | RF Higgins | Middlesex | 6 | 12.50 | 2.88 | 86.94 |
 | 8 | Ben Stokes | Durham | 6 | 15.83 | 2.97 | 86.61 |
 | 9 | BO Coad | Yorkshire | 5 | 11.40 | 1.68 | 85.51 |
-| 10 | BG Randell | Derbyshire | 6 | 17.00 | 2.91 | 84.97 |
+| 10 | Brett Randell | Derbyshire | 6 | 17.00 | 2.91 | 84.97 |
 
 ---
 Ratings are relative to players in all scheduled matches in this gameweek.
