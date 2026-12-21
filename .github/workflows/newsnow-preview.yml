@@ -1,6 +1,9 @@
 name: NewsNow County Preview
 
 on:
+  push:
+    paths:
+      - ".github/workflows/newsnow-preview.yml"
   workflow_dispatch:
     inputs:
       county:
@@ -40,7 +43,7 @@ jobs:
 
       - name: Preview NewsNow stories (no Discord messages sent)
         env:
-          COUNTY: ${{ inputs.county }}
+          COUNTY: ${{ inputs.county || 'Somerset' }}
         run: |
           python3 - <<'PY'
           import os, re, urllib.parse, urllib.request
