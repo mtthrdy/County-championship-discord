@@ -55,7 +55,12 @@ jobs:
 
           def resolve_publisher(newsnow_url):
               try:
-                  body, final_url, status = fetch(newsnow_url, timeout=15)
+                  body, final_url, status = fetch(newsnow_url, timeout=10)
+                  # urllib follows ordinary HTTP redirects automatically. If
+                  # NewsNow has already sent us to the publisher, keep that URL.
+                  final_host = urllib.parse.urlparse(final_url).netloc.lower()
+                  if final_host and "newsnow.co.uk" not in final_host:
+                      return final_url.split("#", 1)[0]
                   soup = BeautifulSoup(body, "html.parser")
                   external = []
                   for a in soup.find_all("a", href=True):
@@ -139,7 +144,7 @@ jobs:
 
                   result["newsnow_items"] = len(items)
 
-                  for item in items[:12]:
+                  for item in items[:5]:
                       publisher = resolve_publisher(item["newsnow_url"])
                       item["publisher_url"] = publisher
                       if publisher and not publisher.startswith("RESOLVE ERROR:"):
