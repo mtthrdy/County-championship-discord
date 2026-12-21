@@ -218,7 +218,9 @@ jobs:
               for r in results:
                   writer.writerow({k: r[k] for k in writer.fieldnames})
 
-          browser.close()\n          browser_runtime.stop()\n          print(f"Audit complete: {len(results)} topics tested; read-only.")
+          browser.close()
+          browser_runtime.stop()
+          print(f"Audit complete: {len(results)} topics tested; read-only.")
           PY
 
       - name: Upload audit report
