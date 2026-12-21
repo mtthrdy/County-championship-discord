@@ -62,6 +62,20 @@ jobs:
                   if final_host and "newsnow.co.uk" not in final_host:
                       return final_url.split("#", 1)[0]
                   soup = BeautifulSoup(body, "html.parser")
+                  # Some NewsNow redirects expose the publisher in a meta
+                  # refresh or script rather than a normal anchor.
+                  refresh = soup.find("meta", attrs={"http-equiv": re.compile("refresh", re.I)})
+                  if refresh:
+                      match = re.search(r"url\\s*=\\s*['\\\"]?([^'\\\";]+)", refresh.get("content", ""), re.I)
+                      if match:
+                          target = urllib.parse.urljoin(final_url, match.group(1).strip())
+                          if "newsnow.co.uk" not in urllib.parse.urlparse(target).netloc.lower():
+                              return target
+                  canonical = soup.find("link", rel="canonical")
+                  if canonical and canonical.get("href"):
+                      target = urllib.parse.urljoin(final_url, canonical["href"])
+                      if "newsnow.co.uk" not in urllib.parse.urlparse(target).netloc.lower():
+                          return target
                   external = []
                   for a in soup.find_all("a", href=True):
                       href = urllib.parse.urljoin(final_url, a["href"].strip())
@@ -82,7 +96,16 @@ jobs:
                           or "continue to article" in label
                       ):
                           return href.split("#", 1)[0]
-                  return external[0] if external else ""
+                  if external:
+                      return external[0]
+                  # Retain diagnostic detail so we can see how NewsNow serves
+                  # the interstitial to GitHub Actions if no publisher URL exists.
+                  return (
+                      "DEBUG: final=" + final_url
+                      + "; title=" + clean(soup.title.get_text(" ", strip=True) if soup.title else "")
+                      + "; body=" + clean(soup.get_text(" ", strip=True))[:500]
+                      + "; hrefs=" + str([a.get("href", "") for a in soup.find_all("a", href=True)][:8])
+                  )
               except Exception as exc:
                   return "RESOLVE ERROR: " + str(exc)[:180]
 
@@ -147,7 +170,7 @@ jobs:
                   for item in items[:1]:
                       publisher = resolve_publisher(item["newsnow_url"])
                       item["publisher_url"] = publisher
-                      if publisher and not publisher.startswith("RESOLVE ERROR:"):
+                      if publisher and not publisher.startswith(("RESOLVE ERROR:", "DEBUG:")):
                           result["publisher_links"] += 1
                       result["samples"].append(item)
 
