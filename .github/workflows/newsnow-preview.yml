@@ -1,0 +1,88 @@
+name: NewsNow County Preview
+
+on:
+  workflow_dispatch:
+    inputs:
+      county:
+        description: County to preview
+        required: true
+        type: choice
+        options:
+          - Somerset
+          - Gloucestershire
+          - Derbyshire
+          - Durham
+          - Essex
+          - Glamorgan
+          - Leicestershire
+          - Middlesex
+          - Northamptonshire
+          - Sussex
+          - Yorkshire
+          - Worcestershire
+          - Warwickshire
+          - Hampshire
+          - Kent
+          - Lancashire
+          - Nottinghamshire
+          - Surrey
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Install parser
+        run: python -m pip install --disable-pip-version-check beautifulsoup4
+
+      - name: Preview NewsNow stories (no Discord messages sent)
+        env:
+          COUNTY: ${{ inputs.county }}
+        run: |
+          python3 - <<'PY'
+          import os, re, urllib.parse, urllib.request
+          from bs4 import BeautifulSoup
+
+          county = os.environ["COUNTY"]
+          url = "https://www.newsnow.co.uk/h/Sport/Cricket/County+Cricket/" + urllib.parse.quote(county.replace(" ", "+"))
+          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (County Championship Discord preview)"})
+          with urllib.request.urlopen(req, timeout=15) as response:
+              html = response.read()
+          soup = BeautifulSoup(html, "html.parser")
+
+          print(f"COUNTY: {county}")
+          print(f"PAGE: {url}")
+          found = []
+          for a in soup.find_all("a", href=True):
+              href = urllib.parse.urljoin(url, a["href"].strip())
+              host = urllib.parse.urlparse(href).netloc.lower()
+              title = re.sub(r"\\s+", " ", a.get_text(" ", strip=True)).strip()
+              if "c.newsnow.co.uk" not in host or len(title) < 12:
+                  continue
+              parent = a
+              context = ""
+              for _ in range(5):
+                  if parent is None:
+                      break
+                  candidate = re.sub(r"\\s+", " ", parent.get_text(" ", strip=True)).strip()
+                  if len(candidate) >= len(title) + 5:
+                      context = candidate[:400]
+                      break
+                  parent = parent.parent
+              item = (title, context, href)
+              if item not in found:
+                  found.append(item)
+              if len(found) >= 12:
+                  break
+
+          print(f"STORIES FOUND: {len(found)}")
+          for i, (title, context, href) in enumerate(found, 1):
+              print(f"\\n{i}. {title}")
+              print(f"   CONTEXT: {context}")
+              print(f"   LINK: {href}")
+          if not found:
+              raise SystemExit("No NewsNow story links were found; nothing was sent.")
+          PY
