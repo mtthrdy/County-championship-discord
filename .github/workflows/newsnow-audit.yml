@@ -105,6 +105,8 @@ jobs:
                       + "; title=" + clean(soup.title.get_text(" ", strip=True) if soup.title else "")
                       + "; body=" + clean(soup.get_text(" ", strip=True))[:500]
                       + "; hrefs=" + str([a.get("href", "") for a in soup.find_all("a", href=True)][:8])
+                      + "; scripts=" + str([s.get("src", "") for s in soup.find_all("script")][:8])
+                      + "; html=" + body[:1800].replace("\\n", " ")
                   )
               except Exception as exc:
                   return "RESOLVE ERROR: " + str(exc)[:180]
