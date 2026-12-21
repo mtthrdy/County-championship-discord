@@ -1151,6 +1151,7 @@ jobs:
               return remainder or "NewsNow"
 
           newsnow_total = 0
+          newsnow_titles_by_county = {}
           for county, _, _, webhook_key in COUNTIES:
               topic_url = (
                   "https://www.newsnow.co.uk/h/Sport/Cricket/County+Cricket/"
@@ -1224,6 +1225,27 @@ jobs:
                   if dedupe_key in local_seen or dedupe_key in seen:
                       continue
                   local_seen.add(dedupe_key)
+
+                  # NewsNow often syndicates the same club announcement to
+                  # several local outlets with slightly different headlines.
+                  # Keep one version when most of the shorter headline's
+                  # meaningful words are present in the longer one.
+                  title_tokens = {
+                      token for token in re.findall(r"[a-z0-9]+", headline.lower())
+                      if len(token) > 2 and token not in {"the", "and", "for", "with", "from", "first"}
+                  }
+                  county_titles = newsnow_titles_by_county.setdefault(county, [])
+                  duplicate_headline = False
+                  for previous_tokens in county_titles:
+                      shared = len(title_tokens & previous_tokens)
+                      if min(len(title_tokens), len(previous_tokens)) >= 3 and shared >= 3:
+                          if shared / min(len(title_tokens), len(previous_tokens)) >= 0.75:
+                              duplicate_headline = True
+                              break
+                  if duplicate_headline:
+                      print(f"{county}: NewsNow duplicate headline skipped: {headline}")
+                      continue
+                  county_titles.append(title_tokens)
 
                   story_text = headline.lower()
                   score = 3 + sum(1 for term in IMPORTANT_TERMS if term in story_text)
