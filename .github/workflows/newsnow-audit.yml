@@ -66,7 +66,7 @@ jobs:
                   # refresh or script rather than a normal anchor.
                   refresh = soup.find("meta", attrs={"http-equiv": re.compile("refresh", re.I)})
                   if refresh:
-                      match = re.search(r"url\\s*=\\s*['\\\"]?([^'\\\";]+)", refresh.get("content", ""), re.I)
+                      match = re.search("url\\\\s*=\\\\s*([^;]+)", refresh.get("content", ""), re.I)
                       if match:
                           target = urllib.parse.urljoin(final_url, match.group(1).strip())
                           if "newsnow.co.uk" not in urllib.parse.urlparse(target).netloc.lower():
