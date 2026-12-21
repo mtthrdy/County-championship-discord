@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v5
 
       - name: Install parser
-        run: python -m pip install --disable-pip-version-check beautifulsoup4
+        run: python -m pip install --disable-pip-version-check beautifulsoup4 playwright\n          python -m playwright install --with-deps chromium
 
       - name: Inspect NewsNow county topics and resolve publisher links
         run: |
@@ -29,7 +29,7 @@ jobs:
           import urllib.parse
           import urllib.request
           from datetime import datetime, timezone
-          from bs4 import BeautifulSoup
+          from bs4 import BeautifulSoup\n          from playwright.sync_api import sync_playwright
 
           counties = [
               "Derbyshire", "Durham", "Essex", "Glamorgan", "Gloucestershire",
@@ -53,63 +53,36 @@ jobs:
               with urllib.request.urlopen(request, timeout=timeout) as response:
                   return response.read().decode("utf-8", "replace"), response.geturl(), response.status
 
+          browser_runtime = sync_playwright().start()
+          browser = browser_runtime.chromium.launch(headless=True)
+
           def resolve_publisher(newsnow_url):
+              page = browser.new_page()
               try:
-                  body, final_url, status = fetch(newsnow_url, timeout=5)
-                  # urllib follows ordinary HTTP redirects automatically. If
-                  # NewsNow has already sent us to the publisher, keep that URL.
-                  final_host = urllib.parse.urlparse(final_url).netloc.lower()
-                  if final_host and "newsnow.co.uk" not in final_host:
-                      return final_url.split("#", 1)[0]
-                  soup = BeautifulSoup(body, "html.parser")
-                  # Some NewsNow redirects expose the publisher in a meta
-                  # refresh or script rather than a normal anchor.
-                  refresh = soup.find("meta", attrs={"http-equiv": re.compile("refresh", re.I)})
-                  if refresh:
-                      match = re.search("url\\s*=\\s*([^;]+)", refresh.get("content", ""), re.I)
-                      if match:
-                          target = urllib.parse.urljoin(final_url, match.group(1).strip())
-                          if "newsnow.co.uk" not in urllib.parse.urlparse(target).netloc.lower():
-                              return target
-                  canonical = soup.find("link", rel="canonical")
-                  if canonical and canonical.get("href"):
-                      target = urllib.parse.urljoin(final_url, canonical["href"])
-                      if "newsnow.co.uk" not in urllib.parse.urlparse(target).netloc.lower():
-                          return target
-                  external = []
-                  for a in soup.find_all("a", href=True):
-                      href = urllib.parse.urljoin(final_url, a["href"].strip())
-                      host = urllib.parse.urlparse(href).netloc.lower()
-                      if not host or "newsnow.co.uk" in host:
-                          continue
-                      if href.startswith("mailto:") or href.startswith("javascript:"):
-                          continue
-                      external.append(href.split("#", 1)[0])
-                  # The NewsNow interstitial normally exposes the publisher URL
-                  # through its "here" / "Continue to Article" link.
-                  for a in soup.find_all("a", href=True):
-                      label = clean(a.get_text(" ", strip=True)).lower()
-                      href = urllib.parse.urljoin(final_url, a["href"].strip())
+                  page.goto(newsnow_url, wait_until="domcontentloaded", timeout=20000)
+                  page.wait_for_timeout(1800)
+                  links = page.locator("a[href]").evaluate_all(
+                      "(els) => els.map(a => ({text: (a.innerText || a.textContent || '').trim(), href: a.href}))"
+                  )
+                  for item in links:
+                      label = clean(item.get("text", "")).lower()
+                      href = item.get("href", "")
                       host = urllib.parse.urlparse(href).netloc.lower()
                       if host and "newsnow.co.uk" not in host and (
                           label in {"here", "continue to article", "continue to article >"}
                           or "continue to article" in label
                       ):
                           return href.split("#", 1)[0]
-                  if external:
-                      return external[0]
-                  # Retain diagnostic detail so we can see how NewsNow serves
-                  # the interstitial to GitHub Actions if no publisher URL exists.
-                  return (
-                      "DEBUG: final=" + final_url
-                      + "; title=" + clean(soup.title.get_text(" ", strip=True) if soup.title else "")
-                      + "; body=" + clean(soup.get_text(" ", strip=True))[:500]
-                      + "; hrefs=" + str([a.get("href", "") for a in soup.find_all("a", href=True)][:8])
-                      + "; scripts=" + str([s.get("src", "") for s in soup.find_all("script")][:8])
-                      + "; html=" + body[:1800].replace("\\n", " ")
-                  )
+                  for item in links:
+                      href = item.get("href", "")
+                      host = urllib.parse.urlparse(href).netloc.lower()
+                      if host and "newsnow.co.uk" not in host:
+                          return href.split("#", 1)[0]
+                  return "DEBUG: rendered page has no publisher link; title=" + page.title()
               except Exception as exc:
                   return "RESOLVE ERROR: " + str(exc)[:180]
+              finally:
+                  page.close()
 
           def audit(name, url):
               result = {
@@ -242,7 +215,7 @@ jobs:
               for r in results:
                   writer.writerow({k: r[k] for k in writer.fieldnames})
 
-          print(f"Audit complete: {len(results)} topics tested; read-only.")
+          browser.close()\n          browser_runtime.stop()\n          print(f"Audit complete: {len(results)} topics tested; read-only.")
           PY
 
       - name: Upload audit report
