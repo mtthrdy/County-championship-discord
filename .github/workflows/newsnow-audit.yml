@@ -43,7 +43,7 @@ jobs:
           ]
 
           def clean(value):
-              return re.sub(r"\\s+", " ", value or "").strip()
+              return re.sub(r"\s+", " ", value or "").strip()
 
           def fetch(url, timeout=20):
               request = urllib.request.Request(url, headers={
