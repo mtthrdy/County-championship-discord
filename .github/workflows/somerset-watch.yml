@@ -1065,10 +1065,191 @@ jobs:
                           "score": fallback_story["score"]
                       })
 
+          # Supplement the official county sites with NewsNow's county-specific cricket topics.
+          # NewsNow links are retained as NewsNow click-through URLs; those are the
+          # working links presented on its site and take members through to publishers.
+          NEWSNOW_LOOKBACK = now - timedelta(days=7)
+
+          def parse_newsnow_published(context):
+              relative = re.search(
+                  r"\b(\d+)\s*(m|min|mins|h|hr|hrs|d|day|days)\b",
+                  context,
+                  re.I
+              )
+              if relative:
+                  amount = int(relative.group(1))
+                  unit = relative.group(2).lower()
+                  if unit.startswith("m"):
+                      return now - timedelta(minutes=amount)
+                  if unit.startswith("h"):
+                      return now - timedelta(hours=amount)
+                  return now - timedelta(days=amount)
+
+              dated = re.search(
+                  r"\b(\d{1,2}):(\d{2})\s+(?:(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*,?\s+)?(\d{1,2})\s+([A-Za-z]{3,9})\b",
+                  context,
+                  re.I
+              )
+              if dated:
+                  month_number = None
+                  for fmt in ("%b", "%B"):
+                      try:
+                          month_number = datetime.strptime(dated.group(4), fmt).month
+                          break
+                      except ValueError:
+                          continue
+                  if month_number:
+                      year = now.year
+                      published = datetime(
+                          year,
+                          month_number,
+                          int(dated.group(3)),
+                          int(dated.group(1)),
+                          int(dated.group(2)),
+                          tzinfo=timezone.utc
+                      )
+                      if published > now + timedelta(days=1):
+                          published = published.replace(year=year - 1)
+                      return published
+
+              if re.search(r"\byesterday\b", context, re.I):
+                  return now - timedelta(days=1)
+
+              time_only = re.search(r"\b(\d{1,2}):(\d{2})\b", context)
+              if time_only:
+                  published = now.replace(
+                      hour=int(time_only.group(1)),
+                      minute=int(time_only.group(2)),
+                      second=0,
+                      microsecond=0
+                  )
+                  if published > now + timedelta(minutes=10):
+                      published -= timedelta(days=1)
+                  return published
+
+              if re.search(r"\b(?:earlier today|today)\b", context, re.I):
+                  return now
+
+              return None
+
+          def newsnow_publisher(context, title):
+              remainder = context.replace(title, " ")
+              remainder = re.sub(
+                  r"\b\d+\s*(?:m|min|mins|h|hr|hrs|d|day|days)\b.*$",
+                  "",
+                  remainder,
+                  flags=re.I
+              )
+              remainder = re.sub(r"\b\d{1,2}:\d{2}\b.*$", "", remainder)
+              remainder = re.sub(r"\bCounty Cricket\b.*$", "", remainder, flags=re.I)
+              remainder = clean(remainder)
+              words = remainder.split()
+              if len(words) > 1 and len(words) % 2 == 0:
+                  midpoint = len(words) // 2
+                  if words[:midpoint] == words[midpoint:]:
+                      remainder = " ".join(words[:midpoint])
+              return remainder or "NewsNow"
+
+          newsnow_total = 0
+          for county, _, _, webhook_key in COUNTIES:
+              topic_url = (
+                  "https://www.newsnow.co.uk/h/Sport/Cricket/County+Cricket/"
+                  + urllib.parse.quote(county.replace(" ", "+"))
+              )
+              try:
+                  topic_html = fetch(topic_url).decode("utf-8", errors="replace")
+                  topic_soup = BeautifulSoup(topic_html, "html.parser")
+              except Exception as e:
+                  print(f"{county}: NewsNow topic unavailable: {e}")
+                  continue
+
+              current_group = ""
+              county_added = 0
+              local_seen = set()
+
+              for anchor in topic_soup.find_all("a", href=True):
+                  headline = clean(anchor.get_text(" ", strip=True))
+                  href = urllib.parse.urljoin(topic_url, anchor["href"].strip())
+                  host = urllib.parse.urlparse(href).netloc.lower()
+
+                  if headline and len(headline) < 45 and (
+                      headline.lower() == "county cricket"
+                      or headline.lower().endswith(" ccc")
+                  ):
+                      current_group = headline
+
+                  if "c.newsnow.co.uk" not in host or not headline or len(headline) < 12:
+                      continue
+
+                  group = current_group.lower()
+                  expected_group = (county + " CCC").lower()
+                  if group != expected_group and group != "county cricket":
+                      continue
+
+                  context = ""
+                  node = anchor
+                  for _ in range(5):
+                      if node is None:
+                          break
+                      candidate_context = clean(node.get_text(" ", strip=True))
+                      if len(candidate_context) >= len(headline) + 5:
+                          context = candidate_context[:500]
+                          break
+                      node = node.parent
+
+                  publisher = newsnow_publisher(context, headline)
+                  # A county-specific NewsNow group can contain cross-county
+                  # headlines. Only route stories that name the county or are
+                  # published by that county's own cricket organisation.
+                  relevance_text = (headline + " " + publisher).lower()
+                  if county.lower() not in relevance_text:
+                      continue
+
+                  published = parse_newsnow_published(context)
+                  if not published:
+                      print(f"{county}: NewsNow skipped (no usable date): {headline}")
+                      continue
+                  if published < NEWSNOW_LOOKBACK or published > now + timedelta(minutes=10):
+                      continue
+
+                  dedupe_key = urllib.parse.urlunsplit(
+                      (
+                          urllib.parse.urlparse(href).scheme,
+                          urllib.parse.urlparse(href).netloc,
+                          urllib.parse.urlparse(href).path,
+                          "",
+                          ""
+                      )
+                  )
+                  if dedupe_key in local_seen or dedupe_key in seen:
+                      continue
+                  local_seen.add(dedupe_key)
+
+                  story_text = headline.lower()
+                  score = 3 + sum(1 for term in IMPORTANT_TERMS if term in story_text)
+                  found.append({
+                      "county": county,
+                      "webhook_key": webhook_key,
+                      "title": headline,
+                      "description": "",
+                      "link": href,
+                      "published": published.isoformat(),
+                      "score": score,
+                      "source": f"NewsNow · {publisher}",
+                      "is_newsnow": True,
+                      "seen_key": dedupe_key
+                  })
+                  county_added += 1
+                  newsnow_total += 1
+
+              print(f"{county}: NewsNow added {county_added} recent county-specific story/stories.")
+
+          print(f"NewsNow contributed {newsnow_total} candidate stories across the counties.")
+
           # Deduplicate and keep the strongest items first.
           unique = {}
           for item in found:
-              unique[item["link"]] = item
+              unique[item.get("seen_key", item["link"])] = item
 
           found = sorted(
               unique.values(),
@@ -1082,11 +1263,18 @@ jobs:
           per_county = {}
           for item in found:
               per_county.setdefault(item["webhook_key"], []).append(item)
-          found = [
-              item
-              for webhook_key in per_county
-              for item in per_county[webhook_key][:3]
-          ]
+          selected = []
+          for webhook_key, county_items in per_county.items():
+              newsnow_items = [item for item in county_items if item.get("is_newsnow")]
+              other_items = [item for item in county_items if not item.get("is_newsnow")]
+              chosen = newsnow_items[:2] + other_items[:1]
+              for item in county_items:
+                  if len(chosen) >= 3:
+                      break
+                  if item not in chosen:
+                      chosen.append(item)
+              selected.extend(chosen)
+          found = selected
 
           def manual_diagnostic(county):
               info = county_diag.get(county, {})
@@ -1212,6 +1400,14 @@ jobs:
                   return "🔥"
               if re.search(r"\bwin(?:s|ning)?|victory|defeat|beaten\b", text):
                   return "🏏"
+              if re.search(r"\b(sign|signs|contract|appoint|appointed|coach|captain|depart|retire|extension)\b", text):
+                  return "✍️"
+              if re.search(r"\b(injur|ruled out|surgery|fitness)\b", text):
+                  return "🚑"
+              if re.search(r"\b(women|academy|under-19|pathway|youth)\b", text):
+                  return "🌱"
+              if re.search(r"\b(ground|stadium|pavilion|redevelopment)\b", text):
+                  return "🏟️"
               return "📰"
 
           # Deliver one bulletin per county, to that county's webhook.
@@ -1265,7 +1461,7 @@ jobs:
               try:
                   with urllib.request.urlopen(request, timeout=20) as response:
                       print(f"{county} Discord response: {response.status}")
-                      delivered_links.update(item["link"] for item in county_items)
+                      delivered_links.update(item.get("seen_key", item["link"]) for item in county_items)
               except urllib.error.HTTPError as e:
                   body = e.read().decode("utf-8", errors="replace")
                   error = f"{county} Discord webhook HTTP {e.code}: {body}"
