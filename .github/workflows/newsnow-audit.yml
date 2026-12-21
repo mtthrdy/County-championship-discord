@@ -55,7 +55,7 @@ jobs:
 
           def resolve_publisher(newsnow_url):
               try:
-                  body, final_url, status = fetch(newsnow_url, timeout=10)
+                  body, final_url, status = fetch(newsnow_url, timeout=5)
                   # urllib follows ordinary HTTP redirects automatically. If
                   # NewsNow has already sent us to the publisher, keep that URL.
                   final_host = urllib.parse.urlparse(final_url).netloc.lower()
@@ -144,13 +144,12 @@ jobs:
 
                   result["newsnow_items"] = len(items)
 
-                  for item in items[:5]:
+                  for item in items[:1]:
                       publisher = resolve_publisher(item["newsnow_url"])
                       item["publisher_url"] = publisher
                       if publisher and not publisher.startswith("RESOLVE ERROR:"):
                           result["publisher_links"] += 1
                       result["samples"].append(item)
-                      time.sleep(0.15)
 
                   if result["http"] != "200":
                       result["status"] = "HTTP ERROR"
@@ -183,7 +182,6 @@ jobs:
                   )
               if item["error"]:
                   print("  ERROR: " + item["error"])
-              time.sleep(0.8)
 
           stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
           with open("newsnow-audit.md", "w", encoding="utf-8") as f:
