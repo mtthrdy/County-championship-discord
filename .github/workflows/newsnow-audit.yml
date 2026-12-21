@@ -12,7 +12,7 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Check out repository
         uses: actions/checkout@v5
@@ -20,15 +20,15 @@ jobs:
       - name: Install parser
         run: python -m pip install --disable-pip-version-check beautifulsoup4
 
-      - name: Audit NewsNow county topics
+      - name: Inspect NewsNow county topics and resolve publisher links
         run: |
           python - <<'PY'
           import csv
           import re
           import time
+          import urllib.parse
+          import urllib.request
           from datetime import datetime, timezone
-          from urllib.request import Request, urlopen
-          from urllib.error import HTTPError, URLError
           from bs4 import BeautifulSoup
 
           counties = [
@@ -42,101 +42,179 @@ jobs:
               (county, base + "/" + county.replace(" ", "+")) for county in counties
           ]
 
+          def clean(value):
+              return re.sub(r"\\s+", " ", value or "").strip()
+
+          def fetch(url, timeout=20):
+              request = urllib.request.Request(url, headers={
+                  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+                  "Accept": "text/html,application/xhtml+xml"
+              })
+              with urllib.request.urlopen(request, timeout=timeout) as response:
+                  return response.read().decode("utf-8", "replace"), response.geturl(), response.status
+
+          def resolve_publisher(newsnow_url):
+              try:
+                  body, final_url, status = fetch(newsnow_url, timeout=15)
+                  soup = BeautifulSoup(body, "html.parser")
+                  external = []
+                  for a in soup.find_all("a", href=True):
+                      href = urllib.parse.urljoin(final_url, a["href"].strip())
+                      host = urllib.parse.urlparse(href).netloc.lower()
+                      if not host or "newsnow.co.uk" in host:
+                          continue
+                      if href.startswith("mailto:") or href.startswith("javascript:"):
+                          continue
+                      external.append(href.split("#", 1)[0])
+                  # The NewsNow interstitial normally exposes the publisher URL
+                  # through its "here" / "Continue to Article" link.
+                  for a in soup.find_all("a", href=True):
+                      label = clean(a.get_text(" ", strip=True)).lower()
+                      href = urllib.parse.urljoin(final_url, a["href"].strip())
+                      host = urllib.parse.urlparse(href).netloc.lower()
+                      if host and "newsnow.co.uk" not in host and (
+                          label in {"here", "continue to article", "continue to article >"}
+                          or "continue to article" in label
+                      ):
+                          return href.split("#", 1)[0]
+                  return external[0] if external else ""
+              except Exception as exc:
+                  return "RESOLVE ERROR: " + str(exc)[:180]
+
           def audit(name, url):
               result = {
-                  "topic": name, "url": url, "http": "", "title": "",
-                  "headline_count": 0, "external_links": 0, "sample_headlines": [],
-                  "status": "", "error": ""
+                  "topic": name, "url": url, "final_url": "", "http": "",
+                  "page_title": "", "newsnow_items": 0, "publisher_links": 0,
+                  "samples": [], "status": "", "error": ""
               }
               try:
-                  req = Request(url, headers={
-                      "User-Agent": "Mozilla/5.0 (compatible; CountyCricketNewsAudit/1.0)",
-                      "Accept": "text/html,application/xhtml+xml"
-                  })
-                  with urlopen(req, timeout=25) as response:
-                      body = response.read().decode("utf-8", "replace")
-                      result["http"] = str(response.status)
-                      result["url"] = response.geturl()
-
+                  body, final_url, status = fetch(url)
+                  result["http"] = str(status)
+                  result["final_url"] = final_url
                   soup = BeautifulSoup(body, "html.parser")
-                  result["title"] = soup.title.get_text(" ", strip=True) if soup.title else ""
+                  result["page_title"] = clean(soup.title.get_text(" ", strip=True)) if soup.title else ""
 
+                  # NewsNow's topic pages link to c.newsnow.co.uk interstitials.
+                  # Those links are the story records; the publisher URL is on
+                  # the interstitial page and must be resolved separately.
+                  current_group = ""
                   seen = set()
-                  headlines = []
-                  external = 0
+                  items = []
                   for a in soup.find_all("a", href=True):
-                      text = re.sub(r"\\s+", " ", a.get_text(" ", strip=True)).strip()
-                      href = a["href"].strip()
-                      if not text or len(text) < 18:
+                      title = clean(a.get_text(" ", strip=True))
+                      href = urllib.parse.urljoin(final_url, a["href"].strip())
+                      host = urllib.parse.urlparse(href).netloc.lower()
+
+                      if title and len(title) < 45 and (
+                          title.lower() in {name.lower(), (name + " ccc").lower(), "england", "county cricket"}
+                          or title.lower().endswith(" ccc")
+                      ):
+                          current_group = title
+
+                      if "c.newsnow.co.uk" not in host or not title or len(title) < 12:
                           continue
-                      if href.startswith("//"):
-                          href = "https:" + href
-                      if href.startswith("/"):
-                          continue
-                      if not href.startswith("http"):
-                          continue
-                      if "newsnow.co.uk" in href.lower():
-                          continue
-                      key = (text.lower(), href.split("?")[0])
+                      key = (title.lower(), href.split("?", 1)[0])
                       if key in seen:
                           continue
                       seen.add(key)
-                      external += 1
-                      if len(headlines) < 12:
-                          headlines.append({"title": text, "url": href})
-                  result["headline_count"] = len(headlines)
-                  result["external_links"] = external
-                  result["sample_headlines"] = headlines[:8]
-                  result["status"] = "PASS" if result["http"] == "200" and external else (
-                      "NO ARTICLES EXTRACTED" if result["http"] == "200" else "HTTP ERROR"
-                  )
-              except HTTPError as e:
-                  result["http"] = str(e.code)
-                  result["status"] = "HTTP ERROR"
-                  result["error"] = str(e)
-              except (URLError, TimeoutError, Exception) as e:
+
+                      # Capture nearby text for publisher and timestamp diagnostics.
+                      context = ""
+                      node = a
+                      for _ in range(5):
+                          if node is None:
+                              break
+                          text = clean(node.get_text(" ", strip=True))
+                          if len(text) >= len(title) + 8:
+                              context = text[:450]
+                              break
+                          node = node.parent
+
+                      items.append({
+                          "title": title,
+                          "newsnow_url": href,
+                          "group": current_group,
+                          "context": context
+                      })
+
+                  result["newsnow_items"] = len(items)
+
+                  for item in items[:12]:
+                      publisher = resolve_publisher(item["newsnow_url"])
+                      item["publisher_url"] = publisher
+                      if publisher and not publisher.startswith("RESOLVE ERROR:"):
+                          result["publisher_links"] += 1
+                      result["samples"].append(item)
+                      time.sleep(0.15)
+
+                  if result["http"] != "200":
+                      result["status"] = "HTTP ERROR"
+                  elif result["newsnow_items"] == 0:
+                      result["status"] = "NO NEWSNOW ITEMS"
+                  elif result["publisher_links"] == 0:
+                      result["status"] = "ITEMS FOUND, PUBLISHER LINKS NOT RESOLVED"
+                  elif result["publisher_links"] < min(2, result["newsnow_items"]):
+                      result["status"] = "PARTIAL"
+                  else:
+                      result["status"] = "PASS"
+              except Exception as exc:
                   result["status"] = "FETCH/PARSE ERROR"
-                  result["error"] = str(e)[:300]
+                  result["error"] = str(exc)[:300]
               return result
 
           results = []
           for name, url in targets:
               item = audit(name, url)
               results.append(item)
-              print(f'{name}: {item["status"]} | HTTP {item["http"]} | extracted links: {item["external_links"]}')
+              print(
+                  f'{name}: {item["status"]} | HTTP {item["http"]} | '
+                  f'NewsNow items: {item["newsnow_items"]} | '
+                  f'publisher URLs resolved: {item["publisher_links"]}'
+              )
+              for sample in item["samples"][:4]:
+                  print(
+                      f'  - [{sample["group"]}] {sample["title"]} | '
+                      f'{sample["publisher_url"] or "NO PUBLISHER URL"}'
+                  )
               if item["error"]:
-                  print("  " + item["error"])
-              time.sleep(1.2)
+                  print("  ERROR: " + item["error"])
+              time.sleep(0.8)
 
           stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
           with open("newsnow-audit.md", "w", encoding="utf-8") as f:
-              f.write("# NewsNow County Cricket audit\\n\\n")
-              f.write(f"Read-only test run: {stamp}. No Discord credentials or webhooks are used.\\n\\n")
-              f.write("| Topic | HTTP | Extracted publisher links | Result |\\n")
-              f.write("|---|---:|---:|---|\\n")
+              f.write("# NewsNow County Cricket audit\n\n")
+              f.write(f"Read-only test: {stamp}. No Discord webhooks are called.\n\n")
+              f.write("| Topic | HTTP | NewsNow items | Publisher URLs resolved | Result |\n")
+              f.write("|---|---:|---:|---:|---|\n")
               for r in results:
-                  f.write(f'| [{r["topic"]}]({r["url"]}) | {r["http"] or "—"} | {r["external_links"]} | {r["status"]} |\\n')
-              f.write("\\n## Sample extracted headlines\\n")
+                  f.write(
+                      f'| [{r["topic"]}]({r["final_url"] or r["url"]}) | '
+                      f'{r["http"] or "—"} | {r["newsnow_items"]} | '
+                      f'{r["publisher_links"]} | {r["status"]} |\n'
+                  )
               for r in results:
-                  f.write(f'\\n### {r["topic"]}\\n')
-                  if r["sample_headlines"]:
-                      for h in r["sample_headlines"]:
-                          f.write(f'- [{h["title"]}]({h["url"]})\\n')
+                  f.write(f'\n## {r["topic"]}\n\n')
+                  if r["samples"]:
+                      for h in r["samples"]:
+                          f.write(f'- **{h["title"]}**\n')
+                          f.write(f'  - NewsNow group: {h["group"] or "not identified"}\n')
+                          f.write(f'  - Publisher URL: {h["publisher_url"] or "not resolved"}\n')
+                          f.write(f'  - Context: {h["context"] or "not available"}\n')
                   else:
-                      f.write("- No external publisher headlines extracted.\\n")
+                      f.write("No NewsNow story links extracted.\n")
                   if r["error"]:
-                      f.write(f'\\nFetch note: {r["error"]}\\n')
+                      f.write(f'\nFetch note: {r["error"]}\n')
 
           with open("newsnow-audit.csv", "w", newline="", encoding="utf-8") as f:
               writer = csv.DictWriter(f, fieldnames=[
-                  "topic", "url", "http", "title", "headline_count",
-                  "external_links", "status", "error"
+                  "topic", "url", "final_url", "http", "page_title",
+                  "newsnow_items", "publisher_links", "status", "error"
               ])
               writer.writeheader()
               for r in results:
                   writer.writerow({k: r[k] for k in writer.fieldnames})
 
-          print(f"Audit complete: {len(results)} topics tested.")
+          print(f"Audit complete: {len(results)} topics tested; read-only.")
           PY
 
       - name: Upload audit report
