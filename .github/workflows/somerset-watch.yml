@@ -1438,11 +1438,7 @@ jobs:
               if not county_items:
                   continue
 
-              lines = [
-                  f"🏏 **{county} County Watch - {now.strftime('%d %B %Y')}**",
-                  f"*Here are the latest stories from {county} County Cricket Club.*",
-                  ""
-              ]
+              lines = []
 
               for item in county_items:
                   summary = item["description"]
